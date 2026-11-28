@@ -32189,5 +32189,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
+  "source": "ashby",
+  "board_id": "ashby:elevenlabs",
+  "external_id": "ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
+  "employer": "ElevenLabs",
+  "employer_provenance": "slug",
+  "title": "B2B Marketing - France",
+  "title_normalised": "B2B Marketing - France",
+  "location": "France",
+  "published_at": "2026-11-28T10:30:12.354000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-11-28T20:48:27.303246Z",
+  "ordering_date": "2026-11-28T10:30:12.354000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "France"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
