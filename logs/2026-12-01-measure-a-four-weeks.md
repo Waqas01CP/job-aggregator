@@ -1,6 +1,6 @@
 ---
 type: log
-description: The session of 2026-12-01. Measure A over its four weeks, 2026-11-01 to 11-29, met, with the parts Brief 20's decision 1 asked apart; every scheduled fetch run in the window ran and none failed, one contract check cancelled at its timeout; the runs of 11-24 to 12-01, the Startup.jobs check's first week, and Cursor's board answering 404; two public lines of 11-23 corrected.
+description: The session of 2026-12-01. Measure A over its four weeks, 2026-11-01 to 11-29, met, with the parts Brief 20's decision 1 asked apart; every scheduled fetch run in the window ran and none failed, one contract check cancelled at its timeout; the runs of 11-24 to 12-01, the Startup.jobs check's first week, and Cursor's board answering 404, kept a week; two public lines of 11-23 corrected; and version 1.0.0 declared done by the operator, its test kept as a standing check.
 status: current
 ---
 
@@ -69,8 +69,16 @@ Fifteen runs, none failed or stopped, no walk capped, 1 agreement disagreement (
 
 `STATE.md`'s line for the Startup.jobs check and the 11-23 log's Next line, each annotated with the date, as above.
 
+## Version 1.0.0, declared done
+
+**The operator, 2026-12-01 UTC, verbatim:** "also the 1.0.0 can be considered done now. make sure that this is reflected and noted as of today. one thing to keep in mind that this is like a check from now on that it must continue to meet the conditions of the 1.0.0 and not fail as failing is considered a basic version being broken but do not make these conditions something that has to be done everytime a single small component changes and only done when there is enough reason for this to happen and can be a check after major version change such as from 1.0.0 to 1.1.0 or 2.0.0"
+
+Recorded the same day: `docs/versions/v1.0.0.md` (a done line at the top, the four weeks in the test's statuses, a section "The test from now on", a Changes row), ADR-0063's Changes, `STATE.md` and `CAPABILITIES.md`. The record's test is unchanged; it is declared met and given its use from now on. For the architecture chat's review, since records are its to keep.
+
+**Cursor's board:** kept for now, his decision of 2026-12-01: checked again about 2026-12-08. Asked at 15:40Z: no board on Ashby, Greenhouse or Lever under its likely names, and its careers page lists no open positions, so it has not moved. Each failing run writes one `Health` row.
+
 ## What is next
 
 - **His and the chat's:** the report's addendum in `briefs/architecture.md`.
-- **Each session:** whether Cursor's board still fails; if it does, find where its postings moved.
+- **About 2026-12-08:** Cursor's board, kept until then by his decision; if it still answers 404 and its page lists nothing, propose taking it out of the registry.
 - **2026-12-20:** the chat reminds him to rotate `AGGREGATOR_STORE_TOKEN`.
