@@ -8016,5 +8016,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:544a05ed-fdb2-4607-90d1-1b63782ed411",
+  "source": "lever",
+  "board_id": "lever:smart-working-solutions",
+  "external_id": "544a05ed-fdb2-4607-90d1-1b63782ed411",
+  "employer": "Smart Working Solutions",
+  "employer_provenance": "slug",
+  "title": "Sr. Data Engineer / Developer (Remote, Full-Time) [HR221] (PK)",
+  "title_normalised": "Sr. Data Engineer / Developer (Remote, Full-Time) [HR221] (PK)",
+  "location": "Pakistan",
+  "published_at": "2026-12-01T10:27:10.680000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-01T14:37:31.282417Z",
+  "ordering_date": "2026-12-01T10:27:10.680000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/smart-working-solutions/544a05ed-fdb2-4607-90d1-1b63782ed411",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

@@ -32480,5 +32480,78 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+  "title_normalised": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+  "location": "Germany; Portugal; France; United Kingdom; Spain; Italy; Israel; The Netherlands",
+  "published_at": "2026-12-01T09:26:38.899000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-01T14:37:31.282417Z",
+  "ordering_date": "2026-12-01T09:26:38.899000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Germany",
+   "Portugal",
+   "France",
+   "United Kingdom",
+   "Spain",
+   "Italy",
+   "Israel",
+   "Netherlands"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+  "title_normalised": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+  "location": "Canada",
+  "published_at": "2026-12-01T09:25:16.608000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-01T14:37:31.282417Z",
+  "ordering_date": "2026-12-01T09:25:16.608000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Canada"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
