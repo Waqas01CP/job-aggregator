@@ -114,7 +114,7 @@ Brief 21, relayed by him with no words of his own: his eight answers on the repo
 
 ### Next
 
-- **2026-11-24, the morning run:** the Startup.jobs check's first, about 55 requests and about 14 rows marked `Closed`; and the re-read the adapter change sets off. Read its `gone_check` block.
+- **2026-11-24, the morning run:** the Startup.jobs check's first, about 55 requests and about 14 rows marked `Closed` *(wrong, found 2026-12-01: the sweep marks only rows nobody has classified, and all 14 found gone that morning had a status, so it marked none; see `2026-12-01-measure-a-four-weeks.md`)*; and the re-read the adapter change sets off. Read its `gone_check` block.
 - **2026-11-29:** Measure A's report, as above; it names the check's first morning.
 
 ## What is next
