@@ -32747,5 +32747,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:31a5907a-e315-47ba-85d0-8ce2deded32f",
+  "source": "ashby",
+  "board_id": "ashby:livekit",
+  "external_id": "31a5907a-e315-47ba-85d0-8ce2deded32f",
+  "employer": "LiveKit",
+  "employer_provenance": "slug",
+  "title": "Growth Marketing Manager",
+  "title_normalised": "Growth Marketing Manager",
+  "location": "United States (Remote)",
+  "published_at": "2026-12-02T20:04:48.288000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-12-02T20:04:48.288000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/livekit/31a5907a-e315-47ba-85d0-8ce2deded32f",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:38d11d05-ca9b-416a-90f8-2fa28e8cee38",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "38d11d05-ca9b-416a-90f8-2fa28e8cee38",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Global GTM Onboarding Manager",
+  "title_normalised": "Global GTM Onboarding Manager",
+  "location": "United States",
+  "published_at": "2026-11-21T02:41:11.374000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-11-21T02:41:11.374000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/38d11d05-ca9b-416a-90f8-2fa28e8cee38",
+  "url_provenance": "payload",
+  "stated_experience": [
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

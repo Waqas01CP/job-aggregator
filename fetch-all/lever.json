@@ -8097,5 +8097,137 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:95ac0f10-b99c-4806-9c7f-80311f53bcc3",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "95ac0f10-b99c-4806-9c7f-80311f53bcc3",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Network Engineer",
+  "title_normalised": "Network Engineer",
+  "location": "Remote",
+  "published_at": "2026-12-02T19:08:29.767000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-12-02T19:08:29.767000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:172d518c-b1fd-435d-a049-9f0490246e0e",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "172d518c-b1fd-435d-a049-9f0490246e0e",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Planning Manager",
+  "title_normalised": "Planning Manager",
+  "location": "Remote",
+  "published_at": "2026-12-02T19:37:44.608000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-12-02T19:37:44.608000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/172d518c-b1fd-435d-a049-9f0490246e0e",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:4372d8c3-6cd1-4f23-ad8c-f8d38fc68032",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "4372d8c3-6cd1-4f23-ad8c-f8d38fc68032",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Planning Manager",
+  "title_normalised": "Planning Manager",
+  "location": "Manila",
+  "published_at": "2026-12-02T19:35:41.804000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-12-02T19:35:41.804000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/4372d8c3-6cd1-4f23-ad8c-f8d38fc68032",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PH"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:e7259bfa-6eb7-4c0d-b494-5a79bbb0c564",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "e7259bfa-6eb7-4c0d-b494-5a79bbb0c564",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Senior Data Analyst, Transportation",
+  "title_normalised": "Senior Data Analyst, Transportation",
+  "location": "Manila",
+  "published_at": "2026-12-02T17:15:35.854000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T20:23:49.874647Z",
+  "ordering_date": "2026-12-02T17:15:35.854000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/e7259bfa-6eb7-4c0d-b494-5a79bbb0c564",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PH"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
