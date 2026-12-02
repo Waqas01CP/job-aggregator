@@ -22147,5 +22147,137 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4628030",
+  "source": "manatal",
+  "board_id": "manatal:ahdus-technology-2",
+  "external_id": "4628030",
+  "employer": "Ahdus Technology",
+  "employer_provenance": "slug",
+  "title": "DevOps Engineer",
+  "title_normalised": "DevOps Engineer",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-02T11:39:25.988195Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/ahdus-technology-2/job/4R7YV8RV",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4628033",
+  "source": "manatal",
+  "board_id": "manatal:ahdus-technology-2",
+  "external_id": "4628033",
+  "employer": "Ahdus Technology",
+  "employer_provenance": "slug",
+  "title": "Network Architect / Senior Network Engineer",
+  "title_normalised": "Network Architect / Senior Network Engineer",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-02T11:39:25.988195Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/ahdus-technology-2/job/7X764WX5",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4628017",
+  "source": "manatal",
+  "board_id": "manatal:ahdus-technology-2",
+  "external_id": "4628017",
+  "employer": "Ahdus Technology",
+  "employer_provenance": "slug",
+  "title": "Technical Account Engineer",
+  "title_normalised": "Technical Account Engineer",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-02T11:39:25.988195Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/ahdus-technology-2/job/3W79R65W",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4628028",
+  "source": "manatal",
+  "board_id": "manatal:ahdus-technology-2",
+  "external_id": "4628028",
+  "employer": "Ahdus Technology",
+  "employer_provenance": "slug",
+  "title": "Technical Account Engineer Lead",
+  "title_normalised": "Technical Account Engineer Lead",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-02T11:39:25.988195Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/ahdus-technology-2/job/Y6743R6V",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

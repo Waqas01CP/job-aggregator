@@ -8033,5 +8033,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:40a57b09-0ff3-4f7c-b5ba-8c6985ba9df5",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "40a57b09-0ff3-4f7c-b5ba-8c6985ba9df5",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "FC Coordinator",
+  "title_normalised": "FC Coordinator",
+  "location": "South Tacoma, WA",
+  "published_at": "2026-12-01T21:57:16.695000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-01T21:57:16.695000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/40a57b09-0ff3-4f7c-b5ba-8c6985ba9df5",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:d0f2dfd1-32dc-4e64-b9fb-2910ed2f6b21",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "d0f2dfd1-32dc-4e64-b9fb-2910ed2f6b21",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Maintenance Technician, up to $34/hr",
+  "title_normalised": "Maintenance Technician, up to $34/hr",
+  "location": "Greenwood, IN",
+  "published_at": "2026-12-01T17:30:11.945000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-01T17:30:11.945000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/d0f2dfd1-32dc-4e64-b9fb-2910ed2f6b21",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

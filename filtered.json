@@ -8047,5 +8047,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "greenhouse:5056453101",
+  "source": "greenhouse",
+  "board_id": "greenhouse:joblogic",
+  "external_id": "5056453101",
+  "employer": "Joblogic",
+  "employer_provenance": "payload",
+  "title": "Data Engineer",
+  "title_normalised": "Data Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-01T17:03:52Z",
+  "published_field": "first_published",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-02T11:39:25.988195Z",
+  "ordering_date": "2026-12-01T17:03:52Z",
+  "ordering_date_source": "publication",
+  "url": "https://job-boards.eu.greenhouse.io/joblogic/jobs/5056453101",
+  "url_provenance": "payload",
+  "stated_experience": [
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Lahore, Punjab, Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
