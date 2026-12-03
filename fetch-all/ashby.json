@@ -32811,5 +32811,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:70abac80-024e-4233-a7dc-667697f66976",
+  "source": "ashby",
+  "board_id": "ashby:elevenlabs",
+  "external_id": "70abac80-024e-4233-a7dc-667697f66976",
+  "employer": "ElevenLabs",
+  "employer_provenance": "slug",
+  "title": "Head of Revenue Operations",
+  "title_normalised": "Head of Revenue Operations",
+  "location": "United States; New York; San Francisco",
+  "published_at": "2026-12-03T12:54:45.641000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-03T15:42:47.634574Z",
+  "ordering_date": "2026-12-03T12:54:45.641000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/70abac80-024e-4233-a7dc-667697f66976",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
