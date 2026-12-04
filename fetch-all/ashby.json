@@ -33129,5 +33129,71 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77",
+  "source": "ashby",
+  "board_id": "ashby:elevenlabs",
+  "external_id": "a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77",
+  "employer": "ElevenLabs",
+  "employer_provenance": "slug",
+  "title": "Account Executive - Brazil - Mid Market",
+  "title_normalised": "Account Executive - Brazil - Mid Market",
+  "location": "Brazil",
+  "published_at": "2026-12-04T14:19:20.033000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-04T21:24:58.093212Z",
+  "ordering_date": "2026-12-04T14:19:20.033000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Brazil"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:5a441dac-d000-4ee6-96c9-fc3df2ffa5c9",
+  "source": "ashby",
+  "board_id": "ashby:fal-ai",
+  "external_id": "5a441dac-d000-4ee6-96c9-fc3df2ffa5c9",
+  "employer": "Fal",
+  "employer_provenance": "slug",
+  "title": "IT Helpdesk Specialist",
+  "title_normalised": "IT Helpdesk Specialist",
+  "location": "San Francisco",
+  "published_at": "2026-12-04T17:34:09.332000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-04T21:24:58.093212Z",
+  "ordering_date": "2026-12-04T17:34:09.332000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/fal-ai/5a441dac-d000-4ee6-96c9-fc3df2ffa5c9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
