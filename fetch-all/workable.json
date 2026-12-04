@@ -3141,5 +3141,71 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "workable:B582A8135A",
+  "source": "workable",
+  "board_id": "workable:petra-brands",
+  "external_id": "B582A8135A",
+  "employer": "Petra Brands",
+  "employer_provenance": "envelope",
+  "title": "Warehouse & Fulfillment Associate",
+  "title_normalised": "Warehouse & Fulfillment Associate",
+  "location": "Redlands, California, United States",
+  "published_at": "2026-12-03T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-03T23:59:49.389041Z",
+  "ordering_date": "2026-12-03T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B582A8135A",
+  "url_provenance": "payload",
+  "stated_experience": [
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:DC0B56DE15",
+  "source": "workable",
+  "board_id": "workable:petra-brands",
+  "external_id": "DC0B56DE15",
+  "employer": "Petra Brands",
+  "employer_provenance": "envelope",
+  "title": "Warehouse Operations Lead",
+  "title_normalised": "Warehouse Operations Lead",
+  "location": "Redlands, California, United States",
+  "published_at": "2026-12-03T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-03T23:59:49.389041Z",
+  "ordering_date": "2026-12-03T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/DC0B56DE15",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": "on site",
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
