@@ -1,0 +1,1174 @@
+{
+ "run_at": "2026-12-04T13:24:16.347052Z",
+ "commit": "30a1c07a58aa07634e9c20d28e9b004feb979845",
+ "test_mode": false,
+ "boards": [
+  {
+   "board": "ashby:Overjet",
+   "fetched": 33,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 27,
+    "location": 1,
+    "seniority": 5
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-04-08T19:16:53.271000Z"
+  },
+  {
+   "board": "ashby:clickhouse",
+   "fetched": 215,
+   "parse_problems": 0,
+   "new": 4,
+   "kept": 0,
+   "drops": {
+    "title": 148,
+    "experience": 52,
+    "location": 12,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-08T16:32:36.602000Z"
+  },
+  {
+   "board": "ashby:cursor",
+   "fetched": 0,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {},
+   "status": "failed",
+   "detail": "https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true returned 404, which is not retryable"
+  },
+  {
+   "board": "ashby:deeter-analytics",
+   "fetched": 4,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-02-18T20:20:18.483000Z"
+  },
+  {
+   "board": "ashby:elevenlabs",
+   "fetched": 94,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 5,
+   "drops": {
+    "location": 7,
+    "title": 81,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2024-09-06T13:39:52.200000Z"
+  },
+  {
+   "board": "ashby:espa",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 1,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-10T17:53:02.836000Z"
+  },
+  {
+   "board": "ashby:fal-ai",
+   "fetched": 52,
+   "parse_problems": 0,
+   "new": 1,
+   "kept": 0,
+   "drops": {
+    "location": 3,
+    "experience": 5,
+    "title": 41,
+    "age": 1,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-21T19:46:28.425000Z"
+  },
+  {
+   "board": "ashby:intangible.ai",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-30T01:19:59.711000Z"
+  },
+  {
+   "board": "ashby:livekit",
+   "fetched": 31,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 2,
+    "title": 24,
+    "experience": 4,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-17T21:11:49.157000Z"
+  },
+  {
+   "board": "ashby:mastra",
+   "fetched": 3,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-10-07T16:24:59.247000Z"
+  },
+  {
+   "board": "ashby:protege",
+   "fetched": 23,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 2,
+   "drops": {
+    "title": 20,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-07-31T23:41:20.685000Z"
+  },
+  {
+   "board": "ashby:quora",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 3,
+   "drops": {
+    "title": 1,
+    "experience": 2,
+    "age": 1,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-05-18T21:03:00.213000Z"
+  },
+  {
+   "board": "ashby:realmalliance",
+   "fetched": 7,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 2,
+    "authorisation": 1,
+    "title": 1,
+    "location": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-21T16:54:22.690000Z"
+  },
+  {
+   "board": "ashby:socket",
+   "fetched": 25,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 24,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-25T21:13:46.617000Z"
+  },
+  {
+   "board": "ashby:sola",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 4,
+    "location": 3,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-02-19T16:31:04.675000Z"
+  },
+  {
+   "board": "ashby:vesta",
+   "fetched": 12,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 8,
+    "age": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-07T00:42:57.858000Z"
+  },
+  {
+   "board": "greenhouse:banyancanopygroup",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-06-17T22:21:30Z"
+  },
+  {
+   "board": "greenhouse:brkz",
+   "fetched": 16,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 14,
+    "experience": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-04-20T12:44:09Z"
+  },
+  {
+   "board": "greenhouse:careem",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 7,
+    "age": 1,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2023-11-02T16:13:14Z"
+  },
+  {
+   "board": "greenhouse:coderoad",
+   "fetched": 25,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 2,
+    "title": 17,
+    "seniority": 1,
+    "experience": 5
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-01-26T00:58:51Z"
+  },
+  {
+   "board": "greenhouse:cresta",
+   "fetched": 71,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 37,
+    "age": 1,
+    "location": 12,
+    "seniority": 9,
+    "experience": 12
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2024-09-10T23:10:58Z"
+  },
+  {
+   "board": "greenhouse:globalli",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 9
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-06-11T21:04:29Z"
+  },
+  {
+   "board": "greenhouse:gomotive",
+   "fetched": 190,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 179,
+    "experience": 10,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2021-08-12T21:46:45Z"
+  },
+  {
+   "board": "greenhouse:joblogic",
+   "fetched": 23,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 19,
+    "location": 1,
+    "age": 1,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-06-23T10:06:36Z"
+  },
+  {
+   "board": "greenhouse:sourcegraph91",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 6,
+    "age": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2022-08-09T17:10:02Z"
+  },
+  {
+   "board": "greenhouse:speechify",
+   "fetched": 738,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "experience": 246,
+    "title": 492
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2021-03-12T21:28:31Z"
+  },
+  {
+   "board": "greenhouse:veeamsoftware",
+   "fetched": 211,
+   "parse_problems": 0,
+   "new": 2,
+   "kept": 1,
+   "drops": {
+    "title": 184,
+    "location": 1,
+    "experience": 17,
+    "seniority": 8
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-01-15T17:33:52Z"
+  },
+  {
+   "board": "hackernews:whoishiring",
+   "fetched": 165,
+   "parse_problems": 0,
+   "new": 8,
+   "kept": 12,
+   "drops": {
+    "title": 93,
+    "experience": 6,
+    "seniority": 13,
+    "location": 30,
+    "authorisation": 11
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-01T16:02:00Z"
+  },
+  {
+   "board": "himalayas:pakistan",
+   "fetched": 2240,
+   "parse_problems": 0,
+   "new": 58,
+   "kept": 174,
+   "drops": {
+    "title": 1791,
+    "experience": 79,
+    "annotation_vendor": 164,
+    "seniority": 30,
+    "authorisation": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 112,
+   "walk": {
+    "stopped_by": "end",
+    "mark": ""
+   },
+   "capped": false,
+   "agreement": {
+    "browse_read": 20,
+    "returned_by_search": 1,
+    "rule_excludes": 19,
+    "newly_waiting": 0,
+    "returned_since": 0,
+    "disagreements": 18,
+    "still_waiting": 0,
+    "gave_up": 0
+   },
+   "oldest_published": "2026-10-02T20:30:59Z"
+  },
+  {
+   "board": "hnjobs:jobstories",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 6,
+   "drops": {
+    "title": 85,
+    "age": 7,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-07-11T17:00:35Z"
+  },
+  {
+   "board": "jobicy:jobicy-remote",
+   "fetched": 400,
+   "parse_problems": 0,
+   "new": 99,
+   "kept": 3,
+   "drops": {
+    "title": 325,
+    "seniority": 11,
+    "location": 16,
+    "level": 4,
+    "experience": 12,
+    "annotation_vendor": 29
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 4,
+   "walk": {
+    "stopped_by": "mark",
+    "mark": "2026-12-03T16:35:28Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-12-03T03:50:16Z"
+  },
+  {
+   "board": "lever:pingwind",
+   "fetched": 84,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 2,
+   "drops": {
+    "title": 72,
+    "experience": 7,
+    "seniority": 2,
+    "location": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-10-08T13:07:55.561000Z"
+  },
+  {
+   "board": "lever:postera",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2023-11-03T15:21:46.876000Z"
+  },
+  {
+   "board": "lever:smart-working-solutions",
+   "fetched": 7,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "experience": 1,
+    "title": 4,
+    "location": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-02T09:42:02.902000Z"
+  },
+  {
+   "board": "lever:spreetail",
+   "fetched": 33,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 29,
+    "experience": 1,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-09-25T14:14:16.672000Z"
+  },
+  {
+   "board": "manatal:abacus-consulting-3",
+   "fetched": 168,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 6,
+   "drops": {
+    "title": 156,
+    "experience": 6
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 9,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:ahdus-technology-2",
+   "fetched": 6,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 6
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:codedistrict",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:gigalabs-private-ltd",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:hazen-technologies",
+   "fetched": 0,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {},
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:itc-worldwide-info",
+   "fetched": 478,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 473,
+    "experience": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 24,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:premiernx",
+   "fetched": 15,
+   "parse_problems": 0,
+   "new": 2,
+   "kept": 0,
+   "drops": {
+    "location": 1,
+    "title": 14
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:spursol",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 8,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:wadic-2",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 8
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "pythonorg:pythonorg-feed",
+   "fetched": 20,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 7,
+   "drops": {
+    "location": 2,
+    "experience": 4,
+    "title": 5,
+    "authorisation": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": null
+  },
+  {
+   "board": "remoteok:remoteok-feed",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 31,
+   "kept": 0,
+   "drops": {
+    "title": 92,
+    "experience": 3,
+    "location": 3,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-30T22:40:40Z"
+  },
+  {
+   "board": "smartrecruiters:OneScreen",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 8,
+    "level": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "details": 0,
+   "details_failed": 0,
+   "oldest_published": "2023-08-16T09:16:41.896000Z"
+  },
+  {
+   "board": "smartrecruiters:SeekaTechnology",
+   "fetched": 10,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 7,
+    "age": 1,
+    "location": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-11-27T13:24:15.347052Z"
+   },
+   "capped": false,
+   "details": 0,
+   "details_failed": 0,
+   "oldest_published": "2025-05-27T07:34:47.230000Z"
+  },
+  {
+   "board": "startupjobs:sj-country-pk",
+   "fetched": 36,
+   "parse_problems": 0,
+   "new": 3,
+   "kept": 0,
+   "drops": {
+    "title": 34,
+    "location": 1,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-02T17:08:32Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-11-20T18:38:55Z"
+  },
+  {
+   "board": "startupjobs:sj-workplace-remote",
+   "fetched": 200,
+   "parse_problems": 0,
+   "new": 195,
+   "kept": 0,
+   "drops": {
+    "title": 188,
+    "experience": 6,
+    "location": 3,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 4,
+   "walk": {
+    "stopped_by": "mark",
+    "mark": "2026-12-03T00:05:50Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-12-03T00:00:00Z"
+  },
+  {
+   "board": "weworkremotely:wwr-feed",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 53,
+   "kept": 2,
+   "drops": {
+    "title": 80,
+    "experience": 7,
+    "location": 4,
+    "seniority": 7
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-09-30T15:13:43Z"
+  },
+  {
+   "board": "workable:creative-chaos",
+   "fetched": 0,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {},
+   "status": "ok",
+   "detail": null,
+   "oldest_published": null
+  },
+  {
+   "board": "workable:igate-technologies",
+   "fetched": 25,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 24,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-03-19T00:00:00Z"
+  },
+  {
+   "board": "workable:inbox-business-technologies",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 9
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-10-13T00:00:00Z"
+  },
+  {
+   "board": "workable:petra-brands",
+   "fetched": 11,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 11
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-23T00:00:00Z"
+  },
+  {
+   "board": "workable:staunch",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-09-29T00:00:00Z"
+  },
+  {
+   "board": "workable:thingtrax",
+   "fetched": 5,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 5
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-01-20T00:00:00Z"
+  }
+ ],
+ "totals": {
+  "fetched": 6064,
+  "new": 456,
+  "kept": 227,
+  "kept_without_description": 7,
+  "written_raw": {
+   "ashby": 5,
+   "greenhouse": 2,
+   "hackernews": 8,
+   "himalayas": 58,
+   "jobicy": 99,
+   "manatal": 2,
+   "remoteok": 31,
+   "startupjobs": 198,
+   "weworkremotely": 53
+  },
+  "written_filtered": 8,
+  "backfilled": 0,
+  "backfilled_public": 0,
+  "backfilled_local": 0,
+  "written_filtered_local": 8,
+  "drops": {
+   "expiry": 0,
+   "annotation_vendor": 193,
+   "title": 4882,
+   "seniority": 107,
+   "level": 5,
+   "experience": 497,
+   "authorisation": 16,
+   "location": 109,
+   "age": 28
+  },
+  "dedupe": {
+   "postings": 6064,
+   "groups": 5270,
+   "collapsed": 794,
+   "largest_group": 318
+  }
+ },
+ "requests": {
+  "requests_used": 267,
+  "budget": 400,
+  "budget_remaining": 133,
+  "by_source": {
+   "greenhouse": 11,
+   "lever": 4,
+   "himalayas": 118,
+   "manatal": 40,
+   "workable": 6,
+   "smartrecruiters": 2,
+   "ashby": 16,
+   "hackernews": 2,
+   "hnjobs": 1,
+   "jobicy": 4,
+   "remoteok": 1,
+   "weworkremotely": 1,
+   "pythonorg": 1,
+   "startupjobs": 60
+  },
+  "retries": 5,
+  "failures": 6,
+  "refused": 0,
+  "circuit_open": false,
+  "circuits_open": []
+ },
+ "stopped": null,
+ "source_class": {
+  "greenhouse": "ats",
+  "lever": "ats",
+  "himalayas": "aggregator",
+  "manatal": "ats",
+  "workable": "ats",
+  "smartrecruiters": "ats",
+  "ashby": "ats",
+  "hackernews": "aggregator",
+  "hnjobs": "aggregator",
+  "jobicy": "aggregator",
+  "remoteok": "aggregator",
+  "weworkremotely": "aggregator",
+  "pythonorg": "aggregator",
+  "startupjobs": "aggregator"
+ },
+ "gone_check": {
+  "checked": 55,
+  "gone": 2,
+  "open": 53,
+  "unanswered": 0,
+  "waiting": 0
+ },
+ "facts": {
+  "fingerprint": "280841b6baf87c25",
+  "reread": false,
+  "failure": null
+ },
+ "private_store": {
+  "branch": "data",
+  "restored": 22,
+  "pushed": true,
+  "failure": null,
+  "full": {
+   "pending": 455,
+   "saved": 455,
+   "file": "full/20261204T132416.347052Z.json",
+   "verified": true,
+   "failure": null,
+   "bytes": 3969150
+  },
+  "files": 22,
+  "outcomes_pushed": true
+ },
+ "projection": {
+  "jobs_from": "read",
+  "stored_identities": 490,
+  "rows_read": 1291,
+  "rows_admitted": 606,
+  "groups": 589,
+  "groups_skipped_by_store": 301,
+  "groups_retired_closed": 1,
+  "rows_to_send": 287,
+  "rows_in_base": 307,
+  "rows_unchanged": 279,
+  "rows_new": 8,
+  "rows_changed": 0,
+  "rows_sent": 8
+ },
+ "airtable": {
+  "calls_used": 5,
+  "rows_sent": 8,
+  "monthly_ceiling": 900,
+  "month_to_date_before_run": 29,
+  "month_remaining": 866,
+  "retries": 0,
+  "failures": 0,
+  "refused": 0,
+  "circuit_open": false,
+  "failure": null,
+  "month_to_date_by_branch": {
+   "data": 29,
+   "data-test": 0
+  },
+  "read_calls": 4
+ },
+ "sweep": {
+  "copied": {},
+  "stale_copies_deleted": {},
+  "deleted_from_jobs": 4,
+  "copies_deleted": {},
+  "closed_marked": 1,
+  "closed_cleared": 0,
+  "waiting_for_the_store": 0,
+  "held_private_unavailable": 0,
+  "not_in_the_stored_layers": 0,
+  "kept_after_a_clear": 0,
+  "aged_out": 0,
+  "cleared_retired": 0,
+  "gone_recorded": 0,
+  "transcribed": {},
+  "table_rows": {
+   "accepted": 56
+  },
+  "removals": [
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "unreviewed-aged-out",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "unreviewed-aged-out",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "unreviewed-aged-out",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "unreviewed-aged-out",
+    "action": "deleted"
+   }
+  ],
+  "problems": [],
+  "daily": true,
+  "jobs_read_by": "the projection",
+  "jobs_rows": 315,
+  "rejection_tables_read_for": [],
+  "tables_read": false,
+  "stored_written": {},
+  "calls_used": 3,
+  "retries": 0,
+  "failures": 0,
+  "refused": 0,
+  "circuit_open": false,
+  "failure": null
+ },
+ "records": {
+  "tables": {
+   "jobs": 311,
+   "rejected-not-a-fit": 142,
+   "rejected-poor-filtering": 45,
+   "accepted": 56
+  },
+  "health": 53,
+  "own": 607,
+  "other_mode": null,
+  "other_mode_counted_at": null,
+  "estimate": 607,
+  "unknown": [
+   "the other mode's tables"
+  ],
+  "limit": 1000,
+  "warning": null
+ },
+ "health": {
+  "calls_used": 1,
+  "sent": [
+   "run 2026-12-04T13:24:16.347052Z ashby:cursor",
+   "run 2026-12-04T13:24:16.347052Z himalayas:pakistan agreement"
+  ],
+  "failure": null,
+  "pending": 2,
+  "rows_sent": 2
+ },
+ "budget": {
+  "month_to_date": 38,
+  "allowance": 900,
+  "share": 0.042,
+  "warning": null
+ },
+ "attention": {
+  "failed_in_a_row": 0,
+  "escalate": false
+ }
+}
