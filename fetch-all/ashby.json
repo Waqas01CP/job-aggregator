@@ -33195,5 +33195,41 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:399ca6d5-9a30-40f7-ba58-7a712bb17831",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "399ca6d5-9a30-40f7-ba58-7a712bb17831",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Principal Product Manager - ClickStack",
+  "title_normalised": "Principal Product Manager - ClickStack",
+  "location": "United States; Canada; France; United Kingdom; Germany; The Netherlands",
+  "published_at": "2026-12-05T01:48:38.740000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-05T06:20:40.781546Z",
+  "ordering_date": "2026-12-05T01:48:38.740000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States",
+   "Canada",
+   "France",
+   "United Kingdom",
+   "Germany",
+   "Netherlands"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
