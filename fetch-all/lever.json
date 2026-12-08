@@ -8262,5 +8262,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:d16f4087-a669-4a94-9a32-c5696d54829a",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "d16f4087-a669-4a94-9a32-c5696d54829a",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "FC Coordinator",
+  "title_normalised": "FC Coordinator",
+  "location": "Lincoln, NE",
+  "published_at": "2026-12-07T22:03:31.079000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T22:03:31.079000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/d16f4087-a669-4a94-9a32-c5696d54829a",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

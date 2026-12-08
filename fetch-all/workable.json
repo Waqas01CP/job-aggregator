@@ -3207,5 +3207,1681 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "workable:B4733299F0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B4733299F0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "AV & Collaboration Support Engineer",
+  "title_normalised": "AV & Collaboration Support Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B4733299F0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:B4733299F0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B4733299F0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "AV & Collaboration Support Engineer",
+  "title_normalised": "AV & Collaboration Support Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B4733299F0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:B4733299F0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B4733299F0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "AV & Collaboration Support Engineer",
+  "title_normalised": "AV & Collaboration Support Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B4733299F0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2B87513646",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2B87513646",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Backup Engineer",
+  "title_normalised": "Backup Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2B87513646",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2B87513646",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2B87513646",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Backup Engineer",
+  "title_normalised": "Backup Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2B87513646",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2B87513646",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2B87513646",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Backup Engineer",
+  "title_normalised": "Backup Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2B87513646",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:F6998C9C12",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "F6998C9C12",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Desktop Support Engineer",
+  "title_normalised": "Desktop Support Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/F6998C9C12",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:F6998C9C12",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "F6998C9C12",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Desktop Support Engineer",
+  "title_normalised": "Desktop Support Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/F6998C9C12",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:F6998C9C12",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "F6998C9C12",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Desktop Support Engineer",
+  "title_normalised": "Desktop Support Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/F6998C9C12",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:3053E14F50",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "3053E14F50",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Executive (VIP) Support Engineer",
+  "title_normalised": "Executive (VIP) Support Engineer",
+  "location": "Riyadh, Riyadh Province, Saudi Arabia",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/3053E14F50",
+  "url_provenance": "payload",
+  "stated_experience": [
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "SA"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:84453D6482",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "84453D6482",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Information Security Advisory Consultant",
+  "title_normalised": "Information Security Advisory Consultant",
+  "location": "Riyadh, Riyadh Province, Saudi Arabia",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/84453D6482",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "SA"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:3C51C9DF4E",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "3C51C9DF4E",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Information Security Engineer",
+  "title_normalised": "Information Security Engineer",
+  "location": "Riyadh, Riyadh Province, Saudi Arabia",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/3C51C9DF4E",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "SA"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:F7568C9AD6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "F7568C9AD6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "IT Support Manager/ Service Desk Lead",
+  "title_normalised": "IT Support Manager/ Service Desk Lead",
+  "location": "Riyadh, Riyadh Province, Saudi Arabia",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/F7568C9AD6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "SA"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E47E0D98A9",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E47E0D98A9",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Linux Systems Engineer",
+  "title_normalised": "Linux Systems Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E47E0D98A9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E47E0D98A9",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E47E0D98A9",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Linux Systems Engineer",
+  "title_normalised": "Linux Systems Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E47E0D98A9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E47E0D98A9",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E47E0D98A9",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Linux Systems Engineer",
+  "title_normalised": "Linux Systems Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E47E0D98A9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6784AD3515",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6784AD3515",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Messaging Engineer (Exchange/M365)",
+  "title_normalised": "Messaging Engineer (Exchange/M365)",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6784AD3515",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6784AD3515",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6784AD3515",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Messaging Engineer (Exchange/M365)",
+  "title_normalised": "Messaging Engineer (Exchange/M365)",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6784AD3515",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6784AD3515",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6784AD3515",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Messaging Engineer (Exchange/M365)",
+  "title_normalised": "Messaging Engineer (Exchange/M365)",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6784AD3515",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:7CE6D05B0E",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "7CE6D05B0E",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Security Engineer",
+  "title_normalised": "Network Security Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/7CE6D05B0E",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:7CE6D05B0E",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "7CE6D05B0E",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Security Engineer",
+  "title_normalised": "Network Security Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/7CE6D05B0E",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:7CE6D05B0E",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "7CE6D05B0E",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Security Engineer",
+  "title_normalised": "Network Security Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/7CE6D05B0E",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E46B49ECC6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E46B49ECC6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Technician (Structured Cabling)",
+  "title_normalised": "Network Technician (Structured Cabling)",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E46B49ECC6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3,
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E46B49ECC6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E46B49ECC6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Technician (Structured Cabling)",
+  "title_normalised": "Network Technician (Structured Cabling)",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E46B49ECC6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3,
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:E46B49ECC6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "E46B49ECC6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Network Technician (Structured Cabling)",
+  "title_normalised": "Network Technician (Structured Cabling)",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/E46B49ECC6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3,
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2C5CF87E42",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2C5CF87E42",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Security & GRC Consultant",
+  "title_normalised": "SAP Security & GRC Consultant",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2C5CF87E42",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2C5CF87E42",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2C5CF87E42",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Security & GRC Consultant",
+  "title_normalised": "SAP Security & GRC Consultant",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2C5CF87E42",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:2C5CF87E42",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "2C5CF87E42",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Security & GRC Consultant",
+  "title_normalised": "SAP Security & GRC Consultant",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/2C5CF87E42",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6D7A4A36D6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6D7A4A36D6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Technical Architect (Basis / HANA)",
+  "title_normalised": "SAP Technical Architect (Basis / HANA)",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6D7A4A36D6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6D7A4A36D6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6D7A4A36D6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Technical Architect (Basis / HANA)",
+  "title_normalised": "SAP Technical Architect (Basis / HANA)",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6D7A4A36D6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:6D7A4A36D6",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "6D7A4A36D6",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SAP Technical Architect (Basis / HANA)",
+  "title_normalised": "SAP Technical Architect (Basis / HANA)",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/6D7A4A36D6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:22E6EA5303",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "22E6EA5303",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Senior Network Engineer",
+  "title_normalised": "Senior Network Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/22E6EA5303",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:22E6EA5303",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "22E6EA5303",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Senior Network Engineer",
+  "title_normalised": "Senior Network Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/22E6EA5303",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:22E6EA5303",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "22E6EA5303",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Senior Network Engineer",
+  "title_normalised": "Senior Network Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/22E6EA5303",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:D548A39F6A",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "D548A39F6A",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Service Desk / Contact Centre Agent",
+  "title_normalised": "Service Desk / Contact Centre Agent",
+  "location": "Riyadh, Riyadh Province, Saudi Arabia",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/D548A39F6A",
+  "url_provenance": "payload",
+  "stated_experience": [
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "SA"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:718BCB69C5",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "718BCB69C5",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SQL Server Database Administrator",
+  "title_normalised": "SQL Server Database Administrator",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/718BCB69C5",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:718BCB69C5",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "718BCB69C5",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SQL Server Database Administrator",
+  "title_normalised": "SQL Server Database Administrator",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/718BCB69C5",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:718BCB69C5",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "718BCB69C5",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "SQL Server Database Administrator",
+  "title_normalised": "SQL Server Database Administrator",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/718BCB69C5",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:B3A9A05B1F",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B3A9A05B1F",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Virtualisation & Disaster Recovery Engineer",
+  "title_normalised": "Virtualisation & Disaster Recovery Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B3A9A05B1F",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:B3A9A05B1F",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B3A9A05B1F",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Virtualisation & Disaster Recovery Engineer",
+  "title_normalised": "Virtualisation & Disaster Recovery Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B3A9A05B1F",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:B3A9A05B1F",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "B3A9A05B1F",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Virtualisation & Disaster Recovery Engineer",
+  "title_normalised": "Virtualisation & Disaster Recovery Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B3A9A05B1F",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10,
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:BB3D4FA3B0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "BB3D4FA3B0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows & Storage Systems Engineer",
+  "title_normalised": "Windows & Storage Systems Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/BB3D4FA3B0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:BB3D4FA3B0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "BB3D4FA3B0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows & Storage Systems Engineer",
+  "title_normalised": "Windows & Storage Systems Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/BB3D4FA3B0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:BB3D4FA3B0",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "BB3D4FA3B0",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows & Storage Systems Engineer",
+  "title_normalised": "Windows & Storage Systems Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/BB3D4FA3B0",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:5FD1944C3D",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "5FD1944C3D",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows Server & Active Directory Engineer",
+  "title_normalised": "Windows Server & Active Directory Engineer",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/5FD1944C3D",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:5FD1944C3D",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "5FD1944C3D",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows Server & Active Directory Engineer",
+  "title_normalised": "Windows Server & Active Directory Engineer",
+  "location": "Karachi, Sindh, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/5FD1944C3D",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "workable:5FD1944C3D",
+  "source": "workable",
+  "board_id": "workable:inbox-business-technologies",
+  "external_id": "5FD1944C3D",
+  "employer": "Inbox Business Technologies",
+  "employer_provenance": "envelope",
+  "title": "Windows Server & Active Directory Engineer",
+  "title_normalised": "Windows Server & Active Directory Engineer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-07T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T02:50:14.526755Z",
+  "ordering_date": "2026-12-07T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/5FD1944C3D",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7,
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Associate"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
