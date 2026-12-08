@@ -199,5 +199,41 @@
   "reason_in_jobs": null,
   "classified_at": "2026-10-10T20:10:38.000Z",
   "swept_at": "2026-10-26T03:31:37.633198Z"
+ },
+ {
+  "identity": "greenhouse:5034889101",
+  "source": "greenhouse",
+  "board_id": "greenhouse:veeamsoftware",
+  "external_id": "5034889101",
+  "employer": "Veeam Software",
+  "employer_provenance": "payload",
+  "title": "Data Scientist",
+  "title_normalised": "Data Scientist",
+  "location": "Karachi, Pakistan",
+  "published_at": "2026-11-16T11:01:13Z",
+  "published_field": "first_published",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-11-16T22:46:55.620511Z",
+  "ordering_date": "2026-11-16T11:01:13Z",
+  "ordering_date_source": "publication",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5034889101",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": "Hybrid",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null,
+  "status": "accepted",
+  "reason": "applied",
+  "reason_in_jobs": null,
+  "classified_at": "2026-11-22T11:39:56.000Z",
+  "swept_at": "2026-12-08T10:00:52.448836Z"
  }
 ]
