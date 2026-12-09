@@ -8593,5 +8593,40 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:177dde91-3aac-4146-a90b-e401d99c88c9",
+  "source": "lever",
+  "board_id": "lever:smart-working-solutions",
+  "external_id": "177dde91-3aac-4146-a90b-e401d99c88c9",
+  "employer": "Smart Working Solutions",
+  "employer_provenance": "slug",
+  "title": "Senior ML Engineer (Remote, Full-Time) [HR231]",
+  "title_normalised": "Senior ML Engineer (Remote, Full-Time) [HR231]",
+  "location": "India",
+  "published_at": "2026-12-07T15:52:01.887000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-09T09:58:56.974525Z",
+  "ordering_date": "2026-12-07T15:52:01.887000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/smart-working-solutions/177dde91-3aac-4146-a90b-e401d99c88c9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6,
+   5,
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "IN"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
