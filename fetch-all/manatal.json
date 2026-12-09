@@ -22407,5 +22407,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4642220",
+  "source": "manatal",
+  "board_id": "manatal:premiernx",
+  "external_id": "4642220",
+  "employer": "Premier NX",
+  "employer_provenance": "slug",
+  "title": "Agentic AI Engineer",
+  "title_normalised": "Agentic AI Engineer",
+  "location": "Nha Trang, Khanh Hoa, Vietnam",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T23:57:52.136079Z",
+  "ordering_date": "2026-12-08T23:57:52.136079Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/premiernx/job/63849645",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Vietnam"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:1408251",
+  "source": "manatal",
+  "board_id": "manatal:codedistrict",
+  "external_id": "1408251",
+  "employer": "Engineering",
+  "employer_provenance": "payload",
+  "title": "Technical Team Lead - .Net",
+  "title_normalised": "Technical Team Lead - .Net",
+  "location": "Lahore City, Punjab, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-08T23:57:52.136079Z",
+  "ordering_date": "2026-12-08T23:57:52.136079Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/codedistrict/job/QX83XR7Y",
+  "url_provenance": "constructed",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
