@@ -8694,5 +8694,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:1ed3e826-16db-40bc-a4b6-1aadd6ad290d",
+  "source": "lever",
+  "board_id": "lever:smart-working-solutions",
+  "external_id": "1ed3e826-16db-40bc-a4b6-1aadd6ad290d",
+  "employer": "Smart Working Solutions",
+  "employer_provenance": "slug",
+  "title": "Sr. ML Engineer (Remote, Full-Time) [HR231] (PK)",
+  "title_normalised": "Sr. ML Engineer (Remote, Full-Time) [HR231] (PK)",
+  "location": "Pakistan",
+  "published_at": "2026-12-10T07:49:14.181000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-10T13:18:01.984510Z",
+  "ordering_date": "2026-12-10T07:49:14.181000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/smart-working-solutions/1ed3e826-16db-40bc-a4b6-1aadd6ad290d",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

@@ -22471,5 +22471,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4646964",
+  "source": "manatal",
+  "board_id": "manatal:ahdus-technology-2",
+  "external_id": "4646964",
+  "employer": "Ahdus Technology",
+  "employer_provenance": "slug",
+  "title": "CRM Business Analyst Trainee",
+  "title_normalised": "CRM Business Analyst Trainee",
+  "location": "Rawalpindi, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-10T13:18:01.984510Z",
+  "ordering_date": "2026-12-10T13:18:01.984510Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/ahdus-technology-2/job/Y679634V",
+  "url_provenance": "constructed",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
