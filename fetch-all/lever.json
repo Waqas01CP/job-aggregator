@@ -8628,5 +8628,71 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:31a91e58-1de4-4bd6-98ce-632a9e4164a4",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "31a91e58-1de4-4bd6-98ce-632a9e4164a4",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "HR Operations Associate",
+  "title_normalised": "HR Operations Associate",
+  "location": "Remote",
+  "published_at": "2026-12-09T15:05:22.705000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-10T03:58:46.818248Z",
+  "ordering_date": "2026-12-09T15:05:22.705000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/31a91e58-1de4-4bd6-98ce-632a9e4164a4",
+  "url_provenance": "payload",
+  "stated_experience": [
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:7f2f7656-648c-416f-bdeb-e9140ff6d859",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "7f2f7656-648c-416f-bdeb-e9140ff6d859",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "HR Operations Coordinator",
+  "title_normalised": "HR Operations Coordinator",
+  "location": "Manila",
+  "published_at": "2026-12-09T15:03:24.609000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-10T03:58:46.818248Z",
+  "ordering_date": "2026-12-09T15:03:24.609000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/7f2f7656-648c-416f-bdeb-e9140ff6d859",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PH"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
