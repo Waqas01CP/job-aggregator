@@ -4920,5 +4920,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "workable:B7084A291D",
+  "source": "workable",
+  "board_id": "workable:igate-technologies",
+  "external_id": "B7084A291D",
+  "employer": "iGATE Technology",
+  "employer_provenance": "envelope",
+  "title": "Accounts Manager-Blue Sapphire",
+  "title_normalised": "Accounts Manager-Blue Sapphire",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2026-12-11T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-11T13:55:00.796239Z",
+  "ordering_date": "2026-12-11T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/B7084A291D",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

@@ -61083,5 +61083,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "greenhouse:5075747101",
+  "source": "greenhouse",
+  "board_id": "greenhouse:veeamsoftware",
+  "external_id": "5075747101",
+  "employer": "Veeam Software",
+  "employer_provenance": "payload",
+  "title": "Senior Software Engineer, Test",
+  "title_normalised": "Senior Software Engineer, Test",
+  "location": "Bangalore, India",
+  "published_at": "2026-12-11T10:10:24Z",
+  "published_field": "first_published",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-11T13:55:00.796239Z",
+  "ordering_date": "2026-12-11T10:10:24Z",
+  "ordering_date_source": "publication",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5075747101",
+  "url_provenance": "payload",
+  "stated_experience": [
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": "Hybrid",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
