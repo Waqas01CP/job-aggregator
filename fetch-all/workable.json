@@ -4953,5 +4953,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "workable:097782CE22",
+  "source": "workable",
+  "board_id": "workable:igate-technologies",
+  "external_id": "097782CE22",
+  "employer": "iGATE Technology",
+  "employer_provenance": "envelope",
+  "title": "Customer Support Executive",
+  "title_normalised": "Customer Support Executive",
+  "location": "Islamabad, Islamabad Capital Territory, Pakistan",
+  "published_at": "2026-12-14T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-14T12:45:23.043774Z",
+  "ordering_date": "2026-12-14T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/097782CE22",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
