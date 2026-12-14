@@ -34608,5 +34608,36 @@
   "described": true,
   "who_reads": "recruiter",
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:30c57f31-f787-40b6-9677-771c0a9ff3e6",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "30c57f31-f787-40b6-9677-771c0a9ff3e6",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Regional Sales Director - Commercial, New York",
+  "title_normalised": "Regional Sales Director - Commercial, New York",
+  "location": "New York",
+  "published_at": "2026-12-13T16:40:09.052000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-14T04:13:02.357403Z",
+  "ordering_date": "2026-12-13T16:40:09.052000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/30c57f31-f787-40b6-9677-771c0a9ff3e6",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
