@@ -729,5 +729,40 @@
   "described_workplace": null,
   "described": true,
   "who_reads": null
+ },
+ {
+  "identity": "smartrecruiters:744000166999005",
+  "source": "smartrecruiters",
+  "board_id": "smartrecruiters:OneScreen",
+  "external_id": "744000166999005",
+  "employer": "OneScreen",
+  "employer_provenance": "payload",
+  "title": "Product Manager - AI Applications",
+  "title_normalised": "Product Manager - AI Applications",
+  "location": "Islamabad, Pakistan",
+  "published_at": "2026-12-14T16:48:27.314000Z",
+  "published_field": "releasedDate",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-15T10:39:19.538186Z",
+  "ordering_date": "2026-12-14T16:48:27.314000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.smartrecruiters.com/OneScreen/744000166999005-product-manager-ai-applications",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": [
+   "Mid-Senior Level"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
