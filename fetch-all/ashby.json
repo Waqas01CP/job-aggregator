@@ -34865,5 +34865,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Commercial Account Executive (Korea)",
+  "title_normalised": "Commercial Account Executive (Korea)",
+  "location": "South Korea",
+  "published_at": "2026-12-16T05:44:23.569000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-16T06:23:38.210425Z",
+  "ordering_date": "2026-12-16T05:44:23.569000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "South Korea"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:2b1dede9-b94e-4a03-a878-ddcd0ca56750",
+  "source": "ashby",
+  "board_id": "ashby:socket",
+  "external_id": "2b1dede9-b94e-4a03-a878-ddcd0ca56750",
+  "employer": "Socket.dev",
+  "employer_provenance": "slug",
+  "title": "Sales Engineer, SMB (West)",
+  "title_normalised": "Sales Engineer, SMB (West)",
+  "location": "United States",
+  "published_at": "2026-12-15T18:56:24.625000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-16T06:23:38.210425Z",
+  "ordering_date": "2026-12-15T18:56:24.625000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/socket/2b1dede9-b94e-4a03-a878-ddcd0ca56750",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": "recruiter",
+  "backfilled_at": null
  }
 ]
