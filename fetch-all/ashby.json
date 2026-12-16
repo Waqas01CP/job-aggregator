@@ -34991,5 +34991,104 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:34526ca3-14b1-4c84-8f13-96f3c960b692",
+  "source": "ashby",
+  "board_id": "ashby:Overjet",
+  "external_id": "34526ca3-14b1-4c84-8f13-96f3c960b692",
+  "employer": "Overjet",
+  "employer_provenance": "slug",
+  "title": "Director of Enterprise Sales",
+  "title_normalised": "Director of Enterprise Sales",
+  "location": "United States, Remote; Salt Lake City, UT; San Mateo, CA",
+  "published_at": "2026-12-16T15:44:46.900000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-16T21:34:45.478986Z",
+  "ordering_date": "2026-12-16T15:44:46.900000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/Overjet/34526ca3-14b1-4c84-8f13-96f3c960b692",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:9003966e-6707-444d-bfb3-cbe8f8797163",
+  "source": "ashby",
+  "board_id": "ashby:livekit",
+  "external_id": "9003966e-6707-444d-bfb3-cbe8f8797163",
+  "employer": "LiveKit",
+  "employer_provenance": "slug",
+  "title": "Field Events & Tradeshows Manager",
+  "title_normalised": "Field Events & Tradeshows Manager",
+  "location": "United States (Remote)",
+  "published_at": "2026-12-16T15:36:24.383000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-16T21:34:45.478986Z",
+  "ordering_date": "2026-12-16T15:36:24.383000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/livekit/9003966e-6707-444d-bfb3-cbe8f8797163",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:22d77f49-d26e-4d70-8a09-15204fe2bc6b",
+  "source": "ashby",
+  "board_id": "ashby:protege",
+  "external_id": "22d77f49-d26e-4d70-8a09-15204fe2bc6b",
+  "employer": "Protege",
+  "employer_provenance": "slug",
+  "title": "Commercial Finance Lead",
+  "title_normalised": "Commercial Finance Lead",
+  "location": "Remote",
+  "published_at": "2026-12-16T21:21:25.389000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-16T21:34:45.478986Z",
+  "ordering_date": "2026-12-16T21:21:25.389000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/protege/22d77f49-d26e-4d70-8a09-15204fe2bc6b",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
