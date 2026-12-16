@@ -8830,5 +8830,41 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:5e442496-35bf-4133-a419-6f3859ea54e3",
+  "source": "lever",
+  "board_id": "lever:smart-working-solutions",
+  "external_id": "5e442496-35bf-4133-a419-6f3859ea54e3",
+  "employer": "Smart Working Solutions",
+  "employer_provenance": "slug",
+  "title": "Senior Data Engineer (Remote, Full-Time) [AS359]",
+  "title_normalised": "Senior Data Engineer (Remote, Full-Time) [AS359]",
+  "location": "India",
+  "published_at": "2026-12-15T18:31:59.138000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-16T11:10:56.370501Z",
+  "ordering_date": "2026-12-15T18:31:59.138000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/smart-working-solutions/5e442496-35bf-4133-a419-6f3859ea54e3",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   3,
+   2,
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "IN"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
