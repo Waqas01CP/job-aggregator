@@ -35090,5 +35090,71 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:d363e98e-f5a0-490c-9477-af00120e69a1",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "d363e98e-f5a0-490c-9477-af00120e69a1",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Senior Deal Desk Manager",
+  "title_normalised": "Senior Deal Desk Manager",
+  "location": "United States",
+  "published_at": "2026-12-16T22:54:42.825000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-17T04:51:46.254037Z",
+  "ordering_date": "2026-12-16T22:54:42.825000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/d363e98e-f5a0-490c-9477-af00120e69a1",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:b2e19c70-de7f-49a1-9d12-743e5be46f7e",
+  "source": "ashby",
+  "board_id": "ashby:fal-ai",
+  "external_id": "b2e19c70-de7f-49a1-9d12-743e5be46f7e",
+  "employer": "Fal",
+  "employer_provenance": "slug",
+  "title": "Partnerships, Strategic Platforms",
+  "title_normalised": "Partnerships, Strategic Platforms",
+  "location": "San Francisco",
+  "published_at": "2026-12-16T23:49:53.785000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-17T04:51:46.254037Z",
+  "ordering_date": "2026-12-16T23:49:53.785000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/fal-ai/b2e19c70-de7f-49a1-9d12-743e5be46f7e",
+  "url_provenance": "payload",
+  "stated_experience": [
+   7
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
