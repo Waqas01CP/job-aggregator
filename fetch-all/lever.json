@@ -8965,5 +8965,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:dde3d46d-1fff-40ff-a19d-8543dca3fa6b",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "dde3d46d-1fff-40ff-a19d-8543dca3fa6b",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "TikTok Shop Account Manager",
+  "title_normalised": "TikTok Shop Account Manager",
+  "location": "Utah",
+  "published_at": "2026-12-17T15:30:37.009000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-17T18:14:47.527647Z",
+  "ordering_date": "2026-12-17T15:30:37.009000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/dde3d46d-1fff-40ff-a19d-8543dca3fa6b",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
