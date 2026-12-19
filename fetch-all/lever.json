@@ -8998,5 +8998,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:563c95ea-4dc9-4927-83b4-f2094c16f282",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "563c95ea-4dc9-4927-83b4-f2094c16f282",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Warehouse Team Member, ICQA",
+  "title_normalised": "Warehouse Team Member, ICQA",
+  "location": "Greenwood, IN",
+  "published_at": "2026-12-18T19:22:16.986000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-19T04:05:14.176640Z",
+  "ordering_date": "2026-12-18T19:22:16.986000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/563c95ea-4dc9-4927-83b4-f2094c16f282",
+  "url_provenance": "payload",
+  "stated_experience": [
+   18
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
