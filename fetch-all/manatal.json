@@ -22564,5 +22564,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:3851816",
+  "source": "manatal",
+  "board_id": "manatal:wadic-2",
+  "external_id": "3851816",
+  "employer": "Wadic",
+  "employer_provenance": "slug",
+  "title": "HR Executive",
+  "title_normalised": "HR Executive",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-21T21:31:39.744033Z",
+  "ordering_date": "2026-12-21T21:31:39.744033Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/wadic-2/job/Y6R8XV99",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": "on site",
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

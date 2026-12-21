@@ -9031,5 +9031,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:9791789d-a8bc-4c73-97f9-56c4493473b1",
+  "source": "lever",
+  "board_id": "lever:pingwind",
+  "external_id": "9791789d-a8bc-4c73-97f9-56c4493473b1",
+  "employer": "PingWind",
+  "employer_provenance": "slug",
+  "title": "Administrative Assistant",
+  "title_normalised": "Administrative Assistant",
+  "location": "Fort Belvoir",
+  "published_at": "2026-12-21T20:08:20.970000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-21T21:31:39.744033Z",
+  "ordering_date": "2026-12-21T20:08:20.970000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/pingwind/9791789d-a8bc-4c73-97f9-56c4493473b1",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
