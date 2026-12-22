@@ -43,7 +43,7 @@ A recorded board response contains description text. That is the conflict.
 
 Chosen option: "cassettes committed with description fields stripped before commit".
 
-We will record one real response per platform as a cassette. We will strip description fields, replacing each with a short fixed placeholder so the field's presence and type are still exercised. We will commit the sanitised cassettes.
+We will record one real response per platform as a cassette. *(For an aggregator, made-up postings of the real shape since 2026-11-23; see Changes.)* We will strip description fields, replacing each with a short fixed placeholder so the field's presence and type are still exercised. We will commit the sanitised cassettes.
 
 We will enforce this with a pre-commit guard that rejects a cassette containing an unstripped description field, because an instruction is advisory and a hook is not.
 
@@ -75,3 +75,9 @@ Bad, because tests cannot run in a clean checkout or in CI, which removes most o
 ## More Information
 
 Related to ADR-0011, which this decision is shaped to preserve, and ADR-0018, which covers the drift that cassettes cannot detect.
+
+## Changes
+
+| Date | Change | Reason |
+|---|---|---|
+| 2026-11-23 | **An aggregator's cassette is made up, not recorded.** Where this record and ADR-0020 conflict, ADR-0020 wins, since no aggregator content may reach the public repository: nine aggregator cassettes were rewritten as made-up postings in the real response's shape, their employers, titles, identities and links invented and each source's host kept, while an employer board's cassette stays one real response with its descriptions stripped, as this record says. The hook's eighth gate, `tools/aggregator_cassettes.py`, refuses a cassette whose employer is not made up, proven on a real response staged (`33441f8`). The tenth, Hacker News' stories, holds only the hiring account's own monthly threads and stays. Old commits keep the old cassettes | The fifth audit's F2: ten cassettes from nine aggregator platforms were committed on `main` as real responses with their postings' titles, employers and links, `himalayas-browse` since 2026-09-17 and nine from 2026-10-19 to 10-21. ADR-0020 rules that out; this record, older than the aggregators, made no exception for them. Two accepted records in conflict, raised and not resolved by the audit, as ADR-RULES requires. The operator's decisions of 2026-11-23 UTC on the chat's recommendation: "2. recommendation accepted.", ADR-0020 over this record for aggregators; and on rewriting the history, "1. dont rewrite". Recorded by the chat on 2026-12-22, a month late |

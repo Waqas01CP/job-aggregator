@@ -28,12 +28,12 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0012 | No email or search-alert ingestion path | Accepted |
 | 0013 | Three layers, filtered set persisted independently of the display | Accepted, clause reversed by 0030 |
 | 0014 | Weekly status sweep, with a four-status outcome taxonomy | Superseded by 0045 |
-| 0015 | Two measures, and the archive protocol | Accepted; Measure A met at two weeks |
+| 0015 | Two measures, and the archive protocol | Accepted; Measure A met at two weeks, and over version 1.0.0's four weeks |
 | 0016 | Title-only matching against a versioned title pool | Accepted, one clause reversed by 0021, one built by 0051, its deferred rule built by 0058 |
-| 0017 | Sanitised cassettes as adapter test fixtures | Accepted |
+| 0017 | Sanitised cassettes as adapter test fixtures | Accepted; an aggregator's cassette made up, ADR-0020 ruling for aggregators |
 | 0018 | Scheduled contract check against live boards | Accepted, clause reversed by 0036; each platform checked on its own |
 | 0019 | Add aggregator feeds as a second source class | Accepted, clauses reversed by 0026 and 0039; its removal condition tested against 0053; its order for the remaining aggregators replaced by 0059, now 0063 |
-| 0020 | Route raw storage by source class | Accepted, one clause reversed by 0047 |
+| 0020 | Route raw storage by source class | Accepted, one clause reversed by 0047; its guard extended to test cassettes |
 | 0021 | Allowlist-only title matching, with normalisation | Accepted, clause reversed by 0032 |
 | 0022 | Document authority order | Accepted |
 | 0023 | Context artifact set and onboarding order | Accepted, artifact set extended, its open end state decided by 0059, now 0063 |
@@ -41,13 +41,13 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0025 | Auto Memory is not authoritative | Accepted |
 | 0026 | Employer provenance where a payload does not carry it | Accepted |
 | 0027 | Deduplication key normalisation, configured per source | Accepted |
-| 0028 | Per-run fetch budget, and detail fetched once per posting | Accepted; one circuit breaker per platform; the ceiling set from measurement at 400 |
+| 0028 | Per-run fetch budget, and detail fetched once per posting | Accepted; one circuit breaker per platform; the ceiling set from measurement at 400; a status asked about is an answer, not a failure |
 | 0029 | Adapter order after the slice, and Dover dropped | Accepted, adapter order replaced by 0059, now 0063; Manatal and Workable built |
 | 0030 | A rule change backfills the filtered layer | Accepted |
 | 0031 | Personal preferences are configuration, not code | Accepted |
 | 0032 | The seniority rule | Accepted, extended to a source's stated level; Senior no longer drops, by title or level |
 | 0033 | The data branch is the store, local files are working copies | Accepted |
-| 0034 | Airtable gets its own client | Accepted; a job board's own key allowed in the fetch module |
+| 0034 | Airtable gets its own client | Accepted; a job board's own key allowed in the fetch module; a spent month stops the run at once |
 | 0035 | The projection upserts on Identity | Accepted; derived values, a reason field, a fixed row number and who reads classified |
 | 0036 | The contract check reports through the run log | Superseded by 0061 |
 | 0037 | The filtered layer stores rows, the projection groups them | Accepted |
@@ -64,19 +64,20 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0048 | A source is polled no faster than its feed refreshes | Accepted, extends 0006, one assumption failed then restored by 0053; Himalayas back on both runs |
 | 0049 | Architectural rules are guarded by fitness functions, not by prose | Accepted, extended to every Confirmation clause |
 | 0050 | The classification flow, consolidated | Superseded by 0062 |
-| 0051 | Every field a board returns is saved, privately | Accepted |
+| 0051 | Every field a board returns is saved, privately | Accepted; expired Himalayas postings kept, his decision |
 | 0052 | Age is judged once, at first sight | Accepted; Himalayas' date found to be its own listing date |
-| 0053 | Himalayas is polled through its search endpoint | Accepted, narrows one clause of 0005; one assumption failed; cap 80; polled on both runs; the morning walk reads to the age limit |
+| 0053 | Himalayas is polled through its search endpoint | Accepted, narrows one clause of 0005; one assumption failed; cap 130; polled on both runs; a capped walk reads on, and the morning walk reads to the feed's end |
 | 0054 | A scheduled run happens, or it is not silently gone | Accepted |
-| 0055 | The display is cleared by a clock, and by hand | Accepted, built |
+| 0055 | The display is cleared by a clock, and by hand | Accepted, built; the clock at 21 days, a backfilled row's counted from when it is first shown |
 | 0056 | The projection sends the whole layer, and the delta design that will replace it | Superseded by 0060 |
-| 0057 | A posting is shown only if he can take it, and none he can take is lost | Accepted, supersedes 0041; on Hacker News an on-site post in a place it cannot name is closed |
-| 0058 | The description is read once, at fetch, and only what is derived is kept | Accepted; a fourth derived value, who reads the application |
+| 0057 | A posting is shown only if he can take it, and none he can take is lost | Accepted, supersedes 0041; on Hacker News an on-site post in a place it cannot name is closed; five more places closed; a job story's title read for its place |
+| 0058 | The description is read once, at fetch, and only what is derived is kept | Superseded by 0064 |
 | 0059 | Version 1 is the system working for him, on the sources worth having | Superseded by 0063 |
-| 0060 | The projection sends only what differs from `Jobs` | Accepted, supersedes 0056; one read of `Jobs` shared with the sweep |
+| 0060 | The projection sends only what differs from `Jobs` | Accepted, supersedes 0056; one read of `Jobs` shared with the sweep; a scheduled evening sends against the morning's view |
 | 0061 | The contract check reports per source, in its log and in Airtable | Accepted, supersedes 0036 |
-| 0062 | The classification flow, with gone, applied and a reason in `Jobs` | Accepted, supersedes 0050; the rejection tables read only when needed |
-| 0063 | Version 1, its test for done set, and the second wave by who reads the application | Accepted, supersedes 0059; the second wave built, Breezy out on a conclusive read; Python.org and Startup.jobs built, Startup.jobs' seven-day clause set aside by his decision, Hasjob out; CryptoJobsList waits for his key |
+| 0062 | The classification flow, with gone, applied and a reason in `Jobs` | Accepted, supersedes 0050; the rejection tables read only when needed; records counted; a cleared rejection stays his; the copy step on mornings; a language reason; a Startup.jobs posting closed by its own answer |
+| 0063 | Version 1, its test for done set, and the second wave by who reads the application | Accepted, supersedes 0059; the second wave built, Breezy out on a conclusive read; Python.org and Startup.jobs built, Startup.jobs' seven-day clause set aside by his decision, Hasjob out; CryptoJobsList out; version 1.0.0 done, its test a standing check; Cursor out; semantic versioning after 1.0.0 |
+| 0064 | The description's reading, consolidated, with an agency first and two more authorisation wordings | Accepted, supersedes 0058 |
 | RULES | How records are resolved, amended and retired | Accepted |
 
 ## Pending
