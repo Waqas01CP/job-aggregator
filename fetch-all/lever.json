@@ -9062,5 +9062,72 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:e4fc3d0f-6943-4470-afdd-f5d28982f646",
+  "source": "lever",
+  "board_id": "lever:smart-working-solutions",
+  "external_id": "e4fc3d0f-6943-4470-afdd-f5d28982f646",
+  "employer": "Smart Working Solutions",
+  "employer_provenance": "slug",
+  "title": "Computer Vision Engineer (Remote, Contract) {AS358] (PK)",
+  "title_normalised": "Computer Vision Engineer (Remote, Contract) {AS358] (PK)",
+  "location": "Pakistan",
+  "published_at": "2026-12-22T12:04:46.724000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-22T19:50:48.675208Z",
+  "ordering_date": "2026-12-22T12:04:46.724000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/smart-working-solutions/e4fc3d0f-6943-4470-afdd-f5d28982f646",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5,
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:4017ed5c-ce2e-44bb-8a7c-e3c2d54b7006",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "4017ed5c-ce2e-44bb-8a7c-e3c2d54b7006",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Warehouse Operations Manager",
+  "title_normalised": "Warehouse Operations Manager",
+  "location": "Nanticoke, PA",
+  "published_at": "2026-12-22T16:04:13.553000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-22T19:50:48.675208Z",
+  "ordering_date": "2026-12-22T16:04:13.553000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/4017ed5c-ce2e-44bb-8a7c-e3c2d54b7006",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
