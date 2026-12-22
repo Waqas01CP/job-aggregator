@@ -36227,5 +36227,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:035ca2b7-c2ca-4a82-9a4f-47197214f2dc",
+  "source": "ashby",
+  "board_id": "ashby:protege",
+  "external_id": "035ca2b7-c2ca-4a82-9a4f-47197214f2dc",
+  "employer": "Protege",
+  "employer_provenance": "slug",
+  "title": "Data Partner Operations Manager, Healthcare",
+  "title_normalised": "Data Partner Operations Manager, Healthcare",
+  "location": "Remote",
+  "published_at": "2026-12-21T22:44:43.340000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-22T05:45:39.886455Z",
+  "ordering_date": "2026-12-21T22:44:43.340000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/protege/035ca2b7-c2ca-4a82-9a4f-47197214f2dc",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

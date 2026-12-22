@@ -63666,5 +63666,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "greenhouse:5085038101",
+  "source": "greenhouse",
+  "board_id": "greenhouse:veeamsoftware",
+  "external_id": "5085038101",
+  "employer": "Veeam Software",
+  "employer_provenance": "payload",
+  "title": "Senior Sales Systems Engineer",
+  "title_normalised": "Senior Sales Systems Engineer",
+  "location": "Remote, United States",
+  "published_at": "2026-12-21T23:32:00Z",
+  "published_field": "first_published",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-22T05:45:39.886455Z",
+  "ordering_date": "2026-12-21T23:32:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5085038101",
+  "url_provenance": "payload",
+  "stated_experience": [
+   10
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
