@@ -181,20 +181,41 @@ scratchpad.
 **Never bypass the pre-commit hook.** Eight gates, and the reason each exists is
 written above it in `.githooks/pre-commit`. Read the refusal instead.
 
-**A chat ends when the operator says "close this chat", and at no other
-time.** He watches the context with `/context` and decides when it is full
-enough. Those three words are the trigger. A seat does not close itself, does
-not ration its own work against a context budget, and does not suggest
-wrapping up because it feels near the end. Until he says it, the chat
-continues.
+**He chooses how a chat's context is renewed: by compacting it, or by
+saying "close this chat" and starting a fresh one.** For some months, by his
+account of 2026-12-22, he has compacted, because compaction has done the job
+well without spending his quota or losing much; the fresh chat stays his to
+choose again whenever he wants it. A compaction can come at any moment. No
+seat tracks the context window, rations its work against it, asks about it,
+or suggests wrapping up.
 
-**When he says it, the next chat starts fresh rather than compacting.** That
-is the whole point of the keyword: compaction is the thing it exists to
-replace. A compaction summary is self-report with the commands and outputs
-stripped, which is the one input class `CLAUDE.md` refuses to trust, and a
-summary of a summary is how a wrong number becomes permanent. Reading the
-files in the reading order costs about 73,000 bytes, measured 2026-09-22, and
-buys a seat whose every claim traces to a file.
+**A chat ends when he says "close this chat", and at no other time.** A seat
+does not close itself. When he says it, the next chat starts fresh rather
+than compacting: that is the point of the keyword. A compaction summary is
+self-report with the commands and outputs stripped, which is the one input
+class `CLAUDE.md` refuses to trust, and a summary of a summary is how a wrong
+number becomes permanent. Reading the files in the reading order costs about
+73,000 bytes, measured 2026-09-22, and buys a seat whose every claim traces
+to a file. When he works this way he watches the context with `/context` and
+decides when it is full enough.
+
+**Each seat keeps working notes in one private file under `briefs/`, which
+git ignores, and writes to it as it works:** the implementing seat in
+`briefs/implementing-notes.md`, the architecture chat in
+`briefs/architecture-notes.md`, the audit seat in `briefs/audit-notes.md`. It
+writes there at once what a summary would lose: his exact words on a point,
+why something was rejected, a number and where it came from, an idea half
+tested, a trap, a promise made to him, and any outside report it has checked,
+with its checks. Not what `STATE.md`, a log, `CHAT_STATE.md` or a handoff
+already holds, and never a key, a token or an Airtable ID. When a piece of
+work ends, what should last moves to its proper file and the notes are
+cleared.
+
+**After a compaction, before acting, a seat reads its instruction file, its
+handoff, its notes and `git status`.** A permission, number or status that
+only the summary holds is unproven until a file shows it. On 2026-09-25 a
+summary called a push permission standing, and the seat pushed against a
+brief that said the operator pushes.
 
 **One implementing seat at a time.** When a new one is initialised the old one
 is closed, because two seats committing to the same working copy is how a
@@ -212,6 +233,7 @@ this file. This one holds only who does what.
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-22 | Compaction is his to choose at any time, beside "close this chat" and a fresh chat, which keep their meaning and their reason; each seat keeps private working notes under `briefs/` as it works; a seat rereads its files after a compaction | The operator's practice, his words of 2026-12-17: "i have been using the compaction but making sure that the nuanced info is always saved like on a scratchpad or temporary .txt file", and "compaction can happen anytime as i do not keep track of context window"; and of 2026-12-22, approving the chat's wording: "the compaction rule was there and should be there in case i decide to reuse it again". The push of 2026-09-25 on a summary's word, the old rule's reason, is answered by the reread. The architecture chat lost two outside reports to its own compacted context after 2026-11-23, which a notes file would have kept. Brought by the Working Method steward's brief of 2026-12-22. The file's `verified:` date is unchanged: only these lines were re-checked |
 | 2026-11-23 | Eight gates: the eighth refuses an aggregator's real response as a cassette | ADR-0020's guard, Brief 20, decision 2, the operator's of 2026-11-23 |
 | 2026-11-23 | Seven gates, not six, in the row of checks and in "Never bypass the pre-commit hook" | The hook's seventh gate, every mutation's find checked at the commit: Brief 20, decision 7, the operator's yes of 2026-11-23 |
 | 2026-10-15 | The recheck row reads `CHAT_STATE.md`'s "The seats" section, and that section is no longer said to lack the fourth seat. `verified:` unchanged: only these two lines were checked | The chat renamed its "Three seats" section on 2026-10-09 when it added the audit seat, so the row pointed at a heading that no longer exists. Brief 11, item 7. A partial check updates no date, by this file's own rule |
