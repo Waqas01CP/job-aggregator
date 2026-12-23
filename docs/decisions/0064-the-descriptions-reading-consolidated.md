@@ -46,7 +46,7 @@ New:
 - A figure with a decimal is rare. **Measured** 2026-11-23 over 44,926 saved descriptions: 50 state one. The seat's breakdown of the figures, which sums to 51, so one description states two: 1.5 thirty-five times, 3.5 nine times, 4.5 and 2.5 twice each, 9.6 twice and 3.6 once; read as its whole part, 1 kept posting's verdict changes. Read as written, 3.5 and 3.6 would be over three as well; how many kept postings that would change is not measured, since nothing is to be built.
 - 3.5 years is over his limit of 3, and decimals stay unread. **Stated**, 2026-12-22: "yes 3.5 is more than 3.", his answer to the chat's question whether 3.5 should count as over his limit, put with its recommendation to leave decimals unread; and, asked the same day whether he meant the reader to be built, "i meant to leave it as in 3.5 is above the 3 limit i placed."
 - An agency's founder or engineer writing in the first person is rare. **Measured** by the fifth audit, 2026-11-05, over 27,510 saved descriptions: none.
-- The two authorisation wordings change few postings. **Measured** 2026-11-23: 2 of the 51 kept postings stating a restriction, 1 of them then in `Jobs`. Over every saved description, **not yet measured**.
+- The two authorisation wordings change few postings. **Measured** 2026-11-23: 2 of the 51 kept postings stating a restriction, 1 of them then in `Jobs`. Over every saved description, **not yet measured**. *(Measured 2026-12-23 over 71,466: 2 drop, neither then in `Jobs`. Changes.)*
 - Years stated in another language belong to postings he rejects on language. **Measured** 2026-11-23: each of the 14 such rows is written wholly in that language; and **stated**, his "acceptable" of 2026-12-22 to the chat's recommendation of no rule.
 
 ## Considered Options
@@ -95,7 +95,7 @@ A pattern that misses a phrasing keeps a job he cannot take. A pattern that misr
 
 **Agency first changed no label** when it was built on 2026-11-23 (`62bc45d`), the audit having found no description it would change.
 
-The two wordings are decided and not yet built. They are to be built in Brief 22, measured over every saved description and listed by row before they are switched on, and a stored row is judged again by the re-read.
+The two wordings are decided and not yet built. *(Built 2026-12-23, `ff30541`. Changes.)* They are to be built in Brief 22, measured over every saved description and listed by row before they are switched on, and a stored row is judged again by the re-read.
 
 A posting asking years in another language stays in his table until he rejects it on language.
 
@@ -163,3 +163,4 @@ Evidence: the implementing seat's report on Brief 21, 2026-11-23, for the decima
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-23 | **The two requirement wordings built** (`ff30541`): a requirement of eligibility or authorisation to work in a place, its place ending before the words that say it is required, and the same with a comma after "to work in", read for any place. **And a place that ends in a function word is no requirement**: the reader had taken "working in person" as a requirement in "in", and "a", "the", "this" and others likewise, which kept postings whose real requirement was closed, since a requirement the rules cannot read keeps its posting | The implementing seat's report on Brief 22, measured over every saved description (71,466) and the 1,266 postings the layer held, the reader as edited against the reader as committed: 2 postings drop, neither then in `Jobs`, each requiring work authorisation in the United States; 111 readings change in all, almost all junk words gone, no other verdict changing. The junk was found while measuring, on 64 postings in the layer, and is why the posting behind the second wording had reached `Jobs`. Tested on sentences of the same shape for Canada, the European Union, Germany and Spain; four mutations and one re-pointed, all caught. The Confirmation clause on the two wordings is held by those tests (`tests/confirmations.py`, `11957de`, `ff30541`). The re-read ran on the first scheduled run after it, 2026-12-23T19:29Z: 71,603 saved postings read again, none unparseable |
