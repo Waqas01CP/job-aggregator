@@ -1,0 +1,26 @@
+[
+ {
+  "label": "a missed slot is never a row",
+  "path": "src/health.py",
+  "find": "            if not any(s == name and slot <= at < slot + SLOT_GRACE for at, s in recorded):",
+  "replace": "            if False:"
+ },
+ {
+  "label": "slots are checked from before the first recorded one",
+  "path": "src/health.py",
+  "find": "    since = max(min(at for at, _ in recorded), now - timedelta(days=WINDOW_DAYS))",
+  "replace": "    since = now - timedelta(days=WINDOW_DAYS)"
+ },
+ {
+  "label": "a window gap is never a row",
+  "path": "src/health.py",
+  "find": "                    and oldest > previous):",
+  "replace": "                    and oldest > previous and False):"
+ },
+ {
+  "label": "the run log does not record its slot",
+  "path": "src/run.py",
+  "find": "            \"slot\": self.slot,\n",
+  "replace": ""
+ }
+]

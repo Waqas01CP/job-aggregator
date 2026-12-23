@@ -141,6 +141,84 @@ def run_events(log):
     return out
 
 
+# The fetch workflow's scheduled slots, `.github/workflows/fetch.yml`'s two
+# crons and the RUN_SLOT names it gives them (a test holds the two together).
+# Version 1.0.0's "every scheduled run happens", his answer of 2026-12-23:
+# GitHub never started 2 of 286 slots from 2026-09-17 to 12-23 and started
+# the rest a median 5.4 hours late, the worst 22.6; a slot with no run is
+# made seen here.
+SLOTS = (("morning", 0, 0), ("evening", 13, 0))
+# A run belongs to the slot of its name at most this long before it; a slot
+# with none by then never ran. Starts of up to 22.6 hours were measured.
+SLOT_GRACE = timedelta(hours=24)
+# The feeds that serve a fixed window, newest first, and its size: a run that
+# reads a full window whose oldest posting is newer than the board's last
+# good run may have missed postings between them. Measured on 196 run logs to
+# 2026-12-23: never yet. Boards read whole, or walked to a mark, cannot.
+WINDOWS = {"hnjobs": 100, "remoteok": 100, "weworkremotely": 100, "jobgether": 25}
+
+
+def _at(when):
+    try:
+        return datetime.fromisoformat(str(when).replace("Z", "+00:00")).astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+
+def slot_events(run_logs, now):
+    """A row for each scheduled slot of the last week no run was started
+    for, counted only from the first run that recorded its slot, so the logs
+    of before cannot read as missed slots."""
+    recorded = [(_at(log.get("run_at")), log.get("slot")) for log in run_logs
+                if isinstance(log, dict) and "slot" in log and _at(log.get("run_at"))]
+    if not recorded:
+        return []
+    since = max(min(at for at, _ in recorded), now - timedelta(days=WINDOW_DAYS))
+    out = []
+    day = since.replace(hour=0, minute=0, second=0, microsecond=0)
+    while day <= now:
+        for name, hour, minute in SLOTS:
+            slot = day.replace(hour=hour, minute=minute)
+            if slot < since or slot + SLOT_GRACE > now:
+                continue
+            if not any(s == name and slot <= at < slot + SLOT_GRACE for at, s in recorded):
+                stamp = slot.strftime("%Y-%m-%dT%H:%MZ")
+                out.append(row(stamp, FETCH, "schedule", "missed slot",
+                               "no %s run was started for the slot of %s within %d hours; GitHub "
+                               "starts scheduled runs best-effort, and the next run read on from "
+                               "where the last left off" % (name, stamp,
+                                                            SLOT_GRACE.total_seconds() // 3600),
+                               "slot %s %s" % (stamp, name)))
+        day += timedelta(days=1)
+    return out
+
+
+def window_events(run_logs):
+    """A row for each run that read a fixed-window feed's whole window and
+    found its oldest posting newer than the board's last good run: postings
+    published between may never have been read."""
+    out, last = [], {}
+    logs = sorted((log for log in run_logs if isinstance(log, dict) and _at(log.get("run_at"))),
+                  key=lambda log: _at(log["run_at"]))
+    for log in logs:
+        for board in log.get("boards") or []:
+            if board.get("status") != "ok":
+                continue
+            name = board.get("board") or ""
+            size = WINDOWS.get(name.split(":")[0])
+            previous, oldest = last.get(name), _at(board.get("oldest_published"))
+            if (size and previous and oldest and (board.get("fetched") or 0) >= size
+                    and oldest > previous):
+                out.append(row(log["run_at"], FETCH, name, "window gap",
+                               "the feed's whole window of %d postings reached back only to %s, "
+                               "after the board's last good run at %s: postings published "
+                               "between may not have been read"
+                               % (size, board.get("oldest_published"), previous.isoformat()),
+                               "window %s %s" % (log["run_at"], name)))
+            last[name] = _at(log["run_at"])
+    return out
+
+
 def sent_keys(run_logs):
     sent = set()
     for log in run_logs:
@@ -162,6 +240,13 @@ def pending(run_logs, contract_logs, now):
             if r[KEY_FIELD] not in sent and r[KEY_FIELD] not in seen:
                 seen.add(r[KEY_FIELD])
                 rows.append(r)
+    # Across runs, not of one: a slot no run was started for, and a feed's
+    # window that did not reach back to the run before.
+    for r in slot_events(run_logs, now) + window_events(run_logs):
+        if (r[KEY_FIELD] not in sent and r[KEY_FIELD] not in seen
+                and recent(r["When"], since)):
+            seen.add(r[KEY_FIELD])
+            rows.append(r)
     rows.sort(key=lambda r: (r["When"] or "", r[KEY_FIELD]))
     return rows
 

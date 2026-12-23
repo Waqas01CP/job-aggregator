@@ -147,5 +147,78 @@ class TestSentOnce(unittest.TestCase):
                          ["2026-10-05", "2026-10-07"])
 
 
+class TestScheduledSlots(unittest.TestCase):
+    """His answer of 2026-12-23 on version 1.0.0's "every scheduled run
+    happens": a slot GitHub never started is made seen, and a fixed-window
+    feed that may have missed postings between two runs too."""
+
+    def test_the_slots_are_the_workflows_crons_and_run_slot_names(self):
+        """The constant and the workflow cannot drift apart unseen."""
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(root, ".github", "workflows", "fetch.yml"), encoding="utf-8") as f:
+            text = f.read()
+        for name, hour, minute in health.SLOTS:
+            cron = "%d %d * * *" % (minute, hour)
+            self.assertIn('- cron: "%s"' % cron, text)
+            self.assertIn("github.event.schedule == '%s' && '%s'" % (cron, name), text)
+
+    def test_a_slot_no_run_was_started_for_is_a_row_once_its_day_has_passed(self):
+        """The case built to defeat it: a run 20 hours late still counts for
+        its slot, and the evening of 12-02 has none. Mutation: "a missed slot
+        is never a row"."""
+        now = datetime(2026, 12, 4, 6, 0, tzinfo=timezone.utc)
+        logs = [run_log("2026-12-01T05:00:00Z", slot="morning"),
+                run_log("2026-12-01T19:00:00Z", slot="evening"),
+                run_log("2026-12-02T20:00:00Z", slot="morning"),
+                run_log("2026-12-03T05:00:00Z", slot="morning"),
+                run_log("2026-12-03T14:00:00Z", slot="evening")]
+        rows = health.slot_events(logs, now)
+        self.assertEqual([r["Key"] for r in rows], ["slot 2026-12-02T13:00Z evening"])
+        self.assertEqual(rows[0]["Status"], "missed slot")
+
+    def test_logs_from_before_slots_were_recorded_raise_nothing(self):
+        """Mutation: "slots are checked from before the first recorded one"."""
+        now = datetime(2026, 12, 4, 6, 0, tzinfo=timezone.utc)
+        logs = [run_log("2026-12-01T05:00:00Z"), run_log("2026-12-03T14:00:00Z", slot="evening")]
+        self.assertEqual(health.slot_events(logs, now), [])
+        self.assertEqual(health.slot_events([run_log("2026-12-03T14:00:00Z")], now), [])
+
+    def test_a_full_window_that_did_not_reach_the_run_before_is_a_row(self):
+        """A fixed feed read whole, its oldest posting after the board's last
+        good run; not when the window was not full, nor for a board read
+        whole. Mutation: "a window gap is never a row"."""
+        def board(name, fetched, oldest):
+            return {"board": name, "status": "ok", "fetched": fetched, "oldest_published": oldest}
+        logs = [run_log("2026-12-01T05:00:00Z", boards=[board("remoteok:remoteok-feed", 100,
+                                                              "2026-11-28T00:00:00Z"),
+                                                        board("jobgether:pakistan", 24,
+                                                              "2026-11-28T00:00:00Z"),
+                                                        board("greenhouse:careem", 3,
+                                                              "2026-11-28T00:00:00Z")]),
+                run_log("2026-12-02T05:00:00Z", boards=[board("remoteok:remoteok-feed", 100,
+                                                              "2026-12-01T09:00:00Z"),
+                                                        board("jobgether:pakistan", 24,
+                                                              "2026-12-01T09:00:00Z"),
+                                                        board("greenhouse:careem", 3,
+                                                              "2026-12-01T09:00:00Z")])]
+        rows = health.window_events(logs)
+        self.assertEqual([r["Key"] for r in rows],
+                         ["window 2026-12-02T05:00:00Z remoteok:remoteok-feed"])
+        logs[1]["boards"][0]["oldest_published"] = "2026-11-30T09:00:00Z"
+        self.assertEqual(health.window_events(logs), [])
+
+    def test_both_reach_pending_once(self):
+        now = datetime(2026, 12, 4, 6, 0, tzinfo=timezone.utc)
+        logs = [run_log("2026-12-01T19:00:00Z", slot="evening"),
+                run_log("2026-12-03T05:00:00Z", slot="morning")]
+        keys = [r["Key"] for r in health.pending(logs, [], now)]
+        self.assertIn("slot 2026-12-02T00:00Z morning", keys)
+        self.assertEqual(len(keys), len(set(keys)))
+        sent = logs + [run_log("2026-12-04T05:00:00Z", slot="morning",
+                               health={"sent": keys})]
+        self.assertEqual([r["Key"] for r in health.pending(sent, [], now)
+                          if r["Key"].startswith("slot")], [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

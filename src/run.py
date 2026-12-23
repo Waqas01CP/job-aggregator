@@ -1484,6 +1484,10 @@ class Run:
             # the rules of its day.
             "commit": storage.code_commit(),
             "test_mode": self.test_mode,
+            # The scheduled slot that started this run, or the dispatch's: what
+            # src/health.py checks every slot against (his answer of 2026-12-23
+            # on "every scheduled run happens"). Until then no run log said.
+            "slot": self.slot,
             "boards": sorted(self.board_logs, key=lambda l: l["board"]),
             "totals": {
                 "fetched": sum(l["fetched"] for l in self.board_logs),
