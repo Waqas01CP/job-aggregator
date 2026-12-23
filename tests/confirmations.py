@@ -341,3 +341,30 @@ CONFIRMATIONS["0062"] = dict(CONFIRMATIONS["0050"], **{
         "test_run.TestTheCeiling.test_at_the_ceiling_the_display_stops_and_the_fetch_is_stored",
         "test_run.TestTheCeiling.test_a_ceiling_above_the_allowance_is_refused"]},
 })
+
+# ADR-0064 supersedes ADR-0058 (2026-12-22): three leads word for word, held by
+# the same tests; the first widened to labels from a configured list, as
+# ADR-0058's own annotation of 2026-10-19 allowed, and held by the label tests
+# beside its own; and two new. The agency order is held since `62bc45d`; the
+# two requirement wordings are unbuilt until Brief 22's item 4 builds them.
+# ADR-0058's own entries stay, since every record from ADR-0050 on is read.
+CONFIRMATIONS["0064"] = {
+    "No derived value may be anything but a number, a configured place name, a flag or a "
+    "label from a configured list.": {"tests": CONFIRMATIONS["0058"][
+        "No derived value may be anything but a number, a configured place name or a flag."]["tests"]
+        + ["test_description.TestWhoReads.test_the_labels_are_the_closed_list_in_their_order",
+           "test_description.TestTheRowKeepsNoWords."
+           "test_who_reads_keeps_the_label_and_never_the_name_or_the_address"]},
+    "The experience rule's edges": CONFIRMATIONS["0058"]["The experience rule's edges"],
+    '"No visa sponsorship" must never set a required place.':
+        CONFIRMATIONS["0058"]['"No visa sponsorship" must never set a required place.'],
+    "Each of the two requirement wordings of 2026-12-22 must set its place.": {
+        "unbuilt": "the two wordings are built in Brief 22's item 4, measured first"},
+    "A posting with no description must be kept.":
+        CONFIRMATIONS["0058"]["A posting with no description must be kept."],
+    "An agency writing for a client must be labelled an agency, whoever writes for it, and a "
+    "founder naming a recruiter must stay a founder.": {"tests": [
+        "test_description.TestWhoReads.test_an_agencys_own_founder_or_engineer_reads_as_the_agency",
+        "test_description.TestWhoReads."
+        "test_a_posting_saying_several_things_is_labelled_by_the_first_in_order"]},
+}
