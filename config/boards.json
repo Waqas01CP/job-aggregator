@@ -290,13 +290,6 @@
     },
     {
       "platform": "ashby",
-      "slug": "cursor",
-      "employer_alias": "Cursor",
-      "normalisations": [],
-      "note": "Found through the a16z Speedrun talent network's feed, read once for discovery on 2026-10-20 (research 0006, ADR-0063's Changes): read once through the real adapter and chain that day, 7 kept dated at reading, 7 on November's rules. Not in the operator's registry file."
-    },
-    {
-      "platform": "ashby",
       "slug": "elevenlabs",
       "employer_alias": "ElevenLabs",
       "normalisations": [],

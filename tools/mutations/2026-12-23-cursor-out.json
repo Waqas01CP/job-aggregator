@@ -1,0 +1,8 @@
+[
+ {
+  "label": "Cursor's board stays",
+  "path": "config/boards.json",
+  "find": "    {\n      \"platform\": \"ashby\",\n      \"slug\": \"elevenlabs\",",
+  "replace": "    {\n      \"platform\": \"ashby\",\n      \"slug\": \"cursor\",\n      \"employer_alias\": \"Cursor\",\n      \"normalisations\": []\n    },\n    {\n      \"platform\": \"ashby\",\n      \"slug\": \"elevenlabs\","
+ }
+]

@@ -42,7 +42,9 @@ DISCOVERED = {("ashby", "livekit"), ("ashby", "clickhouse"), ("ashby", "mastra")
               ("lever", "postera")}
 # Found through the a16z Speedrun talent network's feed, read once for
 # discovery on 2026-10-20 (Brief 18, item 5): each keeps a posting read fresh.
-DISCOVERED |= {("ashby", "cursor"), ("ashby", "elevenlabs"), ("ashby", "vesta"),
+# Cursor's board is out since 2026-12-23, the operator's decision of 12-22: it
+# answered 404 on every run from 2026-12-01 and Cursor listed no roles.
+DISCOVERED |= {("ashby", "elevenlabs"), ("ashby", "vesta"),
                ("ashby", "quora"), ("ashby", "realmalliance"), ("ashby", "espa"),
                ("ashby", "fal-ai"), ("ashby", "intangible.ai"), ("ashby", "protege"),
                ("ashby", "socket"), ("ashby", "sola"), ("greenhouse", "sourcegraph91"),
@@ -68,13 +70,14 @@ class TestRealConfig(unittest.TestCase):
         Manatal adds nine, on 2026-10-07, Workable six, on 2026-10-08,
         SmartRecruiters two, on 2026-10-17, and Ashby two, on 2026-10-17; and
         four found through the second wave, on 2026-10-18; and fourteen
-        through the a16z Speedrun network's feed, on 2026-10-20.
+        through the a16z Speedrun network's feed, on 2026-10-20, of which
+        Cursor's left on 2026-12-23, its board gone since 12-01.
         Himalayas is the conditional
         aggregator from ADR-0019, not an employer board, so it is counted
         separately."""
         ats = [b for b in self.boards if b.source_class == "ats"]
         aggregators = [b for b in self.boards if b.source_class == "aggregator"]
-        self.assertEqual(len(ats), 48)
+        self.assertEqual(len(ats), 47)
         # The search endpoint filtered to the operator's country, since
         # 2026-09-26: the slug is the country.
         self.assertEqual([b.slug for b in aggregators],
