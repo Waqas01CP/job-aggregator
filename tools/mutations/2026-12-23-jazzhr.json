@@ -1,0 +1,32 @@
+[
+ {
+  "label": "JazzHR's company is not read from the feed",
+  "path": "src/adapters/jazzhr.py",
+  "find": "    return {\"company\": (root.findtext(\"company\") or \"\").strip() or None,",
+  "replace": "    return {\"company\": None,"
+ },
+ {
+  "label": "a closed JazzHR posting is kept",
+  "path": "src/adapters/jazzhr.py",
+  "find": "        if _text(entry.get(\"status\")).lower() != \"open\":",
+  "replace": "        if False:"
+ },
+ {
+  "label": "JazzHR's date is trusted",
+  "path": "src/normalise.py",
+  "find": "UNCONFIRMED_PUBLISHED = frozenset({\"lever\", \"jazzhr\"})",
+  "replace": "UNCONFIRMED_PUBLISHED = frozenset({\"lever\"})"
+ },
+ {
+  "label": "a JazzHR posting is shown without its source",
+  "path": "src/adapters/jazzhr.py",
+  "find": "            source=PLATFORM,\n            board_id=board.board_id,\n            employer=company,",
+  "replace": "            source=\"unknown\",\n            board_id=board.board_id,\n            employer=company,"
+ },
+ {
+  "label": "JazzHR's feed is fetched as JSON",
+  "path": "src/adapters/jazzhr.py",
+  "find": "def decode(text):",
+  "replace": "def _decode(text):"
+ }
+]

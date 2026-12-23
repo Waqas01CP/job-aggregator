@@ -25,7 +25,7 @@ from src import contract, storage
 from src.adapters import greenhouse, himalayas, lever
 from src.config import Board
 from src.http_client import HttpClient
-from tests.test_adapters import HASJOB_ATOM, PYTHONORG_RSS, WWR_RSS, cassette
+from tests.test_adapters import HASJOB_ATOM, JAZZHR_XML, PYTHONORG_RSS, WWR_RSS, cassette
 
 NOW = datetime(2026, 9, 24, 6, 30, tzinfo=timezone.utc)
 LATER = datetime(2026, 9, 25, 6, 30, tzinfo=timezone.utc)
@@ -44,7 +44,8 @@ WWR = Board(platform="weworkremotely", slug="wwr-feed")
 PYO = Board(platform="pythonorg", slug="pythonorg-feed")
 HJ = Board(platform="hasjob", slug="hasjob-feed")
 SJ = Board(platform="startupjobs", slug="sj-workplace-remote")
-BOARDS = [GH, LV, HIM, MN, WK, SR, AB, HN, HNJ, JB, RO, WWR, PYO, HJ, SJ]
+JZ = Board(platform="jazzhr", slug="10pearls", employer_alias="10Pearls")
+BOARDS = [GH, LV, HIM, MN, WK, SR, AB, HN, HNJ, JB, RO, WWR, PYO, HJ, SJ, JZ]
 # The requests a check makes: one a platform, one more for each whose
 # description is a request of its own, and one more for each found by a
 # first request, Hacker News' thread.
@@ -106,7 +107,8 @@ def responses():
             "remote-jobs.rss": WWR_RSS,
             "python.org/jobs/feed": PYTHONORG_RSS,
             "hasjob.co/feed": HASJOB_ATOM,
-            "api.startup.jobs/v1/jobs": cassette("startupjobs-remote.json")}
+            "api.startup.jobs/v1/jobs": cassette("startupjobs-remote.json"),
+            "app.jazz.co/feeds/export/jobs": JAZZHR_XML}
 
 
 def client(routes, max_attempts=1, budget=contract.PER_PLATFORM_BUDGET):
@@ -165,10 +167,10 @@ class TestConsumedFields(unittest.TestCase):
     that is read, and the check would watch the wrong thing."""
 
     def test_each_adapter_declares_exactly_what_it_reads(self):
-        from src.adapters import (ashby, hackernews, hasjob, hnjobs, jobicy, pythonorg,
+        from src.adapters import (ashby, hackernews, hasjob, hnjobs, jazzhr, jobicy, pythonorg,
                                   remoteok, smartrecruiters, startupjobs, weworkremotely)
         for module in (greenhouse, lever, himalayas, smartrecruiters, ashby, hackernews,
-                       hnjobs, jobicy, remoteok, weworkremotely, pythonorg, hasjob,
+                       hnjobs, jobicy, remoteok, weworkremotely, pythonorg, hasjob, jazzhr,
                        startupjobs):
             with self.subTest(adapter=module.PLATFORM):
                 declared = {path.split(".")[-1]

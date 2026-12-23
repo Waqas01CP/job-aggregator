@@ -25,11 +25,11 @@ DEFAULT_PATH = os.path.join(REPO_ROOT, "config", "boards.json")
 # on 2026-10-17. Hacker News' thread and job stories, ADR-0063's second wave,
 # on 2026-10-18; Jobicy, RemoteOK and We Work Remotely the same day.
 # Python.org's job board, Hasjob and Startup.jobs' API from research 0006,
-# on 2026-10-20.
+# on 2026-10-20. JazzHR's company feeds from research 0007, on 2026-12-23.
 PLATFORMS = frozenset({"greenhouse", "lever", "himalayas", "manatal", "workable",
                        "smartrecruiters", "ashby", "hackernews", "hnjobs", "jobicy",
                        "remoteok", "weworkremotely", "pythonorg", "hasjob",
-                       "startupjobs"})
+                       "startupjobs", "jazzhr"})
 
 # Every normalisation that may be named by a board entry. A name outside this
 # set is a typo, and a typo that silently did nothing would be invisible: the

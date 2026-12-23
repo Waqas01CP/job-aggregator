@@ -446,6 +446,13 @@
       "employer_alias": "Burq",
       "normalisations": [],
       "note": "Research 0007's Karachi discovery pass, 2026-12-23, through Workable's cross-company search: 22 postings, 1 kept read fresh, Lahore. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "jazzhr",
+      "slug": "10pearls",
+      "employer_alias": "10Pearls",
+      "normalisations": [],
+      "note": "Research 0007, table B: JazzHR, built 2026-12-23 on the operator's yes to the sources the seat proposed. Its company feed read once through the new adapter and the real chain that day: 33 postings, 1 kept read fresh, Karachi, Lahore and Islamabad. Enterprise64, VentureDive and Digital Auxilius, read the same way, kept none and are not added. Not in the operator's registry file."
     }
   ]
 }

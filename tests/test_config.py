@@ -81,13 +81,13 @@ class TestRealConfig(unittest.TestCase):
         through the a16z Speedrun network's feed, on 2026-10-20, of which
         Cursor's left on 2026-12-23, its board gone since 12-01; and five
         from research 0007's table A, and five from its Karachi discovery
-        pass, on 2026-12-23.
+        pass, and 10Pearls on JazzHR, on 2026-12-23.
         Himalayas is the conditional
         aggregator from ADR-0019, not an employer board, so it is counted
         separately."""
         ats = [b for b in self.boards if b.source_class == "ats"]
         aggregators = [b for b in self.boards if b.source_class == "aggregator"]
-        self.assertEqual(len(ats), 57)
+        self.assertEqual(len(ats), 58)
         # The search endpoint filtered to the operator's country, since
         # 2026-09-26: the slug is the country.
         self.assertEqual([b.slug for b in aggregators],
@@ -143,7 +143,7 @@ class TestRealConfig(unittest.TestCase):
                          {"greenhouse", "lever", "himalayas", "manatal", "workable",
                           "smartrecruiters", "ashby", "hackernews", "hnjobs", "jobicy",
                           "remoteok", "weworkremotely", "pythonorg",
-                          "startupjobs"})
+                          "startupjobs", "jazzhr"})
 
     def test_source_class_separates_employer_boards_from_aggregators(self):
         """ADR-0020 routes raw storage by source class: employer rows to the

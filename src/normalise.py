@@ -47,9 +47,10 @@ FIELDS = (
 
 
 # Sources whose date field is not proven to mean publication: Lever's
-# `createdAt`. The age rule never drops their rows, and a paginated walk never
-# stops on their age.
-UNCONFIRMED_PUBLISHED = frozenset({"lever"})
+# `createdAt`, and since 2026-12-23 JazzHR's, the timestamp its posting ids
+# begin with (src/adapters/jazzhr.py). The age rule never drops their rows, and
+# a paginated walk never stops on their age.
+UNCONFIRMED_PUBLISHED = frozenset({"lever", "jazzhr"})
 
 
 class NormaliseError(Exception):

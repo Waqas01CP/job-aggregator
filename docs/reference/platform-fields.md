@@ -494,6 +494,25 @@ Measured over the 8,225 remote and Pakistani jobs of 2026-10-06 to 10-19, read 2
 
 **What the chain keeps:** 35 with their real dates, 44 dated at their reading, as a daily poller sees them, and 61 on November's rules; 60 of the 61 remote with no country stated, so some may limit their region only in their text. The title rule drops 7,455, seniority 503, location 132, experience 66, authorisation 13 and the annotation-vendor rule 12. **About 585 remote jobs a day, so about 12 pages a run after its first**; a first walk back to the age limit is about 82 pages, past the run's cap of 80 once, which the run logs and warns of.
 
+## JazzHR
+
+Research 0007's table B, built 2026-12-23 on the operator's yes (Brief 22, item 9). `app.jazz.co/feeds/export/jobs/<company>`, the company's open postings as the XML JazzHR offers for job-board syndication, one request a run, fetched as text and decoded by the adapter. Its robots rules disallow only `/cb` for every crawler; JazzHR's own terms page did not resolve when read on 2026-12-23, and the career pages carry no terms, so under the access rule of 2026-12-22 it is allowed, recorded as unread. An employer board, so its rows go to the public data branch. One board: `10pearls`; Enterprise64, VentureDive and Digital Auxilius, read the same way, kept nothing and are not added.
+
+Measured over 10Pearls' 33 postings of 2026-12-23 `[VERIFIED]`:
+
+| Field | Present | Read | Notes |
+|---|---|---|---|
+| `id` | 100% | yes | `job_<YYYYMMDDhhmmss>_<code>`; the identity, and **its timestamp the date**, as UTC, meaning unconfirmed: the posting pages show no date to check it by, so the source is in `UNCONFIRMED_PUBLISHED` and the age rule never drops it |
+| `status` | 100% | yes | "Open" on 33 of 33; any other is left out and counted |
+| `title` | 100% | yes | |
+| `url` | 100% | yes | the posting's page on `<company>.applytojob.com` |
+| `city`, `state`, `country` | 100% | yes | joined as the place, as written |
+| `description` | 100% | **yes** | stripped from every cassette |
+| the feed's `company` | 1 a feed | yes | the employer; the board's alias when absent |
+| `type`, `experience`, `department`, `buttons` and the rest | | no | `experience` ("Experienced", "Mid Level", "Senior Manager/Supervisor") is not read as a level: measured on no other company yet |
+
+**What the chain keeps:** 1 of 33 read fresh, Karachi, Lahore and Islamabad; the title rule drops 26, experience 4, seniority 2.
+
 ## What each API accepts
 
 From each provider's own documentation, read 2026-10-02 `[outside this

@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src.adapters import (ashby, greenhouse, hackernews, hasjob, hnjobs, jobicy, lever, manatal,
+from src.adapters import (ashby, greenhouse, hackernews, hasjob, hnjobs, jazzhr, jobicy, lever, manatal,
                           pythonorg, remoteok, smartrecruiters, startupjobs, weworkremotely,
                           workable)
 from src.adapters.base import AdapterError, Posting
@@ -1017,6 +1017,70 @@ class TestPythonOrg(unittest.TestCase):
         self.assertEqual(pythonorg.parse({"items": [dict(self.payload["items"][0],
                                                          link="https://x.test/")]},
                                          PYTHONORG_BOARD).postings, [])
+
+
+JAZZHR_BOARD = Board(platform="jazzhr", slug="10pearls", employer_alias="10Pearls")
+JAZZHR_XML = ("<jobs><publisher>JazzHR</publisher><company>Acme Labs</company>"
+              "<job><id>job_20261222131102_ABCDEFGHIJKLMNOP</id><status>Open</status>"
+              "<title>AI Engineer</title><url>https://acme.applytojob.com/apply/abc/AI-Engineer</url>"
+              "<city>Karachi</city><state></state><country>Pakistan</country>"
+              "<description>&lt;p&gt;Text&lt;/p&gt;</description><buttons>x</buttons></job>"
+              "<job><id>job_20261101090000_QRSTUVWXYZABCDEF</id><status>Closed</status>"
+              "<title>Data Engineer</title><url>https://acme.applytojob.com/apply/def/Data</url>"
+              "<city></city><state></state><country>Pakistan</country><description></description>"
+              "</job></jobs>")
+
+
+class TestJazzHR(unittest.TestCase):
+    """JazzHR, through a company's XML job feed (Brief 22, item 9). Cassette:
+    10Pearls' feed of 2026-12-23, six postings, as its adapter decodes it,
+    sanitised."""
+
+    def setUp(self):
+        self.payload = cassette("jazzhr-10pearls.json")
+
+    def one(self, **extra):
+        return jazzhr.parse({"company": "10Pearls", "jobs": [dict(self.payload["jobs"][0], **extra)]},
+                            JAZZHR_BOARD).postings
+
+    def test_the_feed_is_decoded_with_its_company_and_without_its_buttons(self):
+        """Mutation: "JazzHR's company is not read from the feed"."""
+        decoded = jazzhr.decode(JAZZHR_XML)
+        self.assertEqual(decoded["company"], "Acme Labs")
+        self.assertEqual([j["title"] for j in decoded["jobs"]], ["AI Engineer", "Data Engineer"])
+        self.assertNotIn("buttons", decoded["jobs"][0])
+        for bad in ("not xml", "<rss></rss>"):
+            with self.subTest(bad=bad), self.assertRaises(AdapterError):
+                jazzhr.decode(bad)
+
+    def test_parses_every_open_posting_dated_by_its_id_meaning_unconfirmed(self):
+        """The feed has no date; the timestamp the id begins with is read as
+        one, in UTC, and the source is marked unconfirmed so the age rule
+        never drops it, as Lever's. A closed posting is left out and counted.
+        Mutations: "a closed JazzHR posting is kept"; "JazzHR's date is
+        trusted"."""
+        result = jazzhr.parse(self.payload, JAZZHR_BOARD)
+        self.assertEqual((len(result.postings), result.problems), (6, []))
+        decoded = jazzhr.parse(jazzhr.decode(JAZZHR_XML), JAZZHR_BOARD)
+        [p] = decoded.postings
+        self.assertEqual(len(decoded.problems), 1)
+        self.assertEqual(p.published_at, datetime(2026, 12, 22, 13, 11, 2, tzinfo=timezone.utc))
+        self.assertEqual((p.employer, p.employer_provenance, p.location),
+                         ("Acme Labs", "payload", "Karachi, Pakistan"))
+        from src.normalise import UNCONFIRMED_PUBLISHED
+        self.assertIn("jazzhr", UNCONFIRMED_PUBLISHED)
+        self.assertEqual(self.one(id="job_no_stamp"), [])
+
+    def test_the_employer_is_the_boards_alias_when_the_feed_names_none(self):
+        p = jazzhr.parse({"company": None, "jobs": [self.payload["jobs"][0]]}, JAZZHR_BOARD).postings[0]
+        self.assertEqual((p.employer, p.employer_provenance), ("10Pearls", "slug"))
+
+    def test_the_link_is_the_postings_own_page_and_jazzhr_the_source(self):
+        """Mutation: "a JazzHR posting is shown without its source"."""
+        [p] = self.one()
+        self.assertTrue(p.url.startswith("https://10pearls.applytojob.com/apply/"))
+        self.assertEqual((p.source, p.board_id), ("jazzhr", "jazzhr:10pearls"))
+        self.assertEqual(self.one(url="not-a-url"), [])
 
 
 HASJOB_BOARD = Board(platform="hasjob", slug="hasjob-feed")
