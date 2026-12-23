@@ -85,7 +85,7 @@ ADR-0016's deferred experience rule stays built, as ADR-0058 built it.
 
 The derived values sit on the public branch for employer-board rows, and are shown in `Jobs` as pipeline-owned fields: who reads since 2026-10-20 (`011fd16`), and the years asked, the required places, the on-site flag and a flag for a posting with no description since 2026-11-05 (`285d228`), four days after the November 1 they were due (ADR-0035's Changes). ADR-0011 is clarified rather than changed: a value from a closed vocabulary, a number, a configured place name or a flag, is metadata, and cannot carry an employer's words.
 
-A posting whose description is missing, truncated or unreadable yields no derived values, and is kept, a Senior posting among them.
+A posting whose description is missing, truncated or unreadable yields no derived values, and is kept, a Senior posting among them. *(2026-12-23: a Senior title drops again on ADR-0032's list before the description is read, his decision; ADR-0032's Changes.)*
 
 A pattern that misses a phrasing keeps a job he cannot take. A pattern that misreads drops one he can, which is why each is measured before it is switched on and why "no visa sponsorship" is excluded by name.
 
