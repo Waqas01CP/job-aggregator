@@ -53,6 +53,10 @@ DISCOVERED |= {("ashby", "elevenlabs"), ("ashby", "vesta"),
 # 22, item 9): each keeps a posting read fresh.
 DISCOVERED |= {("workable", "devsinc-17"), ("workable", "flatgigs"), ("workable", "albi"),
                ("workable", "hugobank"), ("manatal", "hr-ways-3")}
+# Research 0007's Karachi discovery pass, through Workable's cross-company
+# search, 2026-12-23: each keeps a posting read fresh.
+DISCOVERED |= {("workable", "pavago"), ("workable", "huzzle"), ("workable", "ajaia"),
+               ("workable", "skylabs-ai"), ("workable", "burq")}
 
 
 def write_config(boards):
@@ -76,13 +80,14 @@ class TestRealConfig(unittest.TestCase):
         four found through the second wave, on 2026-10-18; and fourteen
         through the a16z Speedrun network's feed, on 2026-10-20, of which
         Cursor's left on 2026-12-23, its board gone since 12-01; and five
-        from research 0007's table A, on 2026-12-23.
+        from research 0007's table A, and five from its Karachi discovery
+        pass, on 2026-12-23.
         Himalayas is the conditional
         aggregator from ADR-0019, not an employer board, so it is counted
         separately."""
         ats = [b for b in self.boards if b.source_class == "ats"]
         aggregators = [b for b in self.boards if b.source_class == "aggregator"]
-        self.assertEqual(len(ats), 52)
+        self.assertEqual(len(ats), 57)
         # The search endpoint filtered to the operator's country, since
         # 2026-09-26: the slug is the country.
         self.assertEqual([b.slug for b in aggregators],

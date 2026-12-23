@@ -411,6 +411,41 @@
       "employer_alias": "HR Ways",
       "normalisations": [],
       "note": "Research 0007, table A, a recruitment agency's board, found by search on 2026-12-22; read once through the real adapter and chain on 2026-12-23: 20 postings, 1 kept read fresh, Karachi, on site. Its postings are labelled agency by who reads (ADR-0064). Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "pavago",
+      "employer_alias": "Pavago",
+      "normalisations": [],
+      "note": "Research 0007's Karachi discovery pass, 2026-12-23: named by Workable's cross-company search (jobs.workable.com/jobs.md, which robots leave open) for Pakistan; read once through the real adapter and chain: 2,633 postings, 10 kept read fresh, all 'Pakistan', 7 posted in November. A staffing marketplace placing people in Pakistan into remote roles, labelled agency by who reads. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "huzzle",
+      "employer_alias": "Huzzle",
+      "normalisations": [],
+      "note": "Research 0007's Karachi discovery pass, 2026-12-23, through Workable's cross-company search: 2,244 postings, 6 kept read fresh, all 'Pakistan'. A talent marketplace, labelled agency by who reads. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "ajaia",
+      "employer_alias": "AJAIA",
+      "normalisations": [],
+      "note": "Research 0007's Karachi discovery pass, 2026-12-23, through Workable's cross-company search: 83 postings, 2 kept read fresh, Pakistan. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "skylabs-ai",
+      "employer_alias": "Skylabs AI",
+      "normalisations": [],
+      "note": "Research 0007's Karachi discovery pass, 2026-12-23, through Workable's cross-company search: 10 postings, 2 kept read fresh, Islamabad. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "burq",
+      "employer_alias": "Burq",
+      "normalisations": [],
+      "note": "Research 0007's Karachi discovery pass, 2026-12-23, through Workable's cross-company search: 22 postings, 1 kept read fresh, Lahore. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
     }
   ]
 }

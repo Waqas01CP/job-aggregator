@@ -1,0 +1,8 @@
+[
+ {
+  "label": "a discovery-pass board is not polled",
+  "path": "config/boards.json",
+  "find": "      \"slug\": \"pavago\",\n",
+  "replace": "      \"slug\": \"pavago-not-polled\",\n"
+ }
+]
