@@ -506,12 +506,16 @@ class TestRunIntegration(unittest.TestCase):
         Run([SEARCH], stopped, now=NOW, matcher=MATCHER).execute()
         self.assertEqual(stopped.served["n"], 1)
 
-    def test_the_morning_walk_reads_to_the_age_limit_and_the_evening_stops_at_its_mark(self):
+    def test_the_morning_walk_reads_to_the_feeds_end_and_the_evening_stops_at_its_mark(self):
         """ADR-0053's Changes of 2026-10-16: postings reach the search late,
         dated before the mark, and 35 on 2026-10-16 no walk had read. So the
-        morning walk reads to the age limit and the evening walk keeps the
-        mark; a run in no slot keeps it too. Mutation: "the morning walk
-        stops at the mark"."""
+        morning walk reads past the mark, to the feed's end since `58c0ad5`
+        (to the age limit before it, the words ADR-0053's clause keeps, with
+        its in-place note), and the evening walk keeps the mark; a run in no
+        slot keeps it too. Until 2026-12-23 (Brief 23, item 4) it was named
+        test_the_morning_walk_reads_to_the_age_limit_and_the_evening_stops_at_its_mark,
+        the name ADR-0053's Changes row of 2026-10-17 gives it. Mutation: "the
+        morning walk stops at the mark"."""
         deep = Board(platform="himalayas", slug="pakistan", deep_slots=("morning",))
         pages = self._two_pages(1789141800)
         Run([deep], self._client(pages), now=NOW, matcher=MATCHER).execute()
