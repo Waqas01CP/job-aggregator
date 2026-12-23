@@ -2395,12 +2395,13 @@ class TestRecordsLine(unittest.TestCase):
 
 
 class TestTheUnreviewedClock(unittest.TestCase):
-    def test_an_unreviewed_row_leaves_after_twenty_one_days(self):
-        """C1, the operator's approval of 2026-10-29 (Pakistan time): 21 days,
-        not ADR-0055's starting 30, so `Jobs` holds fewer rows to read and
-        fewer of the base's records. Mutation: "the unreviewed clock back at
-        thirty days"."""
-        self.assertEqual(run_module.load_sweep_config().unreviewed_after_days, 21)
+    def test_an_unreviewed_row_leaves_after_thirty_days(self):
+        """Thirty days again since 2026-12-23, his decision on his review of
+        the clock: at 21 (C1, 2026-10-28 to 12-23) it removed rows shortly
+        before batches of his it would have reached at 30, which now costs
+        about 5 rows in `Jobs`. Mutation: "the unreviewed clock back at
+        twenty-one days"."""
+        self.assertEqual(run_module.load_sweep_config().unreviewed_after_days, 30)
 
 
 class TestAttention(unittest.TestCase):

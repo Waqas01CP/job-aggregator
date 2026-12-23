@@ -1,8 +1,8 @@
 [
  {
-  "label": "the unreviewed clock back at thirty days",
+  "label": "the unreviewed clock back at twenty-one days",
   "path": "config/sweep.json",
-  "find": "\"unreviewed_after_days\": 21,",
-  "replace": "\"unreviewed_after_days\": 30,"
+  "find": "\"unreviewed_after_days\": 30,",
+  "replace": "\"unreviewed_after_days\": 21,"
  }
 ]
