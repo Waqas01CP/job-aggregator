@@ -527,6 +527,41 @@ class TestTheExperienceRule(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(FilterError):
                 load_eligibility(_config_with(max_years_experience=value))
 
+    def read_by(self, who, years):
+        r = row(stated_experience=years)
+        r.who_reads = who
+        kept, drops = apply_chain([r], NOW_ISO, matcher=MATCHER)
+        return bool(kept), (drops[0] if drops else None)
+
+    def test_a_founder_or_engineer_reading_admits_up_to_five_years(self):
+        """His decision of 2026-12-23 (his 24th): "where technical people are
+        present and reviewing then it can even go up to 5years"; 3 for every
+        other reader. Mutations: "a technical reader's limit is the base
+        limit"; "an agency counts as a technical reader"."""
+        from src.filters import ELIGIBILITY
+        top = ELIGIBILITY.max_years_experience_technical
+        self.assertEqual((self.limit, top), (3, 5))
+        for who in ("founder", "engineer"):
+            with self.subTest(who=who):
+                self.assertEqual(self.read_by(who, [top]), (True, None))
+                kept, drop = self.read_by(who, [top + 1])
+                self.assertFalse(kept)
+                self.assertIn("where a founder or engineer reads", drop["reason"])
+        for who in (None, "agency", "recruiter", "a named person"):
+            with self.subTest(who=who):
+                self.assertEqual(self.read_by(who, [self.limit]), (True, None))
+                kept, drop = self.read_by(who, [self.limit + 1])
+                self.assertFalse(kept)
+                self.assertEqual(drop["rule"], "experience")
+
+    def test_the_configuration_refuses_a_technical_limit_below_the_base(self):
+        from src.filters import load_eligibility
+        for value in (None, 2, True, "5"):
+            with self.subTest(value=value), self.assertRaises(FilterError):
+                load_eligibility(_config_with(max_years_experience_technical=value))
+        with self.assertRaises(FilterError):
+            load_eligibility(_config_with(technical_readers=[]))
+
 
 class TestTheAuthorisationRule(unittest.TestCase):
     """The operator, 2026-10-02: "work permit of us required" stops him, and

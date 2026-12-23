@@ -289,6 +289,10 @@ class Eligibility:
     level_names: tuple = ()
     home_country_codes: tuple = ()
     max_years_experience: int = None
+    # Where a founder or an engineer reads the application, his decision of
+    # 2026-12-23: technical readers look past a figure an HR screen drops on.
+    max_years_experience_technical: int = None
+    technical_readers: tuple = ()
     # Sources whose place is free text in a post's first line, Hacker News'
     # (ADR-0057's row of 2026-10-18); see rule_location.
     header_place_sources: tuple = ()
@@ -331,6 +335,14 @@ def load_eligibility(path=None):
     years = raw.get("max_years_experience")
     if not isinstance(years, int) or isinstance(years, bool) or years < 0:
         raise FilterError("max_years_experience must be a whole number of years, 0 or more")
+    technical = raw.get("max_years_experience_technical")
+    if not isinstance(technical, int) or isinstance(technical, bool) or technical < years:
+        raise FilterError("max_years_experience_technical must be a whole number of years, "
+                          "no fewer than max_years_experience")
+    readers = raw.get("technical_readers")
+    if not isinstance(readers, list) or not readers or not all(isinstance(v, str) and v.strip()
+                                                               for v in readers):
+        raise FilterError("technical_readers must be a non-empty list of Who reads labels")
     header = raw.get("header_place_sources", [])
     if not isinstance(header, list) or not all(isinstance(v, str) and v.strip() for v in header):
         raise FilterError("header_place_sources must be a list of sources")
@@ -343,7 +355,8 @@ def load_eligibility(path=None):
                        home_country_names=names["home_country"],
                        levels_dropped=tuple(fold(v) for v in levels),
                        level_names=tuple(levels), home_country_codes=tuple(codes),
-                       max_years_experience=years, **lists)
+                       max_years_experience=years, max_years_experience_technical=technical,
+                       technical_readers=tuple(v.strip() for v in readers), **lists)
 
 
 def _qualifiers_removed(part):
@@ -505,15 +518,24 @@ def rule_experience(row, eligibility, **kw):
     say is 3+ and not 4+ years". **Any figure over it drops**, a preferred
     one included: "5+ years preferred is already out". A range counts by its
     low end, so "3 to 5 years" is kept. A posting whose description states
-    no figure, or a row stored before descriptions were read, is kept."""
-    limit = eligibility.max_years_experience
+    no figure, or a row stored before descriptions were read, is kept.
+
+    **Where a founder or an engineer reads the application**, as `Who reads`
+    says, up to `max_years_experience_technical`: his decision of 2026-12-23,
+    "where technical people are present and reviewing then it can even go up
+    to 5years", since an HR screen drops on a figure a technical reader looks
+    past."""
+    technical = getattr(row, "who_reads", None) in eligibility.technical_readers
+    limit = (eligibility.max_years_experience_technical if technical
+             else eligibility.max_years_experience)
     stated = [y for y in (getattr(row, "stated_experience", None) or [])
               if isinstance(y, int) and not isinstance(y, bool)]
     over = [y for y in stated if limit is not None and y > limit]
     if not over:
         return Verdict(True)
     return Verdict(False, "experience", "the description asks for %d or more years of "
-                   "experience; at most %d are admitted" % (max(over), limit))
+                   "experience; at most %d are admitted%s"
+                   % (max(over), limit, " where a founder or engineer reads" if technical else ""))
 
 
 def rule_authorisation(row, eligibility, **kw):

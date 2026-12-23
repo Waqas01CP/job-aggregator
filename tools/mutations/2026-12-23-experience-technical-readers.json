@@ -1,0 +1,20 @@
+[
+ {
+  "label": "a technical reader's limit is the base limit",
+  "path": "src/filters.py",
+  "find": "    limit = (eligibility.max_years_experience_technical if technical\n             else eligibility.max_years_experience)",
+  "replace": "    limit = eligibility.max_years_experience"
+ },
+ {
+  "label": "an agency counts as a technical reader",
+  "path": "config/eligibility.json",
+  "find": "\"technical_readers\": [\"founder\", \"engineer\"]",
+  "replace": "\"technical_readers\": [\"founder\", \"engineer\", \"agency\"]"
+ },
+ {
+  "label": "the technical limit is the base limit",
+  "path": "config/eligibility.json",
+  "find": "\"max_years_experience_technical\": 5,",
+  "replace": "\"max_years_experience_technical\": 3,"
+ }
+]
