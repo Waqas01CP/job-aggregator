@@ -175,9 +175,19 @@ _PLACE = r"(?P<place>[^.;:\n()!?]{1,70})"
 # cannot read as closed decides nothing: being able to work in fast-moving
 # environments, or authorised to work in whichever country one applies from,
 # were both measured, and both stay unclear.
+#
+# Two wordings added 2026-12-22, the operator's decision (ADR-0064): the noun
+# form, eligibility or authorisation "to work in" a place, whose sentence ends
+# by saying it is required, so the place stops before that; and a comma after
+# "to work in", as when a must-be-based clause and a work clause share one
+# place. Measured first over every saved description (Brief 22, item 4).
+_PLACE_THEN_REQUIRED = (r"(?P<place>[^.;:\n()!?]{1,70}?)(?=\s+(?:is|are)\s+(?:required|mandatory"
+                        r"|needed|necessary)\b|[.;:\n()!?]|$)")
 _REQUIREMENTS = (
     re.compile(r"\b(?:authori[sz]ed|eligible|permitted|entitled|able)\s+to\s+(?:legally\s+)?work"
-               r"\s+(?:in|within|for)\s+" + _PLACE, re.I),
+               r"\s+(?:in|within|for)\s*,?\s+" + _PLACE, re.I),
+    re.compile(r"\b(?:eligibility|authori[sz]ation|permission)\s+to\s+(?:legally\s+)?work"
+               r"\s+(?:in|within|for)\s*,?\s+" + _PLACE_THEN_REQUIRED, re.I),
     re.compile(r"\b(?:work|employment)\s+(?:authori[sz]ation|eligibility|permit|rights?)"
                r"\s+(?:in|within|for)\s+" + _PLACE, re.I),
     re.compile(r"\bright\s+to\s+work\s+(?:in|within)\s+" + _PLACE, re.I),
@@ -209,6 +219,16 @@ _NEGATED_AFTER = re.compile(r"^[^.;]{0,25}?\b(?:not\s+(?:required|necessary|need
                             r"|optional)\b", re.I)
 
 
+# A "place" ending in a function word names nothing and is no requirement:
+# the persons pattern read "working in person" as a requirement in "in", or
+# in "Working in" at a sentence's start, on 64 postings in the layer by
+# 2026-12-23, and a requirement the rule cannot read keeps its posting, so
+# the junk kept postings whose real requirement was closed (Brief 22, item
+# 4). Not a list of places: words of no place.
+_NOT_A_PLACE = re.compile(r"(?:in|a|an|the|this|that|these|those|to|or|of|for|each|are|and|with"
+                          r"|any|all|our|your|their|its|is|be|on|at|by|as)", re.I)
+
+
 def requirements_named(lines):
     """The place each requirement names, as the description writes it, in
     order, without repeats. Whether a place is closed is the filter chain's
@@ -220,7 +240,8 @@ def requirements_named(lines):
             for m in pattern.finditer(line):
                 place = " ".join(m.group("place").split())
                 if (_NEGATED_BEFORE.search(line[:m.start()]) or _NEGATED_PLACE.search(place)
-                        or _NEGATED_AFTER.search(line[m.end():]) or place in found):
+                        or _NEGATED_AFTER.search(line[m.end():]) or place in found
+                        or not place or _NOT_A_PLACE.fullmatch(place.split()[-1])):
                     continue
                 found.append(place)
     return tuple(found)

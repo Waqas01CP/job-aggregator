@@ -167,6 +167,31 @@ class TestRequirements(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(required(text), place)
 
+    def test_the_two_wordings_of_2026_12_22_name_their_place(self):
+        """ADR-0064, the operator's decision of 2026-12-22: the noun form,
+        whose sentence ends by saying it is required, and a comma after "to
+        work in" where two clauses share one place. Read for any place.
+        Mutations: "the noun form is not read", "a required tail stays in the
+        place", "a comma after work in is not read"."""
+        cases = (("Proof of eligibility to work in Canada is required.", ("Canada",)),
+                 ("Authorization to work in the European Union is mandatory for this role.",
+                  ("the European Union",)),
+                 ("Candidates must be based in, and authorized to work in, Germany.", ("Germany",)))
+        for text, place in cases:
+            with self.subTest(text=text):
+                self.assertEqual(required(text), place)
+        self.assertEqual(required("Proof of eligibility to work in Canada is not required."), ())
+
+    def test_working_in_person_names_no_place(self):
+        """The persons pattern read "working in person" as a requirement in
+        "in", and a requirement the rule cannot read keeps its posting, so
+        the junk kept postings whose real requirement was closed: 64 in the
+        layer on 2026-12-23. Mutation: "a function word is read as a place"."""
+        self.assertEqual(required("We believe working in person helps us collaborate."), ())
+        self.assertEqual(required("Working in person, you must be authorized to work in Spain."),
+                         ("Spain",))
+        self.assertEqual(required("US persons only, for export control reasons."), ("US",))
+
     def test_us_with_dots_is_one_place(self):
         """Measured: with its dots, the place ended at "the U". The phrase
         runs on to the next stop, and the row keeps only the place names in

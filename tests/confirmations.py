@@ -346,7 +346,7 @@ CONFIRMATIONS["0062"] = dict(CONFIRMATIONS["0050"], **{
 # the same tests; the first widened to labels from a configured list, as
 # ADR-0058's own annotation of 2026-10-19 allowed, and held by the label tests
 # beside its own; and two new. The agency order is held since `62bc45d`; the
-# two requirement wordings are unbuilt until Brief 22's item 4 builds them.
+# two requirement wordings since Brief 22's item 4.
 # ADR-0058's own entries stay, since every record from ADR-0050 on is read.
 CONFIRMATIONS["0064"] = {
     "No derived value may be anything but a number, a configured place name, a flag or a "
@@ -358,8 +358,9 @@ CONFIRMATIONS["0064"] = {
     "The experience rule's edges": CONFIRMATIONS["0058"]["The experience rule's edges"],
     '"No visa sponsorship" must never set a required place.':
         CONFIRMATIONS["0058"]['"No visa sponsorship" must never set a required place.'],
-    "Each of the two requirement wordings of 2026-12-22 must set its place.": {
-        "unbuilt": "the two wordings are built in Brief 22's item 4, measured first"},
+    "Each of the two requirement wordings of 2026-12-22 must set its place.": {"tests": [
+        "test_description.TestRequirements.test_the_two_wordings_of_2026_12_22_name_their_place",
+        "test_description.TestRequirements.test_working_in_person_names_no_place"]},
     "A posting with no description must be kept.":
         CONFIRMATIONS["0058"]["A posting with no description must be kept."],
     "An agency writing for a client must be labelled an agency, whoever writes for it, and a "

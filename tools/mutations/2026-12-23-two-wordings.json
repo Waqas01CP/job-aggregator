@@ -1,0 +1,26 @@
+[
+ {
+  "label": "the noun form is not read",
+  "path": "src/description.py",
+  "find": "    re.compile(r\"\\b(?:eligibility|authori[sz]ation|permission)\\s+to\\s+(?:legally\\s+)?work\"",
+  "replace": "    re.compile(r\"\\b(?:xxnoun)\\s+to\\s+(?:legally\\s+)?work\""
+ },
+ {
+  "label": "a required tail stays in the place",
+  "path": "src/description.py",
+  "find": "(?=\\s+(?:is|are)\\s+(?:required|mandatory\"",
+  "replace": "(?=\\s+(?:xxis)\\s+(?:required|mandatory\""
+ },
+ {
+  "label": "a comma after work in is not read",
+  "path": "src/description.py",
+  "find": "               r\"\\s+(?:in|within|for)\\s*,?\\s+\" + _PLACE, re.I),",
+  "replace": "               r\"\\s+(?:in|within|for)\\s+\" + _PLACE, re.I),"
+ },
+ {
+  "label": "a function word is read as a place",
+  "path": "src/description.py",
+  "find": "                        or not place or _NOT_A_PLACE.fullmatch(place.split()[-1])):",
+  "replace": "                        or not place):"
+ }
+]
