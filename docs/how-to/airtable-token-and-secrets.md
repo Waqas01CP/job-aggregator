@@ -15,6 +15,9 @@ come from ADR-0046 and ADR-0047, both written after this file.
 secrets are set: the ten Airtable ones below and the private repository's
 two. What this file still serves is replacing a token: the private store's
 expires on 2027-01-01, and step 5.2 is how to make its successor.)*
+*(2026-12-23: replaced. The operator made its successor on 2026-12-22, set it
+as the repository secret and in his local `.env`, and deleted the old one on
+2026-12-23. The new token expires on **2027-12-22**.)*
 
 **No identifier appears in this file.** The repository is public. The base and
 table IDs are given to the operator in the session that built the tables, and
@@ -157,6 +160,9 @@ secrets exist, and production runs have pushed to the private repository since
 2026-09-24. The token expires on 2027-01-01: make a new one as in 5.2 and
 replace `AGGREGATOR_STORE_TOKEN` before then. A run that cannot reach the
 store is marked failed at once, so an expired token shows on its first run.)*
+*(2026-12-23: the token was replaced on 2026-12-22; its successor expires on
+2027-12-22. Make the next one as in 5.2 before then. Its first runs, 2026-12-22T19:50Z
+and 12-23T04:58Z, restored and pushed the private store with no failure.)*
 
 1. Create a **private** repository to hold aggregator-sourced data. No
    workflow runs in it, so it consumes no Actions minutes: GitHub charges
@@ -164,7 +170,14 @@ store is marked failed at once, so an expired token shows on its first run.)*
    repository only receives pushes.
 2. Create a GitHub personal access token with write access to that repository
    and nothing else. A workflow's built-in token reaches only its own
-   repository, which is why this is needed.
+   repository, which is why this is needed. *(2026-12-23: the settings used
+   for the token of 2026-12-22, on GitHub's fine-grained token page: resource
+   owner the account that owns the store; repository access "Only select
+   repositories", the store alone; repository permissions Contents "Read and
+   write" and Metadata "Read-only", nothing else; an expiry a year out. Then
+   replace the `AGGREGATOR_STORE_TOKEN` secret and the same line in the local
+   `.env`, check that a run restores and pushes the store, and only then delete
+   the old token.)*
 3. Add it here as the eighth secret:
 
 | Secret name | Value |
