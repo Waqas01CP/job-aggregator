@@ -1,0 +1,59 @@
+{
+ "browseOnSiteUrl": "https://jobgether.com/search-offers?limit=25&locations=pakistan&postedWithin=7&sort=date",
+ "docs": "/astroapi/ai/jobs/docs",
+ "jobs": [
+  {
+   "company": "Example Employer 1",
+   "contractType": "Full time",
+   "experience": "Junior (1-2 years)",
+   "id": "0000000000000000000000a1",
+   "jobFunctions": "['Software Engineering']",
+   "location": "Asia, South Asia, APAC, Pakistan",
+   "postedAt": "2026-12-22T09:15:00.000Z",
+   "remote": "Full Remote",
+   "salaryRange": "",
+   "title": "AI Engineer 101",
+   "url": "https://jobgether.com/offer/0000000000000000000000a1-ai-engineer-101"
+  },
+  {
+   "company": "Example Employer 2",
+   "contractType": "Full time",
+   "experience": "Mid-level (3-4 years)",
+   "id": "0000000000000000000000a2",
+   "jobFunctions": "['Data Engineering']",
+   "location": "Asia, South Asia, APAC, Pakistan, India",
+   "postedAt": "2026-12-21T14:40:00.000Z",
+   "remote": "Full Remote",
+   "salaryRange": "",
+   "title": "Senior Data Engineer 102",
+   "url": "https://jobgether.com/offer/0000000000000000000000a2-senior-data-engineer-102"
+  },
+  {
+   "company": "Example Employer 3",
+   "contractType": "Contract",
+   "experience": "Senior (5-10 years)",
+   "id": "0000000000000000000000a3",
+   "jobFunctions": "['Software Engineering']",
+   "location": "Asia, South Asia, APAC, Pakistan",
+   "postedAt": "2026-12-20T06:05:00.000Z",
+   "remote": "Full Remote",
+   "salaryRange": "",
+   "title": "Machine Learning Engineer 103 (Remote, Contract)",
+   "url": "https://jobgether.com/offer/0000000000000000000000a3-machine-learning-engineer-103"
+  },
+  {
+   "company": "Example Employer 4",
+   "contractType": "Full time",
+   "experience": "Junior (1-2 years)",
+   "id": "0000000000000000000000a4",
+   "jobFunctions": "['Recruiting']",
+   "location": "Asia, South Asia, APAC, Pakistan",
+   "postedAt": "2026-12-19T22:30:00.000Z",
+   "remote": "Full Remote",
+   "salaryRange": "",
+   "title": "Recruiter 104",
+   "url": "https://jobgether.com/offer/0000000000000000000000a4-recruiter-104"
+  }
+ ],
+ "pagination": {"hasMore": true, "limit": 25, "page": 1}
+}

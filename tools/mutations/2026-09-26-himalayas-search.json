@@ -32,7 +32,7 @@
   {
     "label": "the board is still the browse feed",
     "path": "config/boards.json",
-    "find": "      \"slug\": \"pakistan\",",
-    "replace": "      \"slug\": \"browse\","
+    "find": "      \"platform\": \"himalayas\",\n      \"slug\": \"pakistan\",",
+    "replace": "      \"platform\": \"himalayas\",\n      \"slug\": \"browse\","
   }
 ]

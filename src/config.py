@@ -25,11 +25,12 @@ DEFAULT_PATH = os.path.join(REPO_ROOT, "config", "boards.json")
 # on 2026-10-17. Hacker News' thread and job stories, ADR-0063's second wave,
 # on 2026-10-18; Jobicy, RemoteOK and We Work Remotely the same day.
 # Python.org's job board, Hasjob and Startup.jobs' API from research 0006,
-# on 2026-10-20. JazzHR's company feeds from research 0007, on 2026-12-23.
+# on 2026-10-20. JazzHR's company feeds and Jobgether's endpoint from research
+# 0007, on 2026-12-23.
 PLATFORMS = frozenset({"greenhouse", "lever", "himalayas", "manatal", "workable",
                        "smartrecruiters", "ashby", "hackernews", "hnjobs", "jobicy",
                        "remoteok", "weworkremotely", "pythonorg", "hasjob",
-                       "startupjobs", "jazzhr"})
+                       "startupjobs", "jazzhr", "jobgether"})
 
 # Every normalisation that may be named by a board entry. A name outside this
 # set is a typo, and a typo that silently did nothing would be invisible: the
@@ -48,7 +49,9 @@ NORMALISATIONS = frozenset({"strip_location_suffix"})
 # name with every row. Python.org's job board and Hasjob too, ADR-0063's
 # Changes of 2026-10-20: many employers' postings on a site that is not
 # theirs, whose terms grant no republishing; and Startup.jobs, whose API
-# terms ask for its link and name with every row.
+# terms ask for its link and name with every row. And Jobgether, from research
+# 0007 on 2026-12-23: other employers' offers on a site that is not theirs,
+# with no terms found that grant republishing.
 # One platform a line, so adding one moves no other's line.
 AGGREGATOR_PLATFORMS = frozenset({
     "himalayas",
@@ -60,6 +63,7 @@ AGGREGATOR_PLATFORMS = frozenset({
     "pythonorg",
     "hasjob",
     "startupjobs",
+    "jobgether",
 })
 
 # Sources whose rows may reach the public data branch. Named rather than

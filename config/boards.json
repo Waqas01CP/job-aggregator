@@ -453,6 +453,12 @@
       "employer_alias": "10Pearls",
       "normalisations": [],
       "note": "Research 0007, table B: JazzHR, built 2026-12-23 on the operator's yes to the sources the seat proposed. Its company feed read once through the new adapter and the real chain that day: 33 postings, 1 kept read fresh, Karachi, Lahore and Islamabad. Enterprise64, VentureDive and Digital Auxilius, read the same way, kept none and are not added. Not in the operator's registry file."
+    },
+    {
+      "platform": "jobgether",
+      "slug": "pakistan",
+      "normalisations": [],
+      "note": "Research 0007, table C: Jobgether's job-search endpoint, built 2026-12-23 on the operator's yes. The slug is its location: the 25 newest offers for Pakistan posted within seven days, one request a run. Measured that day over 30 days: 247 offers, 14 kept as read and 24 fresh, 5 of them already in Jobs or the layer. An aggregator, so its rows keep to the private store; no description, so the display marks No description."
     }
   ]
 }

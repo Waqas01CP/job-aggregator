@@ -1,0 +1,32 @@
+[
+ {
+  "label": "Jobgether reads offers of any age",
+  "path": "src/adapters/jobgether.py",
+  "find": "jobs.json?locations=%s&postedWithin=7&sort=date&limit=25\"",
+  "replace": "jobs.json?locations=%s&sort=date&limit=25\""
+ },
+ {
+  "label": "Jobgether's date is not read",
+  "path": "src/adapters/jobgether.py",
+  "find": "        when = _when(entry.get(PUBLISHED_FIELD))",
+  "replace": "        when = _when(entry.get(\"posted\"))"
+ },
+ {
+  "label": "Jobgether's employer is not read",
+  "path": "src/adapters/jobgether.py",
+  "find": "        employer = \" \".join(str(entry.get(\"company\") or \"\").split()) or None",
+  "replace": "        employer = None"
+ },
+ {
+  "label": "a Jobgether posting is shown without its source",
+  "path": "src/adapters/jobgether.py",
+  "find": "            source=PLATFORM,",
+  "replace": "            source=None,"
+ },
+ {
+  "label": "Jobgether's rows are published",
+  "path": "src/config.py",
+  "find": "    \"startupjobs\",\n    \"jobgether\",\n})",
+  "replace": "    \"startupjobs\",\n})"
+ }
+]

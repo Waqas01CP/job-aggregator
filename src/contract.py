@@ -78,8 +78,8 @@ import traceback
 from datetime import datetime, timezone
 
 from . import envfile, storage
-from .adapters import (ashby, greenhouse, hackernews, hasjob, himalayas, hnjobs, jazzhr, jobicy,
-                       lever, manatal, pythonorg, remoteok, smartrecruiters, startupjobs,
+from .adapters import (ashby, greenhouse, hackernews, hasjob, himalayas, hnjobs, jazzhr, jobgether,
+                       jobicy, lever, manatal, pythonorg, remoteok, smartrecruiters, startupjobs,
                        weworkremotely, workable)
 from .config import REPO_ROOT, ConfigError, is_publishable, load_boards, public_detail
 from .http_client import HttpClient, HttpError, source_options
@@ -103,6 +103,7 @@ PLATFORMS = {
     "startupjobs": startupjobs,
     "pythonorg": pythonorg,
     "jazzhr": jazzhr,
+    "jobgether": jobgether,
 }
 
 FINGERPRINT_FILE = "contract/fingerprint.json"

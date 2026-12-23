@@ -513,6 +513,27 @@ Measured over 10Pearls' 33 postings of 2026-12-23 `[VERIFIED]`:
 
 **What the chain keeps:** 1 of 33 read fresh, Karachi, Lahore and Islamabad; the title rule drops 26, experience 4, seniority 2.
 
+## Jobgether
+
+Research 0007's table C, built 2026-12-23 on the operator's yes (Brief 22, item 9): the one aggregator of that table the seat found worth a build. `jobgether.com/astroapi/ai/jobs.json?locations=<slug>&postedWithin=7&sort=date&limit=25`, the endpoint its robots rules allow by name, documented as "Intended for AI agents/assistants answering user job-search queries". No terms page was found on 2026-12-23, so under the access rule of 2026-12-22 it is allowed, recorded as no terms found. **One request a run:** the 25 newest offers for the board's location, posted within the age rule's week. About 8 a day were posted for Pakistan over the 30 days measured, so a run twice a day reads well inside its page; a burst past 25 in half a day would leave the rest unread, and the run log's count shows it. One board, `pakistan`. Each row links to the offer's page on Jobgether and names Jobgether as its board. An aggregator, so its rows keep to the private store, and its cassette is made up.
+
+Measured over its newest 25 offers for Pakistan, read 2026-12-23 `[VERIFIED]`:
+
+| Field | Present | Read | Notes |
+|---|---|---|---|
+| `id` | 25 | yes | the identity |
+| `title` | 25 | yes | |
+| `company` | 25 | yes | the employer |
+| `url` | 25 | yes | the offer's page on Jobgether |
+| `postedAt` | 25 | yes | ISO 8601, UTC; its docs call it the date shown on the offer page. If that is the day Jobgether took the offer in rather than the employer's, the date is later than the truth, so the age rule keeps more, never less |
+| `location` | 25 | yes | regions and countries joined, as written ("Asia, South Asia, APAC, Pakistan") |
+| `remote` | 25 | no | "Full Remote" on all 25 |
+| `experience` | 18 | no | a band ("Junior (1-2 years)"): measured on no other source, so not read as a level |
+| `contractType`, `jobFunctions`, `salaryRange` | | no | |
+| description | none | | its offers carry none, so the description's rules see nothing and the display marks the row `No description` |
+
+**What the chain keeps:** of its 247 offers for Pakistan posted 2026-11-23 to 12-23, read in 10 requests, 24 read fresh.
+
 ## What each API accepts
 
 From each provider's own documentation, read 2026-10-02 `[outside this

@@ -45,7 +45,8 @@ PYO = Board(platform="pythonorg", slug="pythonorg-feed")
 HJ = Board(platform="hasjob", slug="hasjob-feed")
 SJ = Board(platform="startupjobs", slug="sj-workplace-remote")
 JZ = Board(platform="jazzhr", slug="10pearls", employer_alias="10Pearls")
-BOARDS = [GH, LV, HIM, MN, WK, SR, AB, HN, HNJ, JB, RO, WWR, PYO, HJ, SJ, JZ]
+JG = Board(platform="jobgether", slug="pakistan")
+BOARDS = [GH, LV, HIM, MN, WK, SR, AB, HN, HNJ, JB, RO, WWR, PYO, HJ, SJ, JZ, JG]
 # The requests a check makes: one a platform, one more for each whose
 # description is a request of its own, and one more for each found by a
 # first request, Hacker News' thread.
@@ -108,7 +109,8 @@ def responses():
             "python.org/jobs/feed": PYTHONORG_RSS,
             "hasjob.co/feed": HASJOB_ATOM,
             "api.startup.jobs/v1/jobs": cassette("startupjobs-remote.json"),
-            "app.jazz.co/feeds/export/jobs": JAZZHR_XML}
+            "app.jazz.co/feeds/export/jobs": JAZZHR_XML,
+            "jobgether.com/astroapi": cassette("jobgether-pakistan.json")}
 
 
 def client(routes, max_attempts=1, budget=contract.PER_PLATFORM_BUDGET):
@@ -167,11 +169,12 @@ class TestConsumedFields(unittest.TestCase):
     that is read, and the check would watch the wrong thing."""
 
     def test_each_adapter_declares_exactly_what_it_reads(self):
-        from src.adapters import (ashby, hackernews, hasjob, hnjobs, jazzhr, jobicy, pythonorg,
-                                  remoteok, smartrecruiters, startupjobs, weworkremotely)
+        from src.adapters import (ashby, hackernews, hasjob, hnjobs, jazzhr, jobgether, jobicy,
+                                  pythonorg, remoteok, smartrecruiters, startupjobs,
+                                  weworkremotely)
         for module in (greenhouse, lever, himalayas, smartrecruiters, ashby, hackernews,
                        hnjobs, jobicy, remoteok, weworkremotely, pythonorg, hasjob, jazzhr,
-                       startupjobs):
+                       startupjobs, jobgether):
             with self.subTest(adapter=module.PLATFORM):
                 declared = {path.split(".")[-1]
                             for path in module.CONSUMED + module.CONSUMED_RESPONSE

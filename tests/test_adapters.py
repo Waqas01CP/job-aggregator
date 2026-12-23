@@ -14,7 +14,8 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src.adapters import (ashby, greenhouse, hackernews, hasjob, hnjobs, jazzhr, jobicy, lever, manatal,
+from src.adapters import (ashby, greenhouse, hackernews, hasjob, hnjobs, jazzhr, jobgether, jobicy,
+                          lever, manatal,
                           pythonorg, remoteok, smartrecruiters, startupjobs, weworkremotely,
                           workable)
 from src.adapters.base import AdapterError, Posting
@@ -1081,6 +1082,57 @@ class TestJazzHR(unittest.TestCase):
         self.assertTrue(p.url.startswith("https://10pearls.applytojob.com/apply/"))
         self.assertEqual((p.source, p.board_id), ("jazzhr", "jazzhr:10pearls"))
         self.assertEqual(self.one(url="not-a-url"), [])
+
+
+JOBGETHER_BOARD = Board(platform="jobgether", slug="pakistan")
+
+
+class TestJobgether(unittest.TestCase):
+    """Jobgether's job-search endpoint (Brief 22, item 9). An aggregator, so
+    its cassette is made up, of the shape measured on 2026-12-23."""
+
+    def setUp(self):
+        self.payload = cassette("jobgether-pakistan.json")
+
+    def one(self, **extra):
+        return jobgether.parse({"jobs": [dict(self.payload["jobs"][0], **extra)]},
+                               JOBGETHER_BOARD)
+
+    def test_the_request_is_the_boards_location_its_week_newest_first(self):
+        """Mutation: "Jobgether reads offers of any age"."""
+        url = jobgether.url_for(JOBGETHER_BOARD)
+        self.assertTrue(url.startswith("https://jobgether.com/astroapi/ai/jobs.json?"))
+        for part in ("locations=pakistan", "postedWithin=7", "sort=date", "limit=25"):
+            self.assertIn(part, url)
+
+    def test_parses_every_offer_with_its_date_employer_and_place(self):
+        """Mutation: "Jobgether's date is not read"."""
+        result = jobgether.parse(self.payload, JOBGETHER_BOARD)
+        self.assertEqual((len(result.postings), result.problems),
+                         (len(self.payload["jobs"]), []))
+        p = result.postings[0]
+        self.assertEqual(p.published_at, datetime(2026, 12, 22, 9, 15, tzinfo=timezone.utc))
+        self.assertEqual((p.employer, p.employer_provenance, p.location, p.description),
+                         ("Example Employer 1", "payload", "Asia, South Asia, APAC, Pakistan", ()))
+        for bad in ({"postedAt": None}, {"postedAt": "yesterday"}, {"id": ""}, {"title": " "}):
+            with self.subTest(bad=bad):
+                r = self.one(**bad)
+                self.assertEqual((r.postings, len(r.problems)), ([], 1))
+        with self.assertRaises(AdapterError):
+            jobgether.parse({"offers": []}, JOBGETHER_BOARD)
+
+    def test_the_link_is_the_offers_page_and_jobgether_the_source(self):
+        """Mutation: "a Jobgether posting is shown without its source"."""
+        [p] = self.one().postings
+        self.assertTrue(p.url.startswith("https://jobgether.com/offer/"))
+        self.assertEqual((p.source, p.board_id), ("jobgether", "jobgether:pakistan"))
+        self.assertEqual(self.one(url="not-a-url").postings, [])
+
+    def test_its_rows_keep_to_the_private_store(self):
+        """Mutation: "Jobgether's rows are published"."""
+        from src.config import AGGREGATOR_PLATFORMS
+        self.assertIn("jobgether", AGGREGATOR_PLATFORMS)
+        self.assertEqual(JOBGETHER_BOARD.source_class, "aggregator")
 
 
 HASJOB_BOARD = Board(platform="hasjob", slug="hasjob-feed")

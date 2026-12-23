@@ -23,7 +23,7 @@ class TestAggregatorCassettes(unittest.TestCase):
         paths = [os.path.join(CASSETTES, n) for n in sorted(os.listdir(CASSETTES))]
         aggregators = [p for p in paths if aggregator_cassettes.platform_of(p)
                        in aggregator_cassettes.AGGREGATOR_PLATFORMS]
-        self.assertEqual(len(aggregators), 10)
+        self.assertEqual(len(aggregators), 11)
         self.assertEqual([line for p in aggregators
                           for line in aggregator_cassettes.problems_in(p)], [])
 

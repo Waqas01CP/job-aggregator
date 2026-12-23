@@ -93,7 +93,7 @@ class TestRealConfig(unittest.TestCase):
         self.assertEqual([b.slug for b in aggregators],
                          ["pakistan", "whoishiring", "jobstories", "jobicy-remote",
                           "remoteok-feed", "wwr-feed", "pythonorg-feed",
-                          "sj-workplace-remote", "sj-country-pk"])
+                          "sj-workplace-remote", "sj-country-pk", "pakistan"])
         # Hasjob's board is out since 2026-10-21, the operator's decision on
         # its read: an Indian board, none of its postings one he can take.
         # Its adapter and contract check stay, so it returns by one line.
@@ -102,7 +102,7 @@ class TestRealConfig(unittest.TestCase):
         self.assertEqual([b.platform for b in aggregators],
                          ["himalayas", "hackernews", "hnjobs", "jobicy", "remoteok",
                           "weworkremotely", "pythonorg", "startupjobs",
-                          "startupjobs"])
+                          "startupjobs", "jobgether"])
 
     def test_slugs_match_the_registry(self):
         gh = {b.slug for b in self.boards if b.platform == "greenhouse"}
@@ -143,7 +143,7 @@ class TestRealConfig(unittest.TestCase):
                          {"greenhouse", "lever", "himalayas", "manatal", "workable",
                           "smartrecruiters", "ashby", "hackernews", "hnjobs", "jobicy",
                           "remoteok", "weworkremotely", "pythonorg",
-                          "startupjobs", "jazzhr"})
+                          "startupjobs", "jazzhr", "jobgether"})
 
     def test_source_class_separates_employer_boards_from_aggregators(self):
         """ADR-0020 routes raw storage by source class: employer rows to the
