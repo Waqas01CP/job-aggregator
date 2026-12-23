@@ -376,6 +376,41 @@
       "slug": "cresta",
       "normalisations": [],
       "note": "Found through the a16z Speedrun talent network's feed, read once for discovery on 2026-10-20 (research 0006, ADR-0063's Changes): read once through the real adapter and chain that day, 1 kept dated at reading, 1 on November's rules. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "devsinc-17",
+      "employer_alias": "Devsinc",
+      "normalisations": [],
+      "note": "Research 0007, table A, found by search on 2026-12-22 under the access rule of that day (ADR-0063's Changes); read once through the real adapter and chain on 2026-12-23: 34 postings, 12 kept read fresh, Lahore and Islamabad. Added under ADR-0063's row of 2026-10-20: a board that keeps a posting read fresh. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "flatgigs",
+      "employer_alias": "Flatgigs",
+      "normalisations": [],
+      "note": "Research 0007, table A, found by search on 2026-12-22; read once through the real adapter and chain on 2026-12-23: 26 postings, 2 kept read fresh, Lahore. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "albi",
+      "employer_alias": "Albi",
+      "normalisations": [],
+      "note": "Research 0007, table A, found by search on 2026-12-22; read once through the real adapter and chain on 2026-12-23: 9 postings, 1 kept read fresh, Karachi. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "workable",
+      "slug": "hugobank",
+      "employer_alias": "HugoBank",
+      "normalisations": [],
+      "note": "Research 0007, table A, from the resume chat's brief of 2026-12-22; read once through the real adapter and chain on 2026-12-23: 16 postings, 1 kept read fresh, Karachi. Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
+    },
+    {
+      "platform": "manatal",
+      "slug": "hr-ways-3",
+      "employer_alias": "HR Ways",
+      "normalisations": [],
+      "note": "Research 0007, table A, a recruitment agency's board, found by search on 2026-12-22; read once through the real adapter and chain on 2026-12-23: 20 postings, 1 kept read fresh, Karachi, on site. Its postings are labelled agency by who reads (ADR-0064). Added under ADR-0063's row of 2026-10-20. Not in the operator's registry file."
     }
   ]
 }

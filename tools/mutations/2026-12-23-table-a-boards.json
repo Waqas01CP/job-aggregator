@@ -1,0 +1,8 @@
+[
+ {
+  "label": "a table A board is not polled",
+  "path": "config/boards.json",
+  "find": "      \"slug\": \"albi\",\n",
+  "replace": "      \"slug\": \"albi-not-polled\",\n"
+ }
+]

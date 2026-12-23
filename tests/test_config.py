@@ -49,6 +49,10 @@ DISCOVERED |= {("ashby", "elevenlabs"), ("ashby", "vesta"),
                ("ashby", "fal-ai"), ("ashby", "intangible.ai"), ("ashby", "protege"),
                ("ashby", "socket"), ("ashby", "sola"), ("greenhouse", "sourcegraph91"),
                ("greenhouse", "cresta"), ("lever", "pingwind")}
+# Research 0007's table A, read once through the chain on 2026-12-23 (Brief
+# 22, item 9): each keeps a posting read fresh.
+DISCOVERED |= {("workable", "devsinc-17"), ("workable", "flatgigs"), ("workable", "albi"),
+               ("workable", "hugobank"), ("manatal", "hr-ways-3")}
 
 
 def write_config(boards):
@@ -71,13 +75,14 @@ class TestRealConfig(unittest.TestCase):
         SmartRecruiters two, on 2026-10-17, and Ashby two, on 2026-10-17; and
         four found through the second wave, on 2026-10-18; and fourteen
         through the a16z Speedrun network's feed, on 2026-10-20, of which
-        Cursor's left on 2026-12-23, its board gone since 12-01.
+        Cursor's left on 2026-12-23, its board gone since 12-01; and five
+        from research 0007's table A, on 2026-12-23.
         Himalayas is the conditional
         aggregator from ADR-0019, not an employer board, so it is counted
         separately."""
         ats = [b for b in self.boards if b.source_class == "ats"]
         aggregators = [b for b in self.boards if b.source_class == "aggregator"]
-        self.assertEqual(len(ats), 47)
+        self.assertEqual(len(ats), 52)
         # The search endpoint filtered to the operator's country, since
         # 2026-09-26: the slug is the country.
         self.assertEqual([b.slug for b in aggregators],
@@ -100,9 +105,9 @@ class TestRealConfig(unittest.TestCase):
         self.assertEqual(gh, REGISTRY_GREENHOUSE | {s for p, s in DISCOVERED if p == "greenhouse"})
         self.assertEqual(lv, REGISTRY_LEVER | {s for p, s in DISCOVERED if p == "lever"})
         self.assertEqual({b.slug for b in self.boards if b.platform == "manatal"},
-                         REGISTRY_MANATAL)
+                         REGISTRY_MANATAL | {s for p, s in DISCOVERED if p == "manatal"})
         self.assertEqual({b.slug for b in self.boards if b.platform == "workable"},
-                         REGISTRY_WORKABLE)
+                         REGISTRY_WORKABLE | {s for p, s in DISCOVERED if p == "workable"})
         self.assertEqual({b.slug for b in self.boards if b.platform == "smartrecruiters"},
                          REGISTRY_SMARTRECRUITERS)
         self.assertEqual({b.slug for b in self.boards if b.platform == "ashby"},
