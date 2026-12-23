@@ -38,6 +38,12 @@ fetch-all/
 # Commit message drafts. Local scratch, never committed.
 .commitmsg/
 
+# Claude Code's local settings: the permission rules the implementing seat
+# keeps for this machine (Brief 22, item 7, the operator's request of
+# 2026-12-22). Local to this laptop, never committed. The shared settings,
+# .claude/settings.json with the heredoc guard's hook, stay tracked.
+.claude/settings.local.json
+
 # The latest brief this seat wrote to each other seat, one file per seat,
 # overwritten by the next. A reference for the operator, never a record.
 # CLAUDE.md, "Briefs this seat writes".
