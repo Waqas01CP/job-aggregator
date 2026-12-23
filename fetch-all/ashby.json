@@ -36718,5 +36718,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:2b3427e6-dadc-4037-83b1-784d9f593ee9",
+  "source": "ashby",
+  "board_id": "ashby:protege",
+  "external_id": "2b3427e6-dadc-4037-83b1-784d9f593ee9",
+  "employer": "Protege",
+  "employer_provenance": "slug",
+  "title": "Associate General Counsel",
+  "title_normalised": "Associate General Counsel",
+  "location": "Remote",
+  "published_at": "2026-12-23T15:29:23.552000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-23T19:35:36.105969Z",
+  "ordering_date": "2026-12-23T15:29:23.552000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/protege/2b3427e6-dadc-4037-83b1-784d9f593ee9",
+  "url_provenance": "payload",
+  "stated_experience": [
+   8
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
