@@ -739,6 +739,19 @@ class TestTheLevelRule(unittest.TestCase):
         self.assertEqual(self.stated("Mid-level", self.dropping[0]), (True, None))
         self.assertFalse(self.stated(*self.dropping[:2])[0])
 
+    def test_a_stated_senior_drops_unless_the_title_names_a_lower_level(self):
+        """ADR-0032's row of 2026-12-23: a stated level of Senior drops a
+        posting again, as every level above mid did before 2026-10-16; and
+        his exception of the same day keeps it when the title names a lower
+        level. Mutations: "a stated Senior level is kept"; "a stated Senior
+        drops though the title names a lower level"."""
+        kept, drop = self.stated("Senior")
+        self.assertFalse(kept)
+        self.assertEqual(drop["rule"], "level")
+        r = row(title="AI Engineer, Junior to Senior")
+        r.stated_levels = ["Senior"]
+        self.assertTrue(apply_chain([r], NOW_ISO, matcher=MATCHER)[0])
+
     def test_a_value_naming_no_level_is_kept(self):
         """Workable's "Not Applicable", or a level a source adds later: the
         rule names the levels above, so a value it does not know can only
@@ -911,7 +924,7 @@ class TestSeniority(unittest.TestCase):
                       "Director, Machine Learning", "VP, AI Platform",
                       "Vice President, Applied AI", "Chief Machine Learning Scientist",
                       "AI Engineer II", "Software Engineer III - Backend",
-                      "Machine Learning Engineer IV", "AI Engineer - Mid/Staff"):
+                      "Machine Learning Engineer IV", "Senior AI Engineer", "Sr. AI Engineer"):
             kept, drop = keep(title=title)
             self.assertFalse(kept, title)
             self.assertEqual(drop["rule"], "seniority", title)
@@ -943,14 +956,14 @@ class TestSeniority(unittest.TestCase):
         self.assertEqual(drop["rule"], "seniority")
 
     def test_senior_and_sr_follow_the_word_list(self):
-        """ADR-0032, his decision of 2026-10-16: `senior` and `sr` leave the
-        list on 2026-11-01, when the description's years decide instead
-        (ADR-0058). So these titles drop by this rule exactly while the list
-        names their word, and the case is tested on either side of the
-        switch."""
+        """ADR-0032: `senior` and `sr` left the list on 2026-11-05 (his
+        decision of 2026-10-16) and returned on 2026-12-23 (his decision of
+        that day). So these titles drop by this rule exactly while the list
+        names their word, tested on either side of a switch. A title naming a
+        lower level is the next test's."""
         words = load_seniority_words()
+        self.assertIn("senior", words)
         for title, word in (("Senior AI Engineer", "senior"), ("Sr. AI Engineer", "sr"),
-                            ("AI Engineer - Mid/Senior", "senior"),
                             ("Fullstack Developer | Sênior (13593)", "senior"),
                             ("Senior Software Engineer I", "senior")):
             kept, drop = keep(title=title)
@@ -959,6 +972,36 @@ class TestSeniority(unittest.TestCase):
                 self.assertEqual(drop["rule"], "seniority", title)
             else:
                 self.assertNotEqual(drop and drop["rule"], "seniority", title)
+
+    def test_a_title_naming_a_lower_level_is_kept_beside_a_senior_word(self):
+        """His decision of 2026-12-23 (his 24th): "anything senior plus
+        anything junior then it is to be kept", mid-level counting. The one
+        accepted posting a Senior title had was SerpApi's "Junior to Senior
+        Fullstack Engineer". `associate` is left off on purpose: "Associate
+        Director" is senior. Mutation: "a lower level does not keep a senior
+        title"."""
+        for title in ("Junior to Senior Full Stack Engineer", "AI Engineer, Mid/Senior",
+                      "AI Engineer - Mid/Staff", "Senior AI Engineer (Entry Level)",
+                      "Jr/Sr Machine Learning Engineer", "Senior or Mid-Level Data Engineer"):
+            with self.subTest(title=title):
+                self.assertTrue(MATCHER.match(title), "the pool must admit the case")
+                kept, drop = keep(title=title)
+                self.assertTrue(kept, "%s dropped by %s" % (title, drop and drop["rule"]))
+        for title in ("Associate Director, Machine Learning", "Senior AI Engineer"):
+            with self.subTest(title=title):
+                kept, drop = keep(title=title)
+                self.assertFalse(kept, title)
+                self.assertEqual(drop["rule"], "seniority", title)
+
+    def test_the_lower_levels_are_read_from_their_own_section(self):
+        """Only the listing line of its section: the prose names `associate`
+        as left off, and must not put it on."""
+        from src.filters import load_lower_levels
+        words = load_lower_levels()
+        for word in ("junior", "mid", "intern", "graduate", "entry level"):
+            self.assertIn(word, words)
+        self.assertNotIn("associate", words)
+        self.assertNotIn("senior", words)
 
     def test_a_listed_word_in_a_title_the_pool_never_admits_is_a_title_drop(self):
         """ADR-0032's Confirmation, the case built to defeat the order: the
@@ -1012,7 +1055,7 @@ class TestSeniority(unittest.TestCase):
         """The file quotes the words it deliberately keeps elsewhere; reading
         them would exclude architects and interns."""
         words = load_seniority_words()
-        self.assertEqual(words, ["staff", "lead", "principal", "head",
+        self.assertEqual(words, ["senior", "sr", "staff", "lead", "principal", "head",
                                  "manager", "director", "vp", "vice president", "chief",
                                  "ii", "iii", "iv"])
         for kept_word in ("architect", "intern", "junior", "associate", "i"):

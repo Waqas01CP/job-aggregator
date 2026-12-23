@@ -184,6 +184,32 @@ def load_seniority_words(path=None):
     return words
 
 
+LOWER_LEVELS_HEADING = "## Lower levels that keep a title"
+
+
+def load_lower_levels(path=None):
+    """The levels whose naming keeps a title an excluded word would drop:
+    his decision of 2026-12-23 (his 24th), "anything senior plus anything
+    junior then it is to be kept", mid-level counting. Read from the same
+    versioned file, its own section only, every backticked word but the last
+    line's, which names a word deliberately left off."""
+    path = path or SENIORITY_PATH
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    start = text.find(LOWER_LEVELS_HEADING)
+    if start == -1:
+        raise FilterError("seniority exclusions have no %r section" % LOWER_LEVELS_HEADING)
+    end = text.find("\n## ", start + 1)
+    section = text[start:end if end != -1 else len(text)]
+    # Only the line listing the words: the section's prose quotes titles and
+    # names `associate` as a word left off on purpose.
+    listing = [line for line in section.splitlines() if line.lstrip().startswith("`")]
+    words = [w for line in listing for w in (fold(t) for t in re.findall(r"`([^`]+)`", line)) if w]
+    if not words:
+        raise FilterError("seniority exclusions list no lower levels")
+    return words
+
+
 def load_annotation_vendors(path=None):
     """The annotation vendors, from their own reference file.
 
@@ -416,6 +442,8 @@ class TitleMatcher:
         self.patterns = compile_terms(self.terms)
         self.seniority_words = load_seniority_words(seniority_path)
         self.seniority_patterns = compile_terms(self.seniority_words)
+        self.lower_levels = load_lower_levels(seniority_path)
+        self.lower_patterns = compile_terms(self.lower_levels)
         self.term_families = load_term_families(path)
 
     def match(self, title):
@@ -436,8 +464,20 @@ class TitleMatcher:
             return None
         return self.term_families.get(term)
 
+    def lower_level(self, title):
+        """The first lower level the title names ("junior", "mid"), or None."""
+        folded = fold(title or "")
+        for word, pattern in self.lower_patterns:
+            if pattern.search(folded):
+                return word
+        return None
+
     def excluded_word(self, title):
-        """The first excluded senior-level word in the title, or None."""
+        """The first excluded senior-level word in the title, or None; None
+        too when the title also names a lower level, as "Junior to Senior"
+        does, his decision of 2026-12-23."""
+        if self.lower_level(title):
+            return None
         folded = fold(title)
         for word, pattern in self.seniority_patterns:
             if pattern.search(folded):
@@ -547,6 +587,13 @@ def rule_level(row, eligibility, **kw):
     saved by then: the chain kept 67, and this rule takes 33 of them."""
     stated = [s for s in (getattr(row, "stated_levels", None) or []) if str(s).strip()]
     if not stated or not eligibility.levels_dropped:
+        return Verdict(True)
+    # A title naming a lower level keeps the posting whatever level the
+    # source states: "anything senior plus anything junior", his decision of
+    # 2026-12-23, as the seniority rule keeps it.
+    matcher = kw.get("matcher")
+    if matcher is not None and matcher.lower_level(getattr(row, "title_normalised", None)
+                                                   or getattr(row, "title", None)):
         return Verdict(True)
     if not all(fold(s) in eligibility.levels_dropped for s in stated):
         return Verdict(True)

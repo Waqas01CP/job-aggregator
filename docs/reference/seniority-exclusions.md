@@ -22,7 +22,15 @@ The rule reads the same normalised title the pool reads, and runs after the pool
 
 ## Excluded words
 
-`staff` · `lead` · `principal` · `head` · `manager` · `director` · `vp` · `vice president` · `chief` · `ii` · `iii` · `iv`
+`senior` · `sr` · `staff` · `lead` · `principal` · `head` · `manager` · `director` · `vp` · `vice president` · `chief` · `ii` · `iii` · `iv`
+
+## Lower levels that keep a title
+
+A title that names one of these beside an excluded word is kept: it is open to a level he takes. The operator's decision of 2026-12-23 (his 24th), on the Senior drop: "if the word junior is present then it should be kept like if there are two things present in one post i.e. anything senior plus anything junior then it is to be kept", and mid-level counts, since his level rule keeps every level up to mid. So "Junior to Senior Fullstack Engineer" and "AI Engineer, Mid/Senior" are kept. The same holds for a source's stated level: a stated Senior is kept when the title names one of these.
+
+`junior` · `jr` · `entry` · `entry level` · `intern` · `internship` · `graduate` · `grad` · `trainee` · `mid` · `mid level` · `middle` · `intermediate`
+
+Deliberately left off: `associate`, since "Associate Director" is senior.
 
 ## Deliberately not excluded
 
@@ -34,7 +42,7 @@ The rule reads the same normalised title the pool reads, and runs after the pool
 
 ## Known behaviour, accepted deliberately
 
-*(2026-11-05: `senior` and `sr` are no longer excluded words, so the two examples below now pass this rule, and the description's years decide them, ADR-0058.)* **A senior word anywhere drops the posting**, including where the title also names an entry level. Careem's "Senior Software Engineer I" is dropped; the operator accepted that. So is a title like "AI Engineer, Mid/Senior", which is open to mid-level applicants.
+*(2026-11-05: `senior` and `sr` are no longer excluded words, so the two examples below now pass this rule, and the description's years decide them, ADR-0058.)* *(2026-12-23: `senior` and `sr` return, and a title naming a lower level is kept, so "AI Engineer, Mid/Senior" is kept now; Careem's "Senior Software Engineer I" still drops, since level I is not on the lower list.)* **A senior word anywhere drops the posting**, unless the title also names a lower level from the list above. Careem's "Senior Software Engineer I" is dropped; the operator accepted that.
 
 **`lead` drops non-leadership uses too**, such as a lead-generation role. Those are outside the pool's families anyway.
 
@@ -60,5 +68,6 @@ On the 21 postings kept by production run 35236531478, this list drops 10: both 
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-23 | `senior` and `sr` return; a title naming a lower level is kept beside any excluded word | ADR-0032's row of 2026-12-23, his decision: Senior drops again, the stores keeping every posting. His exception of the same day (his 24th): a title naming a junior-to-mid level is kept, after the one accepted posting a Senior title had, SerpApi's "Junior to Senior Fullstack Engineer" (2026-11-22). Measured over 1,404 stored rows before the build: 141 kept rows carry `senior` or `sr`, 1 of them names a lower level |
 | 2026-11-05 | `senior` and `sr` removed | The operator's decision of 2026-10-16 (ADR-0032): Senior no longer drops by itself; a posting asking more years than he takes is dropped by the description's years instead (ADR-0058), and one with no description is flagged in `Jobs` (`No description`). Due 2026-11-01 with Measure A's window (ADR-0063), landed four days late |
 | 2026-09-17 | Version 1 created | Decided by the operator: keep roles a fresh graduate can reach, drop senior-level titles. `ii` and `iii` excluded after the evidence check above; `architect` deliberately kept; `iv` added as the next level up |

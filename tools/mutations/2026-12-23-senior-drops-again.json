@@ -1,0 +1,32 @@
+[
+ {
+  "label": "senior is not an excluded word",
+  "path": "docs/reference/seniority-exclusions.md",
+  "find": "`senior` · `sr` · `staff`",
+  "replace": "`staff`"
+ },
+ {
+  "label": "a lower level does not keep a senior title",
+  "path": "src/filters.py",
+  "find": "        if self.lower_level(title):\n            return None\n        folded = fold(title)",
+  "replace": "        folded = fold(title)"
+ },
+ {
+  "label": "a stated Senior drops though the title names a lower level",
+  "path": "src/filters.py",
+  "find": "    if matcher is not None and matcher.lower_level(",
+  "replace": "    if False and matcher is not None and matcher.lower_level("
+ },
+ {
+  "label": "a stated Senior level is kept",
+  "path": "config/eligibility.json",
+  "find": "\"stated_levels_dropped\": [\"Senior\", ",
+  "replace": "\"stated_levels_dropped\": ["
+ },
+ {
+  "label": "associate keeps a senior title",
+  "path": "docs/reference/seniority-exclusions.md",
+  "find": "· `middle` · `intermediate`",
+  "replace": "· `middle` · `intermediate` · `associate`"
+ }
+]
