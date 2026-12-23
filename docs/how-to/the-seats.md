@@ -36,7 +36,7 @@ wins and this file is stale.** Report it and correct it.
 | The audit seat runs at `ultracode` | `/effort` in Claude Code offers it. It needs a model supporting `xhigh` and workflows enabled | Operator only |
 | `CLAUDE.md` ranks nine authorities and puts a brief at rank 4 | Read "When documents disagree" in `CLAUDE.md` | Any seat |
 | Records live in `docs/decisions/` and `ADR-RULES.md` governs amending them | `ls docs/decisions/` | Any seat |
-| The pre-commit hook runs eight gates | `grep -n "Eight checks" .githooks/pre-commit` | Any seat |
+| The pre-commit hook runs nine gates | `grep -n "Nine checks" .githooks/pre-commit` | Any seat |
 | The hook is enabled in this clone | `git config core.hooksPath` returns `.githooks` | Any seat |
 | `MAP.md` is generated, never hand-edited | `python tools/generate_map.py --check` | Any seat |
 | `CHAT_STATE.md` carries a shorter seat list | Read its "The seats" section | Any seat |
@@ -178,7 +178,7 @@ pasted token has to be rotated.
 **Never fetch the `data` branch into this repository's refs.** Clone into the
 scratchpad.
 
-**Never bypass the pre-commit hook.** Eight gates, and the reason each exists is
+**Never bypass the pre-commit hook.** Nine gates, and the reason each exists is
 written above it in `.githooks/pre-commit`. Read the refusal instead.
 
 **He chooses how a chat's context is renewed: by compacting it, or by
@@ -233,6 +233,7 @@ this file. This one holds only who does what.
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-23 | Nine gates: the ninth refuses any staged path under `briefs/` | The seats' briefs and private notes live there with the operator's words, and only `.gitignore` kept them out, which `git add -f` passes. Brief 22, item 11, his "approved overall" of 2026-12-22 |
 | 2026-12-22 | Compaction is his to choose at any time, beside "close this chat" and a fresh chat, which keep their meaning and their reason; each seat keeps private working notes under `briefs/` as it works; a seat rereads its files after a compaction | The operator's practice, his words of 2026-12-17: "i have been using the compaction but making sure that the nuanced info is always saved like on a scratchpad or temporary .txt file", and "compaction can happen anytime as i do not keep track of context window"; and of 2026-12-22, approving the chat's wording: "the compaction rule was there and should be there in case i decide to reuse it again". The push of 2026-09-25 on a summary's word, the old rule's reason, is answered by the reread. The architecture chat lost two outside reports to its own compacted context after 2026-11-23, which a notes file would have kept. Brought by the Working Method steward's brief of 2026-12-22. The file's `verified:` date is unchanged: only these lines were re-checked |
 | 2026-11-23 | Eight gates: the eighth refuses an aggregator's real response as a cassette | ADR-0020's guard, Brief 20, decision 2, the operator's of 2026-11-23 |
 | 2026-11-23 | Seven gates, not six, in the row of checks and in "Never bypass the pre-commit hook" | The hook's seventh gate, every mutation's find checked at the commit: Brief 20, decision 7, the operator's yes of 2026-11-23 |

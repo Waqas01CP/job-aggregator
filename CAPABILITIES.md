@@ -187,7 +187,7 @@ By his estimate, that took most of a working week. He usually found a posting th
 | Display | Airtable REST API on the free plan: batched upserts, deletes, rate limits and a monthly call budget |
 | Sources | Greenhouse and Lever job-board APIs, Himalayas' search API. Sixteen ATS platforms were probed for feasibility |
 | Testing | `unittest`; a mutation-testing harness written for this project; fitness functions; recorded real responses with descriptions stripped as fixtures; an in-memory fake of the Airtable base that refuses what Airtable refuses |
-| Guard rails | A pre-commit hook with eight gates *(six until 2026-11-23: the seventh refuses a mutation whose line has gone, the eighth an aggregator's real response as a test fixture)*; a hook in the AI coding tool that stops a known shell hazard |
+| Guard rails | A pre-commit hook with nine gates *(the ninth since 2026-12-23: nothing under `briefs/`, the seats' private notes)* *(six until 2026-11-23: the seventh refuses a mutation whose line has gone, the eighth an aggregator's real response as a test fixture)*; a hook in the AI coding tool that stops a known shell hazard |
 | Tools | Map generator, run-log report, publication-lag report, title-pool report, preference audit, backfill, fixture maker |
 | Documentation | Decision records in MADR 4.0.0 with an Assumptions section; arc42 architecture with C4 diagrams in Mermaid; a generated index of every documented file |
 | AI tooling | Claude Code for implementation and independent audits, a Claude chat for architecture, and the Airtable connector for building and reading the base |

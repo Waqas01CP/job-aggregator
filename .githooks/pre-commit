@@ -3,7 +3,7 @@
 #
 #   git config core.hooksPath .githooks
 #
-# Eight checks, every one of which must be able to fail. Prove each by
+# Nine checks, every one of which must be able to fail. Prove each by
 # giving it the case built to defeat it before trusting it. A gate nobody
 # has seen fire is indistinguishable from an absent one, and worse,
 # because it is trusted.
@@ -282,5 +282,26 @@ if [ -n "$cassettes" ]; then
        postings up, employers as Example Employer N, and keep its shape."
   fi
 fi
+
+# ---------------------------------------------------------------------
+# 9. Nothing under briefs/ reaches this repository.
+#
+# briefs/ holds each seat's latest brief and its private working notes, the
+# operator's own words among them (docs/how-to/the-seats.md, 2026-12-22).
+# Only .gitignore kept it out, and "git add -f" passes .gitignore. Brief 22,
+# item 11, his "approved overall" of 2026-12-22. Its own list, with renames,
+# since a file moved into the repository from briefs/ arrives as a rename.
+# ---------------------------------------------------------------------
+
+briefs_staged=$(git diff --cached --name-only --diff-filter=ACMR)
+for file in $briefs_staged; do
+  case "$file" in
+    briefs/*)
+      fail "a file under briefs/ is staged: $file
+       briefs/ holds the seats' briefs and private notes, with the operator's
+       own words, and never reaches this public repository. Unstage it."
+      ;;
+  esac
+done
 
 exit 0
