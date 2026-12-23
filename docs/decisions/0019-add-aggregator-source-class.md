@@ -14,7 +14,7 @@ decision-makers: Waqas Sharif
 
 The pipeline's sources have until now been 53 employer ATS boards from the operator's registry. Each is one employer's own careers posting, polled directly.
 
-Research pass 0003 surveyed job aggregators, which index many employers from one endpoint. Six pass every gate the survey applied: a keyless machine-readable endpoint, coverage of a lane the operator can be hired in, terms permitting low-rate polling, and a publication date field. They are Jobicy, Himalayas, Arbeitnow, RemoteOK, We Work Remotely and ai-jobs.net. Remotive and Working Nomads pass with caveats.
+Research pass 0003 surveyed job aggregators, which index many employers from one endpoint. Six pass every gate the survey applied: a keyless machine-readable endpoint, coverage of a lane the operator can be hired in, terms permitting low-rate polling, and a publication date field. They are Jobicy, Himalayas, Arbeitnow, RemoteOK, We Work Remotely and ai-jobs.net. Remotive and Working Nomads pass with caveats. *(Since 2026-12-22 the terms gate asks only that a source's own terms not forbid automated reading: ADR-0063's Changes.)*
 
 The operator has stated he is open to remote work for employers in Europe, the Middle East, the United States, Canada and elsewhere, provided the role can be performed from Pakistan. The aggregators carry that lane. The ATS registry largely does not.
 
