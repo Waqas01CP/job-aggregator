@@ -29360,5 +29360,71 @@
   "described": true,
   "who_reads": "agency",
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:1598089",
+  "source": "manatal",
+  "board_id": "manatal:spursol",
+  "external_id": "1598089",
+  "employer": "SpurSol",
+  "employer_provenance": "slug",
+  "title": "Product Designer",
+  "title_normalised": "Product Designer",
+  "location": "Karachi, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-24T19:34:09.180143Z",
+  "ordering_date": "2026-12-24T19:34:09.180143Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/spursol/job/L3785V4W",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:2931193",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "2931193",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "Product Manager | Onsite | Dubai | AED Salary",
+  "title_normalised": "Product Manager | Onsite | Dubai | AED Salary",
+  "location": "Dubai, United Arab Emirates",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-24T19:34:09.180143Z",
+  "ordering_date": "2026-12-24T19:34:09.180143Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/L7R3VW7X",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United Arab Emirates"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": "on site",
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

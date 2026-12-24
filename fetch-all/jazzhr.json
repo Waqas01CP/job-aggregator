@@ -1019,5 +1019,36 @@
   "described": true,
   "who_reads": "agency",
   "backfilled_at": null
+ },
+ {
+  "identity": "jazzhr:job_20261224123928_NSVAO2NRI3XAQ9EL",
+  "source": "jazzhr",
+  "board_id": "jazzhr:10pearls",
+  "external_id": "job_20261224123928_NSVAO2NRI3XAQ9EL",
+  "employer": "10Pearls",
+  "employer_provenance": "payload",
+  "title": "Senior Executive HR – Shared Services",
+  "title_normalised": "Senior Executive HR – Shared Services",
+  "location": "Karachi, Pakistan",
+  "published_at": "2026-12-24T12:39:28Z",
+  "published_field": "id",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-24T19:34:09.180143Z",
+  "ordering_date": "2026-12-24T12:39:28Z",
+  "ordering_date_source": "publication",
+  "url": "https://10pearls.applytojob.com/apply/ELe4Hwhdh9/Senior-ExecutiveHR-Shared-Services",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
