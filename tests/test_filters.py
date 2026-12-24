@@ -1181,8 +1181,7 @@ class TestAnnotationVendorFile(unittest.TestCase):
         document would turn each of those into a vendor name."""
         names = load_annotation_vendors()
         self.assertEqual(names, ["welo data", "welocalize", "innodata", "aptura",
-                                 "invisible technologies", "welo global", "imerit", "mercor",
-                                 "volga partners"])
+                                 "invisible technologies", "welo global", "imerit", "mercor"])
         for not_a_vendor in ("src filters py", "annotation vendors",
                              "tools title pool report py dropped"):
             self.assertNotIn(not_a_vendor, names)
@@ -1225,12 +1224,13 @@ class TestAnnotationVendorFile(unittest.TestCase):
             with self.subTest(employer=employer):
                 self.assertTrue(rule_annotation_vendor(row(employer=employer), ANNOTATION_VENDORS).keep)
 
-    def test_volga_partners_is_dropped_by_employer(self):
-        """His decision of 2026-12-23, "they are gigs": 23 of its 24 stored
-        postings are AI-evaluation gigs for subject experts. Mutation: "Volga
-        Partners is kept"."""
-        posting = row(employer="Volga Partners", title="AI Evaluator - Musicians (0-3 Yrs)")
-        self.assertFalse(rule_annotation_vendor(posting, ANNOTATION_VENDORS).keep)
+    def test_volga_partners_is_not_dropped_by_employer(self):
+        """Added 2026-12-23, removed 2026-12-24: he accepted its "Professional
+        & Technical SME | AI Evaluator" on 2026-12-05, and his principle of
+        2026-12-24 drops an employer only where none of its postings is good
+        for his career. Mutation: "Volga Partners is dropped by employer"."""
+        posting = row(employer="Volga Partners", title="Professional & Technical SME | AI Evaluator")
+        self.assertTrue(rule_annotation_vendor(posting, ANNOTATION_VENDORS).keep)
 
     def test_a_missing_or_empty_vendor_list_stops_the_run_starting(self):
         import tempfile
