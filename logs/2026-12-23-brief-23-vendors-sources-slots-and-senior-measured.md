@@ -46,13 +46,29 @@ Brief 23, pasted with no words of his own: push the chat's records round; read t
 - **Senior.** 1,404 stored rows: 556 kept today, 375 with Senior back. 99 drop by title, 42 by title and level, 37 by level alone, none of those 37 accepted. One title-word drop was accepted: the range title above. Held for his answer, build as decided or keep a Senior title that names a lower level.
 - **The audit file** (local, `data/audit/`) now carries a class on every row, and the resume chat's brief describes them.
 
+### Then: the resume chat's audit and his answers, built [VERIFIED]
+
+The resume chat returned its reconciled audit of the 162 rows: 118 belong, 11 under a better reason, 22 in not-a-fit, 7 possibly ones he could take, 4 unsure. His answers to this seat the same evening (his 24th), each built as its own commit:
+
+| Commit | What |
+|---|---|
+| `345fc76` | Senior drops again, by title word and stated level; a title naming a junior-to-mid level keeps it (his exception, mid counting); 5 mutations |
+| `cc7711f` | Experience: 3 years for every posting, up to 5 where a founder or engineer reads; reaches almost nothing today, `Who reads` naming such a reader on 98 of about 80,000 postings; 3 mutations |
+| `cde92f3` | Each run log records its slot; a slot no run was started for, and a fixed-window feed's window falling short, reach `Health`; 4 mutations |
+
+Not built, for the architecture chat to record first:
+- the EWOR excluded-employer list (34 postings, none accepted);
+- title-level drops for Rise Data Labs, Xperteez, Volga Partners and Invisible Technologies, in place of employer drops, under his principle that an employer drops only where none of its postings is good for his career;
+- a "not an opening" reason, checked to change no behaviour.
+
+**A slip:** my first reply to the audit under-read its brief. It left out Invisible Technologies, four possible jobs and the unsure rows, and its "time zone only" class, which his rule of 2026-10-27 does not allow as a reason. Corrected in the report.
+
 ## For the record
 
 - **The chat's error:** it estimated the first full file at about 46 MB, labelled untested; the run measured about 18 MB. In `CHAT_STATE.md`.
 
 ## What is next
 
-- **His answers:** Senior's range titles; Rise Data Labs and Xperteez as vendors; a wording for "Every scheduled run happens".
-- **The Senior build** on his answer: the list, the order case, a mutation, both suites, then the push.
-- **The resume chat's audit,** then his decisions on what both audits show.
+- **The architecture chat's records** for: Senior's exception, the experience limits, the scheduled-run wording, EWOR's list, title-level vendor drops, and "not an opening". Then the seat builds the last three.
+- **The next scheduled run** is the first under Senior's return and records its slot.
 - **2027-12-22:** the store token expires.
