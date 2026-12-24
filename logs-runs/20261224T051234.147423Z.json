@@ -1,0 +1,2730 @@
+{
+ "run_at": "2026-12-24T05:12:34.147423Z",
+ "commit": "54ca82a52ef410491e7b84d8d93ac5987a65ffc5",
+ "test_mode": false,
+ "slot": "morning",
+ "boards": [
+  {
+   "board": "ashby:Overjet",
+   "fetched": 35,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 1,
+    "seniority": 6,
+    "title": 27,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-04-21T18:43:03.410000Z"
+  },
+  {
+   "board": "ashby:clickhouse",
+   "fetched": 229,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 162,
+    "seniority": 59,
+    "experience": 3,
+    "location": 5
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-08T16:32:36.602000Z"
+  },
+  {
+   "board": "ashby:deeter-analytics",
+   "fetched": 4,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-02-18T20:20:18.483000Z"
+  },
+  {
+   "board": "ashby:elevenlabs",
+   "fetched": 70,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 5,
+   "drops": {
+    "location": 10,
+    "title": 54,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2024-09-06T13:39:52.200000Z"
+  },
+  {
+   "board": "ashby:espa",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 1,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-10T17:53:02.836000Z"
+  },
+  {
+   "board": "ashby:fal-ai",
+   "fetched": 55,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 3,
+    "seniority": 6,
+    "title": 43,
+    "experience": 2,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-21T19:46:28.425000Z"
+  },
+  {
+   "board": "ashby:intangible.ai",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-07-30T01:19:59.711000Z"
+  },
+  {
+   "board": "ashby:livekit",
+   "fetched": 29,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 1,
+    "title": 24,
+    "experience": 1,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-17T21:11:49.157000Z"
+  },
+  {
+   "board": "ashby:mastra",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-17T17:50:08.662000Z"
+  },
+  {
+   "board": "ashby:protege",
+   "fetched": 26,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 2,
+   "drops": {
+    "title": 22,
+    "authorisation": 1,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-07-31T23:41:20.685000Z"
+  },
+  {
+   "board": "ashby:quora",
+   "fetched": 6,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 1,
+    "seniority": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-05-18T21:03:00.213000Z"
+  },
+  {
+   "board": "ashby:realmalliance",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 1,
+    "title": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-21T16:54:22.690000Z"
+  },
+  {
+   "board": "ashby:socket",
+   "fetched": 27,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 26,
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-11-25T21:13:46.617000Z"
+  },
+  {
+   "board": "ashby:sola",
+   "fetched": 10,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 6,
+    "location": 3,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-02-19T16:31:04.675000Z"
+  },
+  {
+   "board": "ashby:vesta",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 2,
+    "title": 6
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-07T00:42:57.858000Z"
+  },
+  {
+   "board": "greenhouse:banyancanopygroup",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-08T15:10:11Z"
+  },
+  {
+   "board": "greenhouse:brkz",
+   "fetched": 16,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 14,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-04-20T12:44:09Z"
+  },
+  {
+   "board": "greenhouse:careem",
+   "fetched": 7,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 5,
+    "age": 1,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2023-11-02T16:13:14Z"
+  },
+  {
+   "board": "greenhouse:coderoad",
+   "fetched": 16,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 1,
+    "title": 11,
+    "experience": 1,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-01-26T00:58:51Z"
+  },
+  {
+   "board": "greenhouse:cresta",
+   "fetched": 57,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 26,
+    "location": 2,
+    "seniority": 29
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2024-10-23T18:00:05Z"
+  },
+  {
+   "board": "greenhouse:globalli",
+   "fetched": 16,
+   "parse_problems": 0,
+   "new": 2,
+   "kept": 0,
+   "drops": {
+    "title": 15,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-07-29T16:20:13Z"
+  },
+  {
+   "board": "greenhouse:gomotive",
+   "fetched": 187,
+   "parse_problems": 0,
+   "new": 1,
+   "kept": 0,
+   "drops": {
+    "title": 181,
+    "experience": 5,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2021-08-12T21:46:45Z"
+  },
+  {
+   "board": "greenhouse:joblogic",
+   "fetched": 24,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 20,
+    "location": 1,
+    "age": 1,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-06-23T10:06:36Z"
+  },
+  {
+   "board": "greenhouse:sourcegraph91",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 1,
+   "kept": 0,
+   "drops": {
+    "title": 7,
+    "age": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2022-08-09T17:10:02Z"
+  },
+  {
+   "board": "greenhouse:speechify",
+   "fetched": 246,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "experience": 246
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-10-20T02:57:41Z"
+  },
+  {
+   "board": "greenhouse:veeamsoftware",
+   "fetched": 230,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 196,
+    "location": 3,
+    "experience": 2,
+    "seniority": 28
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-01-15T17:33:52Z"
+  },
+  {
+   "board": "hackernews:whoishiring",
+   "fetched": 226,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 13,
+   "drops": {
+    "title": 135,
+    "seniority": 40,
+    "authorisation": 10,
+    "location": 24,
+    "experience": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-01T16:02:00Z"
+  },
+  {
+   "board": "himalayas:pakistan",
+   "fetched": 2307,
+   "parse_problems": 0,
+   "new": 7,
+   "kept": 119,
+   "drops": {
+    "title": 1838,
+    "seniority": 102,
+    "experience": 14,
+    "level": 33,
+    "annotation_vendor": 200,
+    "authorisation": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 117,
+   "walk": {
+    "stopped_by": "end",
+    "mark": ""
+   },
+   "capped": false,
+   "agreement": {
+    "browse_read": 20,
+    "returned_by_search": 3,
+    "rule_excludes": 17,
+    "newly_waiting": 0,
+    "returned_since": 1,
+    "disagreements": 0,
+    "still_waiting": 0,
+    "gave_up": 0
+   },
+   "oldest_published": "2026-10-08T19:30:37Z"
+  },
+  {
+   "board": "hnjobs:jobstories",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 6,
+   "drops": {
+    "title": 88,
+    "age": 4,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-07-27T17:02:41Z"
+  },
+  {
+   "board": "jazzhr:10pearls",
+   "fetched": 33,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 26,
+    "seniority": 4,
+    "experience": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2022-06-03T18:46:25Z"
+  },
+  {
+   "board": "jobgether:pakistan",
+   "fetched": 24,
+   "parse_problems": 0,
+   "new": 15,
+   "kept": 1,
+   "drops": {
+    "title": 22,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-23T15:32:30.619000Z"
+  },
+  {
+   "board": "jobicy:jobicy-remote",
+   "fetched": 200,
+   "parse_problems": 0,
+   "new": 90,
+   "kept": 0,
+   "drops": {
+    "title": 188,
+    "level": 1,
+    "location": 2,
+    "seniority": 8,
+    "annotation_vendor": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 2,
+   "walk": {
+    "stopped_by": "mark",
+    "mark": "2026-12-23T16:27:15Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-12-23T03:10:56Z"
+  },
+  {
+   "board": "lever:pingwind",
+   "fetched": 79,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 2,
+   "drops": {
+    "title": 68,
+    "experience": 4,
+    "seniority": 4,
+    "location": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-10-08T13:07:55.561000Z"
+  },
+  {
+   "board": "lever:postera",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2023-11-03T15:21:46.876000Z"
+  },
+  {
+   "board": "lever:smart-working-solutions",
+   "fetched": 8,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "experience": 3,
+    "title": 2,
+    "seniority": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-13T19:02:20.943000Z"
+  },
+  {
+   "board": "lever:spreetail",
+   "fetched": 35,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 33,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-09-25T14:14:16.672000Z"
+  },
+  {
+   "board": "manatal:abacus-consulting-3",
+   "fetched": 168,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 6,
+   "drops": {
+    "title": 156,
+    "experience": 2,
+    "seniority": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 9,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:ahdus-technology-2",
+   "fetched": 7,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 7
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:codedistrict",
+   "fetched": 3,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 3
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:gigalabs-private-ltd",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "experience": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:hazen-technologies",
+   "fetched": 0,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {},
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:hr-ways-3",
+   "fetched": 206,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 4,
+   "drops": {
+    "title": 189,
+    "experience": 2,
+    "seniority": 11
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 11,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:itc-worldwide-info",
+   "fetched": 478,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 1,
+   "drops": {
+    "title": 473,
+    "experience": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 24,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:premiernx",
+   "fetched": 7,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 2,
+    "title": 5
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:spursol",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 8,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "manatal:wadic-2",
+   "fetched": 12,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 12
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "oldest_published": null
+  },
+  {
+   "board": "pythonorg:pythonorg-feed",
+   "fetched": 20,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 5,
+   "drops": {
+    "location": 3,
+    "seniority": 4,
+    "title": 7,
+    "authorisation": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": null
+  },
+  {
+   "board": "remoteok:remoteok-feed",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 20,
+   "kept": 0,
+   "drops": {
+    "title": 82,
+    "seniority": 17,
+    "location": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-19T11:20:07Z"
+  },
+  {
+   "board": "smartrecruiters:OneScreen",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 9
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "details": 0,
+   "details_failed": 0,
+   "oldest_published": "2023-08-16T09:16:41.896000Z"
+  },
+  {
+   "board": "smartrecruiters:SeekaTechnology",
+   "fetched": 10,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 7,
+    "age": 1,
+    "location": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-17T05:12:33.147423Z"
+   },
+   "capped": false,
+   "details": 0,
+   "details_failed": 0,
+   "oldest_published": "2025-05-27T07:34:47.230000Z"
+  },
+  {
+   "board": "startupjobs:sj-country-pk",
+   "fetched": 38,
+   "parse_problems": 0,
+   "new": 6,
+   "kept": 0,
+   "drops": {
+    "experience": 1,
+    "title": 34,
+    "location": 1,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 1,
+   "walk": {
+    "stopped_by": "end",
+    "mark": "2026-12-22T11:37:04Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-12-11T00:00:00Z"
+  },
+  {
+   "board": "startupjobs:sj-workplace-remote",
+   "fetched": 500,
+   "parse_problems": 0,
+   "new": 440,
+   "kept": 22,
+   "drops": {
+    "title": 427,
+    "seniority": 40,
+    "experience": 6,
+    "location": 4,
+    "authorisation": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "pages": 10,
+   "walk": {
+    "stopped_by": "mark",
+    "mark": "2026-12-22T19:35:16Z"
+   },
+   "capped": false,
+   "oldest_published": "2026-12-22T17:51:46Z"
+  },
+  {
+   "board": "weworkremotely:wwr-feed",
+   "fetched": 100,
+   "parse_problems": 0,
+   "new": 9,
+   "kept": 0,
+   "drops": {
+    "seniority": 13,
+    "title": 78,
+    "location": 5,
+    "experience": 3,
+    "authorisation": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2023-06-21T14:22:59Z"
+  },
+  {
+   "board": "workable:ajaia",
+   "fetched": 83,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "location": 6,
+    "title": 74,
+    "age": 2,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-06-01T00:00:00Z"
+  },
+  {
+   "board": "workable:albi",
+   "fetched": 9,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 1,
+    "title": 6,
+    "seniority": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-10-29T00:00:00Z"
+  },
+  {
+   "board": "workable:burq",
+   "fetched": 22,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 15,
+    "age": 1,
+    "seniority": 6
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-10-03T00:00:00Z"
+  },
+  {
+   "board": "workable:creative-chaos",
+   "fetched": 0,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {},
+   "status": "ok",
+   "detail": null,
+   "oldest_published": null
+  },
+  {
+   "board": "workable:devsinc-17",
+   "fetched": 34,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 16,
+    "age": 7,
+    "seniority": 10,
+    "location": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-30T00:00:00Z"
+  },
+  {
+   "board": "workable:flatgigs",
+   "fetched": 26,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "age": 2,
+    "title": 18,
+    "seniority": 6
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-12T00:00:00Z"
+  },
+  {
+   "board": "workable:hugobank",
+   "fetched": 16,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 15,
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-12-09T00:00:00Z"
+  },
+  {
+   "board": "workable:huzzle",
+   "fetched": 2244,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2117,
+    "location": 104,
+    "age": 6,
+    "experience": 5,
+    "seniority": 12
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-02-05T00:00:00Z"
+  },
+  {
+   "board": "workable:igate-technologies",
+   "fetched": 14,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 14
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2025-03-19T00:00:00Z"
+  },
+  {
+   "board": "workable:inbox-business-technologies",
+   "fetched": 55,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 55
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-23T00:00:00Z"
+  },
+  {
+   "board": "workable:pavago",
+   "fetched": 2626,
+   "parse_problems": 0,
+   "new": 31,
+   "kept": 0,
+   "drops": {
+    "title": 2437,
+    "location": 103,
+    "age": 10,
+    "experience": 31,
+    "seniority": 45
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-03-11T00:00:00Z"
+  },
+  {
+   "board": "workable:petra-brands",
+   "fetched": 13,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 13
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-11-23T00:00:00Z"
+  },
+  {
+   "board": "workable:skylabs-ai",
+   "fetched": 10,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "seniority": 6,
+    "title": 4
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-01-01T00:00:00Z"
+  },
+  {
+   "board": "workable:staunch",
+   "fetched": 1,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "seniority": 1
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-09-29T00:00:00Z"
+  },
+  {
+   "board": "workable:thingtrax",
+   "fetched": 2,
+   "parse_problems": 0,
+   "new": 0,
+   "kept": 0,
+   "drops": {
+    "title": 2
+   },
+   "status": "ok",
+   "detail": null,
+   "oldest_published": "2026-01-20T00:00:00Z"
+  }
+ ],
+ "totals": {
+  "fetched": 11151,
+  "new": 622,
+  "kept": 189,
+  "kept_without_description": 8,
+  "written_raw": {
+   "greenhouse": 4,
+   "himalayas": 7,
+   "jobgether": 15,
+   "jobicy": 90,
+   "remoteok": 20,
+   "startupjobs": 446,
+   "weworkremotely": 9,
+   "workable": 31
+  },
+  "written_filtered": 23,
+  "backfilled": 1,
+  "backfilled_public": 1,
+  "backfilled_local": 0,
+  "written_filtered_local": 23,
+  "drops": {
+   "expiry": 0,
+   "annotation_vendor": 201,
+   "title": 9540,
+   "seniority": 493,
+   "level": 34,
+   "experience": 346,
+   "authorisation": 15,
+   "location": 288,
+   "age": 45
+  },
+  "dedupe": {
+   "postings": 11151,
+   "groups": 7011,
+   "collapsed": 4140,
+   "largest_group": 318
+  }
+ },
+ "requests": {
+  "requests_used": 275,
+  "budget": 400,
+  "budget_remaining": 125,
+  "by_source": {
+   "greenhouse": 11,
+   "lever": 4,
+   "himalayas": 120,
+   "manatal": 51,
+   "workable": 15,
+   "smartrecruiters": 2,
+   "ashby": 15,
+   "hackernews": 2,
+   "hnjobs": 1,
+   "jobicy": 2,
+   "remoteok": 1,
+   "weworkremotely": 1,
+   "pythonorg": 1,
+   "startupjobs": 47,
+   "jazzhr": 1,
+   "jobgether": 1
+  },
+  "retries": 2,
+  "failures": 2,
+  "refused": 0,
+  "circuit_open": false,
+  "circuits_open": []
+ },
+ "stopped": null,
+ "source_class": {
+  "greenhouse": "ats",
+  "lever": "ats",
+  "himalayas": "aggregator",
+  "manatal": "ats",
+  "workable": "ats",
+  "smartrecruiters": "ats",
+  "ashby": "ats",
+  "hackernews": "aggregator",
+  "hnjobs": "aggregator",
+  "jobicy": "aggregator",
+  "remoteok": "aggregator",
+  "weworkremotely": "aggregator",
+  "pythonorg": "aggregator",
+  "startupjobs": "aggregator",
+  "jazzhr": "ats",
+  "jobgether": "aggregator"
+ },
+ "gone_check": {
+  "checked": 36,
+  "gone": 4,
+  "open": 32,
+  "unanswered": 0,
+  "waiting": 0
+ },
+ "facts": {
+  "fingerprint": "579f0b8fc03a6def",
+  "reread": true,
+  "failure": null,
+  "files": 172,
+  "read": 74155,
+  "unknown_board": 255,
+  "unparseable": 0
+ },
+ "private_store": {
+  "branch": "data",
+  "restored": 23,
+  "pushed": true,
+  "failure": null,
+  "full": {
+   "pending": 601,
+   "saved": 601,
+   "file": "full/20261224T051234.147423Z.json",
+   "verified": true,
+   "failure": null,
+   "bytes": 5897416
+  },
+  "files": 23,
+  "outcomes_pushed": true
+ },
+ "projection": {
+  "jobs_from": "read",
+  "stored_identities": 839,
+  "rows_read": 1434,
+  "rows_admitted": 400,
+  "groups": 388,
+  "groups_skipped_by_store": 325,
+  "groups_retired_closed": 0,
+  "rows_to_send": 63,
+  "rows_in_base": 201,
+  "rows_unchanged": 39,
+  "rows_new": 24,
+  "rows_changed": 0,
+  "rows_sent": 24
+ },
+ "airtable": {
+  "calls_used": 6,
+  "rows_sent": 24,
+  "monthly_ceiling": 900,
+  "month_to_date_before_run": 274,
+  "month_remaining": 620,
+  "retries": 0,
+  "failures": 0,
+  "refused": 0,
+  "circuit_open": false,
+  "failure": null,
+  "month_to_date_by_branch": {
+   "data": 274,
+   "data-test": 0
+  },
+  "read_calls": 3
+ },
+ "sweep": {
+  "copied": {
+   "accepted": 1
+  },
+  "stale_copies_deleted": {},
+  "deleted_from_jobs": 133,
+  "copies_deleted": {
+   "rejected-not-a-fit": 59,
+   "rejected-poor-filtering": 35
+  },
+  "closed_marked": 1,
+  "closed_cleared": 0,
+  "waiting_for_the_store": 5,
+  "held_private_unavailable": 0,
+  "not_in_the_stored_layers": 0,
+  "kept_after_a_clear": 0,
+  "aged_out": 0,
+  "cleared_retired": 0,
+  "gone_recorded": 0,
+  "transcribed": {},
+  "table_rows": {
+   "rejected-not-a-fit": 89,
+   "rejected-poor-filtering": 52,
+   "accepted": 68
+  },
+  "removals": [
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "lever:544a05ed-fdb2-4607-90d1-1b63782ed411",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-not-a-fit",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "ashby:8f8b2e96-290e-49ea-859b-68436b7dc662",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "greenhouse:5056453101",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "rejected-poor-filtering",
+    "reason": "15 days after it was classified",
+    "action": "deleted"
+   },
+   {
+    "identity": "manatal:4524003",
+    "table": "jobs",
+    "reason": "dropped by the seniority rule",
+    "action": "stored"
+   },
+   {
+    "identity": "jazzhr:job_20261202121842_5RKCH43KGGI8XNRS",
+    "table": "jobs",
+    "reason": "dropped by the seniority rule",
+    "action": "stored"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "dropped by the seniority rule",
+    "action": "stored"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "dropped by the seniority rule",
+    "action": "stored"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified applied",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "lever:544a05ed-fdb2-4607-90d1-1b63782ed411",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "greenhouse:5056453101",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-poor-filtering",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "classified rejected-not-a-fit",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   },
+   {
+    "identity": "<aggregator row>",
+    "table": "jobs",
+    "reason": "he marked it gone",
+    "action": "deleted"
+   }
+  ],
+  "problems": [],
+  "daily": true,
+  "jobs_read_by": "the projection",
+  "jobs_rows": 225,
+  "rejection_tables_read_for": [
+   "a status moved since the last copy step",
+   "a rejected row is at its fifteen days",
+   "a rejection was stored in the last 3 days"
+  ],
+  "tables_read": true,
+  "stored_written": {
+   "public removed_copies.json": 1,
+   "public removed_unreviewed.json": 2,
+   "private removed_unreviewed.json": 2
+  },
+  "calls_used": 29,
+  "retries": 0,
+  "failures": 0,
+  "refused": 0,
+  "circuit_open": false,
+  "failure": null
+ },
+ "records": {
+  "tables": {
+   "jobs": 92,
+   "rejected-not-a-fit": 30,
+   "rejected-poor-filtering": 17,
+   "accepted": 69
+  },
+  "health": 93,
+  "own": 301,
+  "other_mode": null,
+  "other_mode_counted_at": null,
+  "estimate": 301,
+  "unknown": [
+   "the other mode's tables"
+  ],
+  "limit": 1000,
+  "warning": null
+ },
+ "health": {
+  "calls_used": 0,
+  "sent": [],
+  "failure": null,
+  "pending": 0,
+  "rows_sent": 0
+ },
+ "budget": {
+  "month_to_date": 309,
+  "allowance": 900,
+  "share": 0.343,
+  "warning": null
+ },
+ "attention": {
+  "failed_in_a_row": 0,
+  "escalate": false
+ }
+}
