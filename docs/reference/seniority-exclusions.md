@@ -26,7 +26,7 @@ The rule reads the same normalised title the pool reads, and runs after the pool
 
 ## Lower levels that keep a title
 
-A title that names one of these beside an excluded word is kept: it is open to a level he takes. The operator's decision of 2026-12-23 (his 24th), on the Senior drop: "if the word junior is present then it should be kept like if there are two things present in one post i.e. anything senior plus anything junior then it is to be kept", and mid-level counts, since his level rule keeps every level up to mid. So "Junior to Senior Fullstack Engineer" and "AI Engineer, Mid/Senior" are kept. The same holds for a source's stated level: a stated Senior is kept when the title names one of these.
+A title that names one of these beside an excluded word is kept: it is open to a level he takes. The operator's decision of 2026-12-23 (his 24th), on the Senior drop: "if the word junior is present then it should be kept like if there are two things present in one post i.e. anything senior plus anything junior then it is to be kept", and mid-level counts, since his level rule keeps every level up to mid. So "Junior to Senior Fullstack Engineer" and "AI Engineer, Mid/Senior" are kept. The same holds for a source's stated level: a stated level above mid is kept when the title names one of these. *(A stated Senior drops nothing since 2026-12-24: see `config/eligibility.json`.)*
 
 `junior` · `jr` · `entry` · `entry level` · `intern` · `internship` · `graduate` · `grad` · `trainee` · `mid` · `mid level` · `middle` · `intermediate`
 

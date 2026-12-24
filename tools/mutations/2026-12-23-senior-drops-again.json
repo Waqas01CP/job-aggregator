@@ -12,16 +12,16 @@
   "replace": "        folded = fold(title)"
  },
  {
-  "label": "a stated Senior drops though the title names a lower level",
+  "label": "a stated level drops though the title names a lower level",
   "path": "src/filters.py",
   "find": "    if matcher is not None and matcher.lower_level(",
   "replace": "    if False and matcher is not None and matcher.lower_level("
  },
  {
-  "label": "a stated Senior level is kept",
+  "label": "a stated Senior level drops",
   "path": "config/eligibility.json",
-  "find": "\"stated_levels_dropped\": [\"Senior\", ",
-  "replace": "\"stated_levels_dropped\": ["
+  "find": "\"stated_levels_dropped\": [\"Manager\", ",
+  "replace": "\"stated_levels_dropped\": [\"Senior\", \"Manager\", "
  },
  {
   "label": "associate keeps a senior title",

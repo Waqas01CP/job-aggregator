@@ -774,17 +774,19 @@ class TestTheLevelRule(unittest.TestCase):
         self.assertEqual(self.stated("Mid-level", self.dropping[0]), (True, None))
         self.assertFalse(self.stated(*self.dropping[:2])[0])
 
-    def test_a_stated_senior_drops_unless_the_title_names_a_lower_level(self):
-        """ADR-0032's row of 2026-12-23: a stated level of Senior drops a
-        posting again, as every level above mid did before 2026-10-16; and
-        his exception of the same day keeps it when the title names a lower
-        level. Mutations: "a stated Senior level is kept"; "a stated Senior
-        drops though the title names a lower level"."""
-        kept, drop = self.stated("Senior")
+    def test_a_stated_senior_is_kept_and_a_lower_level_keeps_any_stated_level(self):
+        """2026-12-24: a stated Senior is kept again. The first run on its
+        drop lost six Featherless AI postings by stated level alone, the
+        earlier copies of which he had accepted; his decision was of titles.
+        A title naming a lower level keeps a posting whatever level is stated,
+        his exception of 2026-12-23. Mutations: "a stated Senior level drops";
+        "a stated level drops though the title names a lower level"."""
+        self.assertEqual(self.stated("Senior"), (True, None))
+        kept, drop = self.stated(self.dropping[0])
         self.assertFalse(kept)
-        self.assertEqual(drop["rule"], "level")
-        r = row(title="AI Engineer, Junior to Senior")
-        r.stated_levels = ["Senior"]
+        r = row(title="AI Engineer, Junior to Lead")
+        r.stated_levels = [self.dropping[0]]
+        self.assertEqual(MATCHER.excluded_word(r.title), None)
         self.assertTrue(apply_chain([r], NOW_ISO, matcher=MATCHER)[0])
 
     def test_a_value_naming_no_level_is_kept(self):
