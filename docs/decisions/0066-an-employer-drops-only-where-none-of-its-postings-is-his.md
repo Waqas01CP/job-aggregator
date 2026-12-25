@@ -50,7 +50,7 @@ Chosen option: "drop by employer only where none of its postings is good for him
 
 **We will keep a list of excluded employers apart from the vendor list**, for an employer dropped for what it posts rather than for annotation work, each entry with its evidence and its reason. EWOR is its first entry.
 
-**Before any employer or title pattern is added to any of these lists, its stored postings are checked against his accepted and applied rows, by employer and title as well as by identity;** a hit is put to him, never added.
+**Before any employer or title pattern is added to any of these lists, its stored postings are checked against his accepted and applied rows, by employer and title as well as by identity;** a hit is put to him, never added *(unless he decides to list it with the hit before him, recorded as his exception; 2026-12-26, Changes)*.
 
 ### Consequences
 
@@ -64,7 +64,7 @@ A title pattern is narrower than an employer: a reworded gig from a kept employe
 
 ### Confirmation
 
-**An employer on the vendor list or the excluded-employer list must have no posting among his accepted or applied rows.** A test on made-up stores, and the same check run over the real stores before each addition.
+**An employer on the vendor list or the excluded-employer list must have no posting among his accepted or applied rows, unless his decision to list it with that evidence before him is recorded.** *(Reworded 2026-12-26; Changes.)* A test on made-up stores, and the same check run over the real stores before each addition.
 
 **A title-level drop must match only its own employer's postings:** the same title from another employer is kept.
 
@@ -98,3 +98,4 @@ The vendor list's evidence and history stay in `docs/reference/annotation-vendor
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-25 | **Built** (`25e02b9`): Invisible Technologies off the vendor list, and **Mercor off too**, the first Confirmation's check over the real stores finding two of its postings among his accepted rows, "AI Safety Expert - Red Team - AI Trainer" and "Adversarial AI Specialist - Fully Remote", its only two the title pool admits, so no title pattern could separate them. The vendor list holds `welo data`, `welocalize`, `innodata`, `aptura`, `welo global` and `imerit`. The employer-title list (`config/employer_title_drops.json`) drops by two word sets, languages and subjects, with keep words (python, software, developer, engineer, LLM, machine learning and the like, and his own languages) keeping a title whatever else it names: 172 pool-admitted titles at Invisible Technologies, Xperteez, Volga Partners and Rise Data Labs, none he accepted or applied to. EWOR on the excluded-employer list (`config/excluded_employers.json`), matched on whole words | The implementing seat's report on Brief 24, section 3. Over the 1,434 stored kept rows: the excluded-employer list drops 34, the employer-title list 86; in `Jobs` one row would leave, Volga's musicologists evaluator, already classified by him, so it stays. Mercor was added on 2026-11-09 under his standing rule; this record's first rule takes it off, applied by the seat and reversible by one line on his word |
+| 2026-12-26 | **Mercor back on the vendor list, his exception**: listed though two of its postings are among his accepted rows, his decision with that evidence before him. The first Confirmation lead and the rule on hits now allow such an exception, recorded with its evidence; any other hit is still put to him, never added | His words, 2026-12-26 UTC, told that the check had taken Mercor off for his two accepted postings: "leave as i remember correctly that mercor is off limits for pakistan and if in 4 months or 3 months i got 2 jobs then it is not worth it." The chat read "leave" as dropping it and asked; his answer: "Yes, drop Mercor". Whether its postings shut out Pakistan is his recollection, to be checked over the stores by the implementing seat, Brief 25; his decision rests on the yield as well |
