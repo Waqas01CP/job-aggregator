@@ -72,7 +72,7 @@ from .filters import (ELIGIBILITY, FilterError, TitleMatcher, apply_chain, drop_
                       rule_location)
 from .http_client import (BudgetExhausted, CircuitOpen, HttpClient, HttpError,
                           source_options)
-from .normalise import UNCONFIRMED_PUBLISHED, dumps, iso, loads, normalise
+from .normalise import UNCONFIRMED_PUBLISHED, Row, dumps, iso, loads, normalise
 
 EXIT_OK = 0
 EXIT_CANNOT_START = 1
@@ -1408,6 +1408,20 @@ class Run:
                                         "detail": self.stopped})
         gone_check = self._check_gone()
 
+        # ADR-0003's row of 2026-12-25: one posting, one record. A posting a
+        # source lists once per place (Workable, once per city) is merged
+        # here, before it is judged or stored, its places kept, so the chain
+        # keeps it if any place is open to him, as it did city by city. The
+        # run of 2026-12-23T19:35Z stored 5,075 Workable records for 1,682
+        # postings. Repeats that differ in more than their place stay apart
+        # and are named in the run log, his to settle.
+        fetched_records = len(all_rows)
+        merged, differ = storage.merge_repeats([r.as_record() for r in all_rows])
+        all_rows = [Row(**r) for r in merged]
+        self.repeats = {"records": fetched_records,
+                        "postings": len({r.identity for r in all_rows}),
+                        "kept_apart_by_field": differ}
+
         new_rows, _ = split_new(all_rows, seen.identities)
 
         # Raw first: everything fetched is stored before anything is judged.
@@ -1475,8 +1489,9 @@ class Run:
                 per_board_drops[d["board_id"]].get(d["rule"], 0) + 1
         for log in self.board_logs:
             log["drops"] = per_board_drops.get(log["board"], {})
-            log["new"] = sum(1 for r in new_rows if r.board_id == log["board"])
-            log["kept"] = sum(1 for r in kept_rows if r.board_id == log["board"])
+            # Postings, not records (ADR-0003's row of 2026-12-25).
+            log["new"] = len({r.identity for r in new_rows if r.board_id == log["board"]})
+            log["kept"] = len({r.identity for r in kept_rows if r.board_id == log["board"]})
 
         run_log = {
             "run_at": iso(self.now),
@@ -1488,11 +1503,14 @@ class Run:
             # src/health.py checks every slot against (his answer of 2026-12-23
             # on "every scheduled run happens"). Until then no run log said.
             "slot": self.slot,
+            # Records fetched against postings stored, and repeats kept apart
+            # for differing in more than their place, by the field that differs.
+            "repeats": self.repeats,
             "boards": sorted(self.board_logs, key=lambda l: l["board"]),
             "totals": {
                 "fetched": sum(l["fetched"] for l in self.board_logs),
-                "new": len(new_rows),
-                "kept": len(kept_rows),
+                "new": len({r.identity for r in new_rows}),
+                "kept": len({r.identity for r in kept_rows}),
                 # Brief 13: admitted with no description, so no description
                 # rule could judge them; the display flags each one.
                 "kept_without_description": sum(1 for r in kept_rows if r.described is False),

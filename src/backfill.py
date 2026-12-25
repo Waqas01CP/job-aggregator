@@ -56,7 +56,11 @@ def load_rows(paths, withhold=()):
     withheld = set(withhold)
     rows = []
     for path in raw_files(paths):
-        for record in storage.read_records(path):
+        # One posting, one record (ADR-0003's row of 2026-12-25): a file
+        # written before then holds a posting's per-city repeats, which are
+        # read merged and never rewritten.
+        merged, _ = storage.merge_repeats(storage.read_records(path))
+        for record in merged:
             if record.get("identity") in withheld:
                 continue
             try:

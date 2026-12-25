@@ -348,6 +348,40 @@ class TestHackerNewsInTheRun(RunHarness):
                                   "greenhouse:careem": "ok"})
 
 
+class TestOnePostingOneRecord(RunHarness):
+    """ADR-0003's row of 2026-12-25: Workable lists a posting once per city,
+    under one shortcode. The run stores one record, every city kept, counts
+    one posting, and keeps it when any city is open to him, as it did city by
+    city. Mutation: "the run judges and stores each city's record"."""
+
+    WK = Board(platform="workable", slug="igate-technologies", employer_alias="iGATE Technology")
+
+    def test_one_posting_listed_for_three_cities_is_one_record_and_kept(self):
+        import json as _json
+        with open(os.path.join(self.cwd, "tests", "cassettes", "workable-igate-technologies.json"),
+                  encoding="utf-8") as f:
+            payload = _json.load(f)
+        job = dict(payload["jobs"][0], title="AI Engineer",
+                   published_on=NOW.strftime("%Y-%m-%d"), telecommuting=False, experience="")
+        cities = [("Stockholm", "Stockholm County", "Sweden", "SE"), ("Oslo", "Oslo", "Norway", "NO"),
+                  ("Karachi", "Sindh", "Pakistan", "PK")]
+        payload = dict(payload, jobs=[dict(job, city=c, state=s, country=n,
+                                           locations=[{"city": c, "country": n, "countryCode": code}])
+                                      for c, s, n, code in cities])
+        log = Run([self.WK], client_for({"workable.com/api/accounts": payload}),
+                  now=NOW, matcher=MATCHER).execute()
+        self.assertEqual(log["repeats"]["records"], 3)
+        self.assertEqual(log["repeats"]["postings"], 1)
+        self.assertEqual((log["totals"]["new"], log["totals"]["written_raw"]["workable"]), (1, 1))
+        [stored] = storage.read_records(storage.raw_path("workable", False, "ats"))
+        self.assertEqual(stored["places"], ["SE", "NO", "PK"])
+        self.assertIn("Karachi", stored["location"])
+        self.assertEqual(log["totals"]["kept"], 1)
+        # The merged posting is what was judged and admitted, every city on it.
+        [admitted] = storage.read_records(storage.layout(False)["filtered"])
+        self.assertEqual(admitted["places"], ["SE", "NO", "PK"])
+
+
 class TestJobicyInTheRun(RunHarness):
     """Jobicy, after Hacker News: its feed walked newest first by its
     cursor, page after page, its rows in the private layer."""

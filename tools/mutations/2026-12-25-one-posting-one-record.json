@@ -1,0 +1,26 @@
+[
+ {
+  "label": "a batch's repeats are each appended",
+  "path": "src/storage.py",
+  "find": "    fresh, _ = merge_repeats([r for r in records if r.get(key) not in seen], key)",
+  "replace": "    fresh = [r for r in records if r.get(key) not in seen]"
+ },
+ {
+  "label": "repeats are merged whatever differs",
+  "path": "src/storage.py",
+  "find": "        if others:\n            for f in others:",
+  "replace": "        if False:\n            for f in others:"
+ },
+ {
+  "label": "the run judges and stores each city's record",
+  "path": "src/run.py",
+  "find": "        all_rows = [Row(**r) for r in merged]",
+  "replace": "        all_rows = all_rows"
+ },
+ {
+  "label": "the backfill reads stored repeats unmerged",
+  "path": "src/backfill.py",
+  "find": "        merged, _ = storage.merge_repeats(storage.read_records(path))",
+  "replace": "        merged = storage.read_records(path)"
+ }
+]

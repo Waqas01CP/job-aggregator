@@ -110,6 +110,30 @@ class TestAppendDelta(unittest.TestCase):
         self.assertEqual(len(stored), 1)
         self.assertEqual(stored[0]["title"], first[0]["title"])
 
+    def test_one_posting_listed_for_several_places_is_one_record(self):
+        """ADR-0003's row of 2026-12-25: a source listing a posting once per
+        city yields one record, every city kept, and the count is of
+        postings. Mutation: "a batch's repeats are each appended"."""
+        base = rows(1)[0].as_record()
+        cities = [dict(base, location=c, places=[code]) for c, code in
+                  (("Stockholm, Sweden", "SE"), ("Oslo, Norway", "NO"), ("Karachi, Pakistan", "PK"))]
+        self.assertEqual(append_delta(self.path, cities), 1)
+        [stored] = read_records(self.path)
+        self.assertEqual(stored["location"], "Stockholm, Sweden\nOslo, Norway\nKarachi, Pakistan")
+        self.assertEqual(stored["places"], ["SE", "NO", "PK"])
+
+    def test_repeats_that_differ_in_more_than_their_place_stay_apart(self):
+        """What wins there is his to decide, so nothing is chosen silently:
+        both are kept and the field is counted. Mutation: "repeats are merged
+        whatever differs"."""
+        from src.storage import merge_repeats
+        base = rows(1)[0].as_record()
+        two = [dict(base, board_id="startupjobs:a"), dict(base, board_id="startupjobs:b")]
+        merged, differ = merge_repeats(two)
+        self.assertEqual((len(merged), differ), (2, {"board_id": 1}))
+        same = [dict(base), dict(base)]
+        self.assertEqual(merge_repeats(same), ([base], {}))
+
     def test_a_corrupt_file_is_refused_rather_than_overwritten(self):
         write_atomic(self.path, '{"not": "a list"}\n')
         with self.assertRaises(StorageError):

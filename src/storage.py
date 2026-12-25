@@ -36,6 +36,7 @@ uncommitted work on main.
 """
 
 import base64
+import json
 import os
 import re
 import shutil
@@ -210,18 +211,72 @@ def read_records(path):
     return records
 
 
+# ADR-0003's row of 2026-12-25, his decision: one posting, one record. A source
+# that lists one posting under several places (Workable lists a posting once
+# per city, under one shortcode) yields one record with its places merged.
+PLACE_FIELDS = ("location", "places")
+
+
+def merge_repeats(records, key="identity"):
+    """(records, other fields that differ). A key's repeats that differ in
+    nothing but their place become one record: the first, its `location` the
+    distinct lines of every repeat's, one a line, and its `places` every
+    repeat's, in order. **Repeats that differ in anything else are kept
+    apart, as before,** and each such field is counted: what should win there
+    is his to decide, not this code's (the brief of 2026-12-25 asked that
+    nothing differ silently). Order is the first appearance of each key."""
+    groups, order = {}, []
+    for r in records:
+        k = r.get(key)
+        if k not in groups:
+            groups[k] = []
+            order.append(k)
+        groups[k].append(r)
+    out, differ = [], {}
+    for k in order:
+        group = groups[k]
+        if len(group) == 1:
+            out.append(group[0])
+            continue
+        fields = set().union(*group) - set(PLACE_FIELDS)
+        others = sorted(f for f in fields
+                        if len({json.dumps(r.get(f), sort_keys=True) for r in group}) > 1)
+        if others:
+            for f in others:
+                differ[f] = differ.get(f, 0) + 1
+            out.extend(group)
+            continue
+        merged = dict(group[0])
+        if any(f in r for r in group for f in PLACE_FIELDS):
+            lines, places = [], []
+            for r in group:
+                for line in str(r.get("location") or "").split("\n"):
+                    if line.strip() and line not in lines:
+                        lines.append(line)
+                for p in r.get("places") or []:
+                    if p not in places:
+                        places.append(p)
+            merged["location"] = "\n".join(lines) or None
+            merged["places"] = places or None
+        out.append(merged)
+    return out, differ
+
+
 def append_delta(path, records, key="identity"):
-    """Append only records whose key is absent. Returns the number appended.
+    """Append only records whose key is absent, from the file and within the
+    batch: a key's repeats in one batch are merged first (`merge_repeats`),
+    and only repeats differing in more than their place stay apart. Returns
+    the number of keys appended.
 
     Writes nothing when there is nothing to append, so a run that changes
     nothing leaves the file byte-identical and produces no diff."""
     existing = read_records(path)
     seen = {r.get(key) for r in existing}
-    fresh = [r for r in records if r.get(key) not in seen]
+    fresh, _ = merge_repeats([r for r in records if r.get(key) not in seen], key)
     if not fresh:
         return 0
     write_atomic(path, dumps(existing + fresh))
-    return len(fresh)
+    return len({r.get(key) for r in fresh})
 
 
 # ------------------------------------------------------------ seen store

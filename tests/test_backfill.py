@@ -256,6 +256,20 @@ class TestLoading(BackfillCase):
                        source="himalayas", aggregator=True)
         self.assertEqual(len(load_rows(self.paths)), 2)
 
+    def test_repeats_stored_before_the_merge_are_read_as_one_posting(self):
+        """ADR-0003's row of 2026-12-25: a file written before then holds a
+        posting once per city; it is read merged and never rewritten.
+        Mutation: "the backfill reads stored repeats unmerged"."""
+        import dataclasses
+        one = row("workable:AB1")
+        self.write_raw([dataclasses.replace(one, location="Oslo, Norway"),
+                        dataclasses.replace(one, location="Karachi, Pakistan")], source="workable")
+        before = open(os.path.join(self.paths["raw_dir"], "workable.json"), encoding="utf-8").read()
+        [loaded] = load_rows(self.paths)
+        self.assertEqual(loaded.location, "Oslo, Norway\nKarachi, Pakistan")
+        self.assertEqual(open(os.path.join(self.paths["raw_dir"], "workable.json"),
+                              encoding="utf-8").read(), before)
+
 
 if __name__ == "__main__":
     unittest.main()
