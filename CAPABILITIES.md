@@ -173,6 +173,7 @@ By his estimate, that took most of a working week. He usually found a posting th
   - `accepted`, with `Stage` (shortlisted or applied) and `Delete`;
   - `rejected-not-a-fit`, with his reason;
   - `rejected-poor-filtering`, with the pipeline's fault, so the table is a defect log.
+  - *(2026-12-25, ADR-0065: poor filtering is what the pipeline should not have shown, outside his broad field or past a rule of its day, a non-opening, or a repeat; not a fit is rightly shown and turned down on finer grounds. `not an opening` joins poor filtering's reasons once he adds it in the base. `src/measure.py` reads each mark under the rules it is given and never rewrites one, counting shown and accepted beside the shares and duplicates on their own line. On postings first seen 2026-11-05 to 12-24T05:12Z, under the rules of `8e8b238`: 367 shown, 18 accepted, 246 measured, poor filtering 59 (24.0%), not a fit 169 (68.7%), accepted 7.3%, 26 duplicates apart; the implementing seat, 2026-12-25.)*
 - **Test copies** of all four.
 
 **Permanent stores:** three append-only outcome stores, one per classification, plus stores for rows retired as closed or dropped by a later rule (ADR-0043). A stored outcome keeps its row out of the display for good.

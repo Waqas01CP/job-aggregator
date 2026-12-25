@@ -38,11 +38,35 @@ must be added here with its owner before the suite passes.
 |---|---|---|
 | `Jobs` | Production rows projected from the filtered layer | Per ADR-0050: a classified row fifteen days after `Classified at`, a closed row fifteen days after `Closed`, a row the current rules drop at the next sweep, each only once its store holds it |
 | `Jobs test` | Rows from a `--test-mode` run only | Same, against its own table |
-| `rejected-not-a-fit` | Correctly surfaced, operator passed | Fifteen days after `Classified`, once the store holds the outcome |
-| `rejected-poor-filtering` | Should not have been surfaced. The defect log | Fifteen days after `Classified`, once the store holds the outcome |
+| `rejected-not-a-fit` | Rightly shown, and he turns it down on finer grounds (ADR-0065) | Fifteen days after `Classified`, once the store holds the outcome |
+| `rejected-poor-filtering` | Should not have been shown (ADR-0065). The defect log | Fifteen days after `Classified`, once the store holds the outcome |
 | `accepted` | Shortlisted or applied to | **By no clock. A tool the operator runs deletes from Airtable alone, never from the store** |
 | `rejected-not-a-fit test`, `rejected-poor-filtering test`, `accepted test` | The sweep's test-mode copies, created 2026-09-24 on the operator's decision D7 | As their production twins |
 | `Health`, `Health test` | The pipeline's health: contract findings and run failures, one row each, written by the fetch run (`src/health.py`). Created 2026-10-07 through the connector, on the operator's yes | By no clock. The operator deletes rows by hand; a deleted row is not sent again |
+
+**What the two rejection tables mean, ADR-0065 (2026-12-25).** A row is
+**poor filtering** when the pipeline should not have shown it: it lies outside
+his broad field however it reached the pool (an HR, finance or sales job, or a
+role outside his field matched by an AI word); or a rule in force the day it
+was shown should have dropped it and missed (experience over the limit for its
+reader, a place or right to work that shuts him out, a seniority word, a
+vendor); or it is not an opening at all; or it repeats a posting already
+shown. These are the hard gates, what shuts him out or nearly. A row is **not
+a fit** when it was rightly shown, inside his broad field and inside every
+rule of the day, and he turns it down on finer grounds, led by conditions he
+does not yet meet (a stack or a requirement), then an AI sub-domain not his
+for now, years within the limit yet more than he wants, seniority in
+substance, language, employer or pay. **The experience line is the pipeline's
+limit of the day for the posting's reader**: asking more, poor filtering;
+asking within it, not a fit. His broad field is `docs/reference/fields.md`. A
+measure re-judges each mark under the rules it measures against and never
+rewrites one (`src/measure.py`); a duplicate is counted on a line of its own.
+
+*Until 2026-12-25 this file repeated ADR-0043's Context: not a fit, "the role
+was correctly surfaced and he chose not to apply. This teaches what to stop
+admitting, which is a question about the title pool"; poor filtering, "the
+pipeline should not have surfaced it at all". ADR-0065 reads those sentences
+through itself and leaves ADR-0043's stores and routing unchanged.*
 
 `Jobs test` and the three test tables exist because ADR-0033 requires a test
 run to be incapable of touching production state. Each has its own secret,
@@ -155,7 +179,7 @@ by D12 for the architecture chat to record.
 | Table | Its operator field | Choices |
 |---|---|---|
 | `rejected-not-a-fit` | Choice reason | employer, compensation, stack, recently applied to this employer, seniority in substance, language requirement *(from 2026-11-23, once he has added it)* |
-| `rejected-poor-filtering` | Pipeline reason | wrong title match, location wrong, expired at surfacing, experience level, duplicate |
+| `rejected-poor-filtering` | Pipeline reason | wrong title match, location wrong, expired at surfacing, experience level, duplicate, not an opening *(ADR-0065, from 2026-12-25, once he has added it: talent pools, job seekers' own posts, internal selections)* |
 | `accepted` | Stage | shortlisted, applied, gone |
 
 `Stage` on `accepted` is the operator's own distinction. Both values feed
@@ -241,6 +265,7 @@ as the example for an IANA identifier; Airtable's API rejects `"UTC"` with a
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-25 | The two rejection tables' meaning repeats ADR-0065, ADR-0043's wording kept beneath it as history; `not an opening` joins `Pipeline reason` and so `Reason`, for him to add in the browser, `rejected-poor-filtering` and its test twin before `Jobs` and `Jobs test` | ADR-0065, Brief 24 item 1. The connector cannot add a choice, as below. `config/sweep.json` lists it from the same day: no copy can carry it before `Jobs` offers it, so the order keeps every copy's field able to take it |
 | 2026-10-19 | `Who reads` added to `Jobs` and `Jobs test`, single line text, pipeline-owned, sent by the projection from the next run after the operator makes it | The operator's decision of 2026-10-19, in ADR-0058's and ADR-0035's Changes; Brief 17, item 4. Made by hand rather than through the connector, whose schema writes are not shown to count against the month's allowance or not |
 | 2026-09-30 | `Delete`'s row annotated: it has two writers, both the operator's, him in the browser and his clearing tool acting for him; no pipeline writer sends it *(this row added 2026-10-01: the annotation was made in Brief 8's commit without one, the fourth audit's F19)* | ADR-0055: the tool sets `Delete` on the rows he clears from `accepted`, so the row's "the pipeline reads it and never writes it" needed its scope, or ADR-0035's ownership check would read the tool as a violation |
 | 2026-09-26 | `Delete` on `accepted` and `accepted test`, created through the connector and read back; the copy rules restated | The operator's D12, answering the audit of 2026-09-25's F1: a status change or a clear no longer removes an `accepted` copy, a superseded rejection copy is saved before it goes, and an `accepted` copy leaves Airtable only on his `Delete`, saved first. The descriptions in the base were rewritten the same day (F8) |

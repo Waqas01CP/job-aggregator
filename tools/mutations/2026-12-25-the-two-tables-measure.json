@@ -1,0 +1,26 @@
+[
+ {
+  "label": "a rule's drop keeps the finer mark",
+  "path": "src/measure.py",
+  "find": "    if rule:\n        return \"poor_filtering\", rule",
+  "replace": "    if False:\n        return \"poor_filtering\", rule"
+ },
+ {
+  "label": "an experience mark within the line counts as poor filtering",
+  "path": "src/measure.py",
+  "find": "reason == EXPERIENCE and row.stated_experience:",
+  "replace": "reason == EXPERIENCE and False:"
+ },
+ {
+  "label": "the report leaves out the accepted postings a rule drops",
+  "path": "src/measure.py",
+  "find": "        if rule and cls == \"accepted\":",
+  "replace": "        if False:"
+ },
+ {
+  "label": "the measure writes its class over his mark",
+  "path": "src/measure.py",
+  "find": "        cls, rule = judge(row, table, reason, **chain)\n",
+  "replace": "        cls, rule = judge(row, table, reason, **chain)\n        marks[row.identity] = (cls, reason)\n"
+ }
+]

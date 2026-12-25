@@ -370,6 +370,24 @@ CONFIRMATIONS["0064"] = {
         "test_a_posting_saying_several_things_is_labelled_by_the_first_in_order"]},
 }
 
+# ADR-0065 (2026-12-25), held since Brief 24's item 1 by `src/measure.py`,
+# the part of the filter measure the suite holds.
+CONFIRMATIONS["0065"] = {
+    "A posting the rules of its day should have dropped must count as poor filtering in the "
+    "measure, and one within every rule must not.": {"tests": [
+        "test_measure.TestAMarkUnderTheRules."
+        "test_a_posting_past_its_readers_limit_is_poor_filtering_one_within_it_is_not",
+        "test_measure.TestAMarkUnderTheRules."
+        "test_an_experience_mark_within_the_line_of_the_day_leaves_the_measure",
+        "test_measure.TestAMarkUnderTheRules.test_outside_his_field_and_a_sub_domain_keep_his_marks",
+        "test_measure.TestAMarkUnderTheRules.test_a_duplicate_is_a_line_of_its_own"],
+        "gap": "a posting outside his broad field passes every rule and still counts as poor "
+               "filtering, by his mark, so 'one within every rule must not' holds for rule "
+               "grounds only; reported to the architecture chat, Brief 24's report"},
+    "A measure must never rewrite a mark.": {"tests": [
+        "test_measure.TestTheMeasureOnlyReads.test_it_reads_the_stores_and_rewrites_no_mark"]},
+}
+
 # ADR-0066 (2026-12-25), held since Brief 24's item 3. The first clause's run
 # over the real stores is its "Live only:" paragraph's, reported before each
 # addition is switched on.
