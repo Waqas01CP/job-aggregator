@@ -179,7 +179,7 @@ by D12 for the architecture chat to record.
 | Table | Its operator field | Choices |
 |---|---|---|
 | `rejected-not-a-fit` | Choice reason | employer, compensation, stack, recently applied to this employer, seniority in substance, language requirement *(from 2026-11-23, once he has added it)* |
-| `rejected-poor-filtering` | Pipeline reason | wrong title match, location wrong, expired at surfacing, experience level, duplicate, not an opening *(ADR-0065, from 2026-12-25, once he has added it: talent pools, job seekers' own posts, internal selections)* |
+| `rejected-poor-filtering` | Pipeline reason | wrong title match, location wrong, expired at surfacing, experience level, duplicate, not an opening *(ADR-0065, from 2026-12-25, once he has added it: talent pools, job seekers' own posts, internal selections)* *(added by him 2026-12-25 and read back through the connector the same day on this field and its test twin, and on `Reason` in `Jobs` and `Jobs test`; `language requirement` was on `Jobs`'s `Reason` and he added it to `Jobs test`'s then. `Choice reason` was not read)* |
 | `accepted` | Stage | shortlisted, applied, gone |
 
 `Stage` on `accepted` is the operator's own distinction. Both values feed
@@ -265,6 +265,7 @@ as the example for an IANA identifier; Airtable's API rejects `"UTC"` with a
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-25 | `not an opening` read back on all four fields after he added it; `language requirement` added by him to `Jobs test`'s `Reason`, which lacked it | Read through the connector, 4 calls, at his yes; the `Pipeline reason` row annotated in place |
 | 2026-12-25 | The two rejection tables' meaning repeats ADR-0065, ADR-0043's wording kept beneath it as history; `not an opening` joins `Pipeline reason` and so `Reason`, for him to add in the browser, `rejected-poor-filtering` and its test twin before `Jobs` and `Jobs test` | ADR-0065, Brief 24 item 1. The connector cannot add a choice, as below. `config/sweep.json` lists it from the same day: no copy can carry it before `Jobs` offers it, so the order keeps every copy's field able to take it |
 | 2026-10-19 | `Who reads` added to `Jobs` and `Jobs test`, single line text, pipeline-owned, sent by the projection from the next run after the operator makes it | The operator's decision of 2026-10-19, in ADR-0058's and ADR-0035's Changes; Brief 17, item 4. Made by hand rather than through the connector, whose schema writes are not shown to count against the month's allowance or not |
 | 2026-09-30 | `Delete`'s row annotated: it has two writers, both the operator's, him in the browser and his clearing tool acting for him; no pipeline writer sends it *(this row added 2026-10-01: the annotation was made in Brief 8's commit without one, the fourth audit's F19)* | ADR-0055: the tool sets `Delete` on the rows he clears from `accepted`, so the row's "the pipeline reads it and never writes it" needed its scope, or ADR-0035's ownership check would read the tool as a violation |
