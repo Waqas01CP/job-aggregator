@@ -207,6 +207,26 @@ class TestScheduledSlots(unittest.TestCase):
         logs[1]["boards"][0]["oldest_published"] = "2026-11-30T09:00:00Z"
         self.assertEqual(health.window_events(logs), [])
 
+    def test_a_full_window_sent_is_judged_on_what_was_sent_not_what_parsed(self):
+        """Brief 25, item 3: Remote OK sends 100 items, its legal notice among
+        them, so a full window parses to 99 postings; the check reads `served`.
+        A log from before `served` was logged falls back to `fetched`.
+        Mutation: "the window check reads the postings parsed"."""
+        def board(served, fetched, oldest):
+            b = {"board": "remoteok:remoteok-feed", "status": "ok", "fetched": fetched,
+                 "oldest_published": oldest}
+            if served is not None:
+                b["served"] = served
+            return b
+        first = run_log("2026-12-01T05:00:00Z", boards=[board(100, 99, "2026-11-28T00:00:00Z")])
+        full = run_log("2026-12-02T05:00:00Z", boards=[board(100, 99, "2026-12-01T09:00:00Z")])
+        self.assertEqual([r["Key"] for r in health.window_events([first, full])],
+                         ["window 2026-12-02T05:00:00Z remoteok:remoteok-feed"])
+        short = run_log("2026-12-02T05:00:00Z", boards=[board(98, 97, "2026-12-01T09:00:00Z")])
+        self.assertEqual(health.window_events([first, short]), [])
+        old = run_log("2026-12-02T05:00:00Z", boards=[board(None, 99, "2026-12-01T09:00:00Z")])
+        self.assertEqual(health.window_events([first, old]), [])
+
     def test_both_reach_pending_once(self):
         now = datetime(2026, 12, 4, 6, 0, tzinfo=timezone.utc)
         logs = [run_log("2026-12-01T19:00:00Z", slot="evening"),

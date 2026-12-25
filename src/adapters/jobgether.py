@@ -55,6 +55,12 @@ def _when(value):
         return None
 
 
+def served(payload):
+    """The items the feed sent, for the window check (Brief 25, item 3)."""
+    jobs = payload.get("jobs") if isinstance(payload, dict) else None
+    return len(jobs) if isinstance(jobs, list) else 0
+
+
 def parse(payload, board):
     if not isinstance(payload, dict) or not isinstance(payload.get("jobs"), list):
         raise AdapterError("%s: expected 'jobs', got %s" % (board.board_id, type(payload).__name__))

@@ -1,0 +1,14 @@
+[
+ {
+  "label": "the window check reads the postings parsed",
+  "path": "src/health.py",
+  "find": "            sent = board.get(\"served\", board.get(\"fetched\")) or 0",
+  "replace": "            sent = board.get(\"fetched\") or 0"
+ },
+ {
+  "label": "the run does not log what a feed sent",
+  "path": "src/run.py",
+  "find": "            log[\"served\"] = served(payload)",
+  "replace": "            pass"
+ }
+]

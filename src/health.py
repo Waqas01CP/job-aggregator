@@ -154,7 +154,10 @@ SLOT_GRACE = timedelta(hours=24)
 # The feeds that serve a fixed window, newest first, and its size: a run that
 # reads a full window whose oldest posting is newer than the board's last
 # good run may have missed postings between them. Measured on 196 run logs to
-# 2026-12-23: never yet. Boards read whole, or walked to a mark, cannot.
+# 2026-12-23: never yet. Boards read whole, or walked to a mark, cannot. The
+# size counts items sent, the adapter's `served`: Remote OK's 100 include its
+# legal notice. We Work Remotely's feed is the newest ten of each category, so
+# its total is a full window only when every category is full.
 WINDOWS = {"hnjobs": 100, "remoteok": 100, "weworkremotely": 100, "jobgether": 25}
 
 
@@ -207,10 +210,15 @@ def window_events(run_logs):
             name = board.get("board") or ""
             size = WINDOWS.get(name.split(":")[0])
             previous, oldest = last.get(name), _at(board.get("oldest_published"))
-            if (size and previous and oldest and (board.get("fetched") or 0) >= size
+            # The items the feed sent (`served`, logged from 2026-12-26), not
+            # the postings parsed: Remote OK's legal notice made a full window
+            # parse to 99, so on 79 of 133 runs the check could not fire. A
+            # log from before has only `fetched`.
+            sent = board.get("served", board.get("fetched")) or 0
+            if (size and previous and oldest and sent >= size
                     and oldest > previous):
                 out.append(row(log["run_at"], FETCH, name, "window gap",
-                               "the feed's whole window of %d postings reached back only to %s, "
+                               "the feed's whole window of %d items reached back only to %s, "
                                "after the board's last good run at %s: postings published "
                                "between may not have been read"
                                % (size, board.get("oldest_published"), previous.isoformat()),

@@ -83,6 +83,13 @@ def _text(value):
     return " ".join(_once(html.unescape(str(value or ""))).split())
 
 
+def served(payload):
+    """The items the feed sent, the legal notice among them: its window is
+    100 elements, so a full one parses to 99 postings. The window check
+    compares this, not the postings parsed (Brief 25, item 3)."""
+    return len(payload) if isinstance(payload, list) else 0
+
+
 def parse(payload, board):
     if not isinstance(payload, list):
         raise AdapterError("%s: expected a top-level array, got %s"

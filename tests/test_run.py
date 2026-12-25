@@ -420,6 +420,18 @@ class TestRemoteOKInTheRun(RunHarness):
         self.assertEqual(log["source_class"], {"remoteok": "aggregator"})
         self.assertTrue(os.path.exists(storage.raw_path("remoteok", False, "aggregator")))
 
+    def test_the_run_logs_what_the_feed_sent_beside_what_parsed(self):
+        """Brief 25, item 3: the window check compares the items a feed sent,
+        its legal notice among them, with the window. Mutation: "the run does
+        not log what a feed sent"."""
+        from tests.test_adapters import cassette
+        payload = cassette("remoteok-feed.json")
+        client = client_for({"remoteok.com/api": payload})
+        log = Run([Board(platform="remoteok", slug="remoteok-feed")], client, now=NOW,
+                  matcher=MATCHER).execute()
+        [entry] = log["boards"]
+        self.assertEqual((entry["served"], entry["fetched"]), (len(payload), len(payload) - 1))
+
 
 class TestPythonOrgInTheRun(RunHarness):
     """Python.org's job board: its RSS fetched as text, decoded, its rows in

@@ -1029,6 +1029,12 @@ class Run:
 
         log["fetched"] = len(parsed.postings)
         log["parse_problems"] = len(parsed.problems)
+        served = getattr(adapter, "served", None)
+        if served:
+            # A fixed-window feed: the items it sent, which the window check
+            # compares with the window. `fetched` is the postings parsed, and
+            # Remote OK's legal notice made a full window read as one short.
+            log["served"] = served(payload)
         if getattr(adapter, "AGREEMENT_URL", None):
             self._agreement(adapter, board, parsed.postings, log)
         rows = normalise(parsed.postings, board, self.now, seen=seen_first_seen)

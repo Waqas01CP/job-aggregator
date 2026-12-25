@@ -65,6 +65,12 @@ def _parse_time(value):
     return parsed if parsed.tzinfo is not None else None
 
 
+def served(payload):
+    """The items the feed sent, for the window check (Brief 25, item 3)."""
+    hits = payload.get("hits") if isinstance(payload, dict) else None
+    return len(hits) if isinstance(hits, list) else 0
+
+
 def parse(payload, board):
     if not isinstance(payload, dict) or not isinstance(payload.get("hits"), list):
         raise AdapterError("%s: expected an object with a 'hits' list, got %s"
