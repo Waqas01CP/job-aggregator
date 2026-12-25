@@ -72,7 +72,7 @@ Items keep their number forever and move rows rather than being renumbered. **Nu
 
 | # | Item | Notes |
 |---|---|---|
-| 205 | His broad field, for ADR-0065's field list | ADR-0065 keeps his broad field and the sub-domains he does not want for now in `docs/reference/fields.md`. Asked on 2026-12-25; his answer approved the definition and did not name the field. Until it is named, a measure cannot class a row as outside his field by rule |
+| 205 | His broad field, for ADR-0065's field list | ADR-0065 keeps his broad field and the sub-domains he does not want for now in `docs/reference/fields.md`. Asked on 2026-12-25; his answer approved the definition and did not name the field. Until it is named, a measure cannot class a row as outside his field by rule *(2026-12-25: to be extracted from his master CV, read only, and approved by him; the chat's draft put to him the same day. ADR-0065's Changes.)* *(Done 2026-12-25: approved, `docs/reference/fields.md` version 1, embedded outside.)* |
 
 ## Gated
 

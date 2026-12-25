@@ -70,6 +70,7 @@ supersedes and superseded-by links, deliberately not duplicated here.
 | `docs/reference/airtable-schema.md` | The Airtable display's ten tables and their fields as actually built, who owns each field, the choices they carry, and the five things the Airtable MCP cannot do. | current |
 | `docs/reference/annotation-vendors.md` | The annotation and data-labelling vendors whose postings are dropped, why the list exists, what it is sourced from, and how thin that evidence is. | current |
 | `docs/reference/completed.md` | Every completed task, with the evidence that proved it and the log or record that carries the proof. Split out of STATE.md so a session reads what is unsettled first. | current |
+| `docs/reference/fields.md` | His broad field, the sub-domains in it not his for now, and the fields outside it, extracted from his master CV and approved by him. Used only to class his rejections as poor filtering or not a fit (ADR-0065); it filters nothing. | current |
 | `docs/reference/platform-fields.md` | Every field each source returns and every query parameter its API accepts, measured over the full postings saved since 2026-09-26, with whether the pipeline reads each and where a posting states experience. The inventory that makes "use everything that is fetched" checkable, and the procedure for each new source. | current |
 | `docs/reference/retention.md` | How long a classified row stays in Airtable, when its outcome is written to its store, and which clock governs each table. The operator's numbers. | current |
 | `docs/reference/seniority-exclusions.md` | The senior-level title words that drop a posting the title pool admitted, the levels deliberately left in, and the evidence behind the numbered levels. | current |
@@ -251,4 +252,4 @@ Grouped by topic, in the order the pipeline runs. A record appears under exactly
 | `docs/deferred/rozee-pk.md` | Adding Rozee.pk as a source. Out of automated use since 2026-10-04 (2026-10-03 UTC), because its privacy policy prohibits networked use of its material; revisiting needs that to change first. | current |
 | `docs/deferred/similarity-matching.md` | Ranking postings by similarity to accepted roles. Deferred because ADR-0010 forbids it and the deterministic star was built instead; revisit when the accepted store holds fifty rows or when the operator stops reading every row. | current |
 
-Files listed: 146
+Files listed: 147
