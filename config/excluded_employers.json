@@ -1,0 +1,9 @@
+{
+  "source": "ADR-0066, the operator's decision of 2026-12-25: a list of employers dropped whole for what they post, apart from the annotation-vendor list, each entry with its evidence and its reason. An employer is added only where none of its postings is among his accepted or applied rows, checked by identity and by employer and title before it is added. The name matches whole words of the folded employer, so 'ewor' does not match 'Nodeworthy'.",
+  "employers": [
+    {"employer": "ewor", "added": "2026-12-25", "reason": "A template of founding roles he does not take: seniority in substance, no years stated, not annotation work, so the vendor list's reason does not fit.", "evidence": "34 stored postings, first seen 2026-09-25 to 09-28: 21 poor filtering, 3 not a fit, 10 removed unreviewed, none accepted or applied to (the implementing seat, 2026-12-23 and again 2026-12-25). His condition of 2026-12-23 (his 24th), relayed by the seat: 'provided none of its postings reached accepted or applied'."}
+  ],
+  "changes": [
+    {"date": "2026-12-25", "change": "Created with EWOR", "reason": "ADR-0066, Brief 24 item 3."}
+  ]
+}

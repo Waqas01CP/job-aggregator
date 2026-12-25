@@ -22,7 +22,7 @@ normalised employer string.
 
 ## Vendors
 
-`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `imerit` · `mercor`
+`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit`
 
 ## The evidence, and how thin it is
 
@@ -58,6 +58,8 @@ show up there first.
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-25 | `mercor` removed | ADR-0066's Confirmation, run over the real stores before the employer lists were switched on: two of his accepted rows are Mercor's, "AI Safety Expert - Red Team - AI Trainer" and "Adversarial AI Specialist - Fully Remote", and an employer on this list must have none. Mercor's stored postings the title pool admits are those two alone, so no title pattern is added for it |
+| 2026-12-25 | `invisible technologies` removed | ADR-0066, his "3. yes." of 2026-12-25 UTC: it posts Python, Kotlin and software-infrastructure AI-trainer roles beside its language ones, so not every posting of its is outside what he would take. Checked first: none of its 205 stored postings is among his accepted or applied rows, by identity or by employer and title. Its language and subject trainer roles drop by title, in `config/employer_title_drops.json` |
 | 2026-12-24 | `volga partners` removed | His principle of 2026-12-24, given through the resume chat's audit and confirmed to the seat: an employer drops only where none of its postings would be good for his career; otherwise by title or kind. He accepted Volga's "Professional & Technical SME \| AI Evaluator \| T2" on 2026-12-05, and the filter measure found today's rules dropping it by this entry. Its domain-expert evaluator titles are to drop by title instead, once the architecture chat has recorded that new rule kind; until then they show |
 | 2026-12-23 | `volga partners` added, the operator's decision of 2026-12-23: "then volga can be taken out as they are gigs" | Its 24 stored postings, 23 from Himalayas and 1 from We Work Remotely, first seen 2026-11-01 to 12-20: 23 are AI-evaluation or AI-training gigs for subject experts (finance, law, insurance, music, real estate), on call or freelance; the 24th, an AI/ML engineering role, is in India, which the location rule drops. The name matches no other stored employer. The seat did not add it under the standing rule alone, because he had applied to one of its postings (`Jobs` No. 885); he decided once told. Rows he already classified stay where they are: the sweep removes only unclassified rows a rule drops |
 | 2026-09-17 | File created from the constant `ANNOTATION_VENDORS` in `src/filters.py`, with no change to the three names | The list was a tuple in code with a comment saying it was provisional and carried by no record. ADR-0031 requires that a preference live in a versioned file with an audit trail, like the title pool and the seniority list, so this is that file. The names are unchanged, so no filtering behaviour changes with this move |

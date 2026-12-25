@@ -2,19 +2,19 @@
  {
   "label": "Welo Global is kept",
   "path": "docs/reference/annotation-vendors.md",
-  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `imerit` · `mercor`",
-  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `imerit` · `mercor`"
+  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit`",
+  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `imerit`"
  },
  {
   "label": "iMerit is kept",
   "path": "docs/reference/annotation-vendors.md",
-  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `imerit` · `mercor`",
-  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `mercor`"
+  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit`",
+  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `welo global`"
  },
  {
-  "label": "Mercor is kept",
+  "label": "Mercor is dropped by employer",
   "path": "docs/reference/annotation-vendors.md",
-  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `imerit` · `mercor`",
-  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies` · `welo global` · `imerit`"
+  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit`\n",
+  "replace": "`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit` · `mercor`\n"
  }
 ]

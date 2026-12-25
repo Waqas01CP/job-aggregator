@@ -1,0 +1,26 @@
+[
+ {
+  "label": "the employer-title list judges every employer's titles",
+  "path": "src/filters.py",
+  "find": "    entry = next((e for e in drops.employers if e[1].search(employer)), None)",
+  "replace": "    entry = next((e for e in drops.employers if e[1].search(employer) or True), None)"
+ },
+ {
+  "label": "a keep word does not keep a title",
+  "path": "src/filters.py",
+  "find": "    if any(p.search(title) for _, p in drops.keep):",
+  "replace": "    if False:"
+ },
+ {
+  "label": "EWOR is not on the excluded-employer list",
+  "path": "config/excluded_employers.json",
+  "find": "{\"employer\": \"ewor\",",
+  "replace": "{\"employer\": \"ewor-removed\","
+ },
+ {
+  "label": "the check finds no listed employer among his taken rows",
+  "path": "src/filters.py",
+  "find": "        if vendor:\n            hits.append(",
+  "replace": "        if False:\n            hits.append("
+ }
+]

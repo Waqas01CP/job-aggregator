@@ -369,3 +369,19 @@ CONFIRMATIONS["0064"] = {
         "test_description.TestWhoReads."
         "test_a_posting_saying_several_things_is_labelled_by_the_first_in_order"]},
 }
+
+# ADR-0066 (2026-12-25), held since Brief 24's item 3. The first clause's run
+# over the real stores is its "Live only:" paragraph's, reported before each
+# addition is switched on.
+CONFIRMATIONS["0066"] = {
+    "An employer on the vendor list or the excluded-employer list must have no posting among "
+    "his accepted or applied rows.": {"tests": [
+        "test_filters.TestTheEmployerLists."
+        "test_a_listed_employer_has_no_posting_among_his_accepted_or_applied_rows",
+        "test_filters.TestTheEmployerLists.test_ewor_is_excluded_by_its_own_list_and_nodeworthy_is_not",
+        "test_filters.TestAnnotationVendorFile."
+        "test_invisible_technologies_drops_by_title_not_by_employer"]},
+    "A title-level drop must match only its own employer's postings:": {"tests": [
+        "test_filters.TestTheEmployerLists.test_a_title_level_drop_matches_only_its_own_employer",
+        "test_filters.TestTheEmployerLists.test_a_keep_word_keeps_a_listed_employers_title"]},
+}

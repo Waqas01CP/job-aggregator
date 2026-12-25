@@ -1,8 +1,8 @@
 [
  {
-  "label": "Invisible Technologies is kept",
+  "label": "Invisible Technologies is dropped by employer",
   "path": "docs/reference/annotation-vendors.md",
-  "find": "`welo data` · `welocalize` · `innodata` · `aptura` · `invisible technologies`",
-  "replace": "`welo data` · `welocalize` · `innodata` · `aptura`"
+  "find": "`aptura` · `welo global`",
+  "replace": "`aptura` · `invisible technologies` · `welo global`"
  }
 ]

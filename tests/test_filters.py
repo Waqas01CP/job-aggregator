@@ -1181,7 +1181,7 @@ class TestAnnotationVendorFile(unittest.TestCase):
         document would turn each of those into a vendor name."""
         names = load_annotation_vendors()
         self.assertEqual(names, ["welo data", "welocalize", "innodata", "aptura",
-                                 "invisible technologies", "welo global", "imerit", "mercor"])
+                                 "welo global", "imerit"])
         for not_a_vendor in ("src filters py", "annotation vendors",
                              "tools title pool report py dropped"):
             self.assertNotIn(not_a_vendor, names)
@@ -1203,20 +1203,28 @@ class TestAnnotationVendorFile(unittest.TestCase):
         self.assertTrue(rule_annotation_vendor(row(employer="ElevenLabs"),
                                                ANNOTATION_VENDORS).keep)
 
-    def test_invisible_technologies_is_dropped_by_employer_whatever_its_title(self):
-        """The operator's decision of 2026-11-09 Pakistan time: its listings are
-        freelance AI-training gigs the pool's `ai` terms keep, so the employer
-        is what drops them. Mutation: "Invisible Technologies is kept"."""
-        posting = row(employer="Invisible Technologies", title="AI Trainer")
-        verdict = rule_annotation_vendor(posting, ANNOTATION_VENDORS)
-        self.assertFalse(verdict.keep)
-        self.assertEqual(verdict.rule, "annotation_vendor")
+    def test_invisible_technologies_drops_by_title_not_by_employer(self):
+        """On the vendor list from 2026-11-09 to 2026-12-25 (ADR-0066, his "3.
+        yes."): its coding AI-trainer roles are kept now, its language ones
+        drop by the employer-title list. Mutation: "Invisible Technologies is
+        dropped by employer"."""
+        coding = row(employer="Invisible Technologies",
+                     title="Python Coding Specialist - AI Trainer")
+        self.assertTrue(rule_annotation_vendor(coding, ANNOTATION_VENDORS).keep)
+        self.assertTrue(apply_chain([coding], NOW_ISO, matcher=MATCHER)[0])
+        language = row(employer="Invisible Technologies", title="Welsh Language Specialist - AI Trainer")
+        _, drops = apply_chain([language], NOW_ISO, matcher=MATCHER)
+        self.assertEqual(drops[0]["rule"], "employer_title")
 
     def test_the_three_of_his_standing_rule_are_dropped_and_their_neighbours_kept(self):
         """His standing rule of 2026-11-09: any employer of AI-training or
         annotation gig work. A talent pool posting engineering roles is not one.
-        Mutations: "Welo Global is kept"; "iMerit is kept"; "Mercor is kept"."""
-        for employer in ("Welo Global", "iMerit Technology", "mercor"):
+        Mutations: "Welo Global is kept"; "iMerit is kept"; "Mercor is dropped by
+        employer" (off the list on 2026-12-25: he accepted two of its postings,
+        ADR-0066)."""
+        self.assertTrue(rule_annotation_vendor(row(employer="mercor", title="AI Trainer"),
+                                               ANNOTATION_VENDORS).keep)
+        for employer in ("Welo Global", "iMerit Technology"):
             with self.subTest(employer=employer):
                 self.assertFalse(rule_annotation_vendor(row(employer=employer, title="AI Trainer"),
                                                         ANNOTATION_VENDORS).keep)
@@ -1245,6 +1253,85 @@ class TestAnnotationVendorFile(unittest.TestCase):
                     load_annotation_vendors(path)
             finally:
                 os.unlink(path)
+
+
+class TestTheEmployerLists(unittest.TestCase):
+    """ADR-0066: an employer drops whole only where none of its postings is
+    good for him; otherwise by employer and title together. Three lists, each
+    naming its own rule."""
+
+    def test_a_listed_employer_has_no_posting_among_his_accepted_or_applied_rows(self):
+        """ADR-0066's first Confirmation, on made-up stores: a vendor or an
+        excluded employer among his taken rows is a hit; a kept employer is
+        not, nor one whose name merely contains a listed one. Mutation:
+        "the check finds no listed employer among his taken rows"."""
+        from src.filters import listed_employers_taken
+        taken = [{"identity": "a", "employer": "Welo Global", "title": "AI Trainer"},
+                 {"identity": "b", "employer": "EWOR GmbH", "title": "Founding AI Engineer"},
+                 {"identity": "c", "employer": "ElevenLabs", "title": "Data Engineer"},
+                 {"identity": "d", "employer": "Nodeworthy", "title": "Full Stack Developer"}]
+        hits = listed_employers_taken(taken)
+        self.assertEqual(sorted((h["list"], h["identity"]) for h in hits),
+                         [("annotation_vendor", "a"), ("excluded_employer", "b")])
+        self.assertEqual(listed_employers_taken(taken[2:]), [])
+
+    def test_a_title_level_drop_matches_only_its_own_employer(self):
+        """ADR-0066's second Confirmation: the same title from another
+        employer is kept. Mutation: "the employer-title list judges every
+        employer's titles"."""
+        title = "Welsh Language Specialist - AI Trainer"
+        _, drops = apply_chain([row(employer="Invisible Technologies", title=title)], NOW_ISO,
+                               matcher=MATCHER)
+        self.assertEqual(drops[0]["rule"], "employer_title")
+        self.assertIn("employer-title list", drops[0]["reason"])
+        kept, _ = apply_chain([row(employer="Acme Labs", title=title)], NOW_ISO, matcher=MATCHER)
+        self.assertTrue(kept)
+
+    def test_a_keep_word_keeps_a_listed_employers_title(self):
+        """The kinds he took stay: "AI Training Specialist - Python Developer",
+        "C# AI Trainer and Data Specialist" and "Professional & Technical SME |
+        AI Evaluator | T2". Mutation: "a keep word does not keep a title"."""
+        for employer, title in (("Rise Data Labs", "AI Training Specialist - Python Developer"),
+                                ("Rise Data Labs", "C# AI Trainer and Data Specialist"),
+                                ("Rise Data Labs", "Entry-Level Remote Job - Generative AI Content Reviewer"),
+                                ("Volga Partners", "Professional & Technical SME | AI Evaluator | T2"),
+                                ("Rise Data Labs", "Python Coding Specialist (Fluent in German) - AI Trainer")):
+            with self.subTest(title=title):
+                self.assertTrue(apply_chain([row(employer=employer, title=title)], NOW_ISO,
+                                            matcher=MATCHER)[0])
+
+    def test_ewor_is_excluded_by_its_own_list_and_nodeworthy_is_not(self):
+        """Mutation: "EWOR is not on the excluded-employer list"."""
+        _, drops = apply_chain([row(employer="EWOR GmbH", title="Founding AI Engineer")], NOW_ISO,
+                               matcher=MATCHER)
+        self.assertEqual(drops[0]["rule"], "excluded_employer")
+        self.assertIn("excluded-employer list", drops[0]["reason"])
+        self.assertTrue(apply_chain([row(employer="Nodeworthy", title="Full Stack Developer")],
+                                    NOW_ISO, matcher=MATCHER)[0])
+
+    def test_each_list_keeps_its_evidence_and_change_log(self):
+        """ADR-0031 and ADR-0066: a list without its change log, or an entry
+        without its evidence, stops the run starting."""
+        import json
+        import tempfile
+        from src.filters import (EXCLUDED_EMPLOYERS_PATH, TITLE_DROPS_PATH, load_excluded_employers,
+                                 load_title_drops)
+        for path, loader, change in ((TITLE_DROPS_PATH, load_title_drops, ("changes", [])),
+                                     (EXCLUDED_EMPLOYERS_PATH, load_excluded_employers, None)):
+            with open(path, encoding="utf-8") as f:
+                doc = json.load(f)
+            if change:
+                doc[change[0]] = change[1]
+            else:
+                doc["employers"][0].pop("evidence")
+            fd, bad = tempfile.mkstemp(suffix=".json")
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(doc, f)
+            try:
+                with self.assertRaises(FilterError):
+                    loader(bad)
+            finally:
+                os.unlink(bad)
 
 
 class TestADR0021CaseSet(unittest.TestCase):

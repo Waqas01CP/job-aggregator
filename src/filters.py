@@ -243,6 +243,47 @@ def load_annotation_vendors(path=None):
 # program rather than quietly filtering nothing.
 ANNOTATION_VENDORS = tuple(load_annotation_vendors())
 
+TITLE_DROPS_PATH = os.path.join(REPO_ROOT, "config", "employer_title_drops.json")
+EXCLUDED_EMPLOYERS_PATH = os.path.join(REPO_ROOT, "config", "excluded_employers.json")
+
+
+@dataclass(frozen=True)
+class TitleDrops:
+    """ADR-0066's title-level list: per employer, the words that drop one of
+    its titles, and the words that keep any title whatever it also names."""
+    keep: tuple = ()        # (word, pattern)
+    employers: tuple = ()   # (name, employer pattern, ((word, pattern), ...))
+
+
+def load_title_drops(path=None):
+    with open(path or TITLE_DROPS_PATH, encoding="utf-8") as f:
+        raw = json.load(f)
+    sets = raw.get("word_sets") or {}
+    employers = []
+    for entry in raw.get("employers") or []:
+        name = fold(entry.get("employer") or "")
+        words = [w for s in entry.get("drop") or [] for w in sets.get(s, ())]
+        if not name or not words:
+            raise FilterError("employer title drops: each entry needs an employer and a known word set")
+        employers.append((name, compile_terms([name])[0][1], tuple(compile_terms(words))))
+    if not raw.get("changes"):
+        raise FilterError("employer title drops: the file keeps a change log (ADR-0031)")
+    return TitleDrops(keep=tuple(compile_terms(raw.get("keep_words") or [])), employers=tuple(employers))
+
+
+def load_excluded_employers(path=None):
+    """ADR-0066's excluded employers: (name, pattern), matched whole on the
+    folded employer."""
+    with open(path or EXCLUDED_EMPLOYERS_PATH, encoding="utf-8") as f:
+        raw = json.load(f)
+    out = []
+    for entry in raw.get("employers") or []:
+        if not entry.get("employer") or not entry.get("reason") or not entry.get("evidence"):
+            raise FilterError("excluded employers: each entry needs its employer, reason and evidence")
+        name = fold(entry["employer"])
+        out.append((name, compile_terms([name])[0][1]))
+    return tuple(out)
+
 ELIGIBILITY_PATH = os.path.join(REPO_ROOT, "config", "eligibility.json")
 # A part saying any of these is read as unclear, never as closed: "anywhere
 # except US" names a closed country and means the opposite.
@@ -449,6 +490,10 @@ def compile_terms(terms):
     return compiled
 
 
+TITLE_DROPS = load_title_drops()
+EXCLUDED_EMPLOYERS = load_excluded_employers()
+
+
 class TitleMatcher:
     def __init__(self, path=None, seniority_path=None):
         self.terms, self.exempt = load_title_pool(path)
@@ -565,8 +610,69 @@ def rule_annotation_vendor(row, vendors, **kw):
     employer = fold(row.employer)
     for vendor in vendors:
         if vendor in employer:
-            return Verdict(False, "annotation_vendor", "employer is %s" % row.employer)
+            return Verdict(False, "annotation_vendor",
+                           "employer is %s (the annotation-vendor list)" % row.employer)
     return Verdict(True)
+
+
+def rule_excluded_employer(row, excluded=None, **kw):
+    """ADR-0066: an employer dropped whole for what it posts, apart from the
+    annotation vendors, named in `config/excluded_employers.json`. Matched as
+    whole words, so EWOR's entry does not match Nodeworthy."""
+    if not row.employer:
+        return Verdict(True)
+    employer = fold(row.employer)
+    for name, pattern in (EXCLUDED_EMPLOYERS if excluded is None else excluded):
+        if pattern.search(employer):
+            return Verdict(False, "excluded_employer",
+                           "employer is %s (the excluded-employer list)" % row.employer)
+    return Verdict(True)
+
+
+def rule_employer_title(row, title_drops=None, **kw):
+    """ADR-0066: an employer kept, whose unwanted roles drop by employer and
+    title together (`config/employer_title_drops.json`). Only that employer's
+    titles are judged; the same title from anyone else is kept. A keep word
+    in the title keeps it whatever drop word it also names."""
+    drops = TITLE_DROPS if title_drops is None else title_drops
+    if not row.employer:
+        return Verdict(True)
+    employer = fold(row.employer)
+    entry = next((e for e in drops.employers if e[1].search(employer)), None)
+    if entry is None:
+        return Verdict(True)
+    title = fold(row.title_normalised or row.title or "")
+    if any(p.search(title) for _, p in drops.keep):
+        return Verdict(True)
+    word = next((w for w, p in entry[2] if p.search(title)), None)
+    if word is None:
+        return Verdict(True)
+    return Verdict(False, "employer_title", "%s's title names %r (the employer-title list)"
+                   % (row.employer, word))
+
+
+def listed_employers_taken(taken, vendors=None, excluded=None):
+    """ADR-0066's Confirmation: every row of his accepted and applied rows
+    (`taken`, records with an employer) whose employer is on the vendor list
+    or the excluded-employer list. It must be empty; a hit means a list drops
+    an employer he has taken a posting from. Run over the real stores before
+    each addition, and by the suite over made-up ones."""
+    vendors = ANNOTATION_VENDORS if vendors is None else vendors
+    excluded = EXCLUDED_EMPLOYERS if excluded is None else excluded
+    hits = []
+    for r in taken:
+        employer = fold(r.get("employer") or "")
+        if not employer:
+            continue
+        vendor = next((v for v in vendors if v in employer), None)
+        if vendor:
+            hits.append({"list": "annotation_vendor", "match": vendor, "identity": r.get("identity"),
+                         "employer": r.get("employer"), "title": r.get("title")})
+        name = next((n for n, p in excluded if p.search(employer)), None)
+        if name:
+            hits.append({"list": "excluded_employer", "match": name, "identity": r.get("identity"),
+                         "employer": r.get("employer"), "title": r.get("title")})
+    return hits
 
 
 def rule_title(row, matcher=None, **kw):
@@ -807,9 +913,16 @@ def rule_age(row, now_iso, eligibility, **kw):
 # what the description asks, to place and to age, and the title rule's drop
 # log stays the pool's whole feedback signal. Experience ran second until
 # 2026-10-02, when it was never on: moved, it counts relevant roles only.
+# ADR-0066's two lists each name their own rule, so a run log and his display
+# can say which list dropped a posting. The excluded employers run before the
+# title rule, as the vendors do; the employer-title list after it, since it
+# only ever judges a title the pool admitted, which keeps the title drop log
+# the pool's whole feedback signal.
 CHAIN = (("expiry", rule_expiry),
          ("annotation_vendor", rule_annotation_vendor),
+         ("excluded_employer", rule_excluded_employer),
          ("title", rule_title),
+         ("employer_title", rule_employer_title),
          ("seniority", rule_seniority),
          ("level", rule_level),
          ("experience", rule_experience),
