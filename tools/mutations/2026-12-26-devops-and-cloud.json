@@ -1,0 +1,8 @@
+[
+ {
+  "label": "DevOps titles are not admitted",
+  "path": "docs/reference/title-pool.md",
+  "find": " · `devops` · `dev ops` · `devsecops`",
+  "replace": " · `dev ops` · `devsecops`"
+ }
+]

@@ -1,12 +1,12 @@
 ---
 type: reference
-description: The 79 title terms a posting must match, grouped into the operator's four role families in order of precedence to be admitted, plus the normalisation and matching rules applied to both sides.
+description: The 116 title terms a posting must match, grouped into the operator's four role families in order of precedence to be admitted, plus the normalisation and matching rules applied to both sides.
 status: current
 ---
 
 # Title pool
 
-Version 4, 2026-09-18.
+Version 5, 2026-12-26. *(Version 4, 2026-09-18, until then.)*
 
 A posting is admitted to the display only if its normalised title contains one of these terms. Nothing else is shown. Reasoning and consequences are in ADR-0021.
 
@@ -38,7 +38,7 @@ Nothing is ever stripped from a word, at either end. Terms are stored singular a
 
 **Minimum two words per term**, except the single tokens listed below, which are distinctive enough not to collide. `ai` and `rag` are not on that list and never stand alone.
 
-Exempt single tokens: `agentic`, `genai`, `llm`, `nlp`, `mlops`, `llmops`, `agentops`, `aiops`.
+Exempt single tokens: `agentic`, `genai`, `llm`, `nlp`, `mlops`, `llmops`, `agentops`, `aiops`, `devops`, `devsecops`, `sre`.
 
 ## Terms
 
@@ -60,9 +60,11 @@ Order matters in one way only. A title is credited to the first term it matches,
 
 ### 4. Software engineering
 
-`software engineer i` · `associate software engineer` · `junior software engineer` · `backend engineer` · `back end engineer` · `backend developer` · `back end developer` · `python developer` · `python engineer` · `full stack` · `fullstack developer` · `fullstack engineer` · `mobile developer` · `data engineer` · `automation engineer` · `software developer` · `software engineer`
+`software engineer i` · `associate software engineer` · `junior software engineer` · `backend engineer` · `back end engineer` · `backend developer` · `back end developer` · `python developer` · `python engineer` · `full stack` · `fullstack developer` · `fullstack engineer` · `mobile developer` · `data engineer` · `automation engineer` · `software developer` · `software engineer` · `devops` · `dev ops` · `devsecops` · `sre` · `site reliability` · `cloud engineer` · `cloud architect` · `cloud developer` · `cloud administrator` · `cloud ops` · `cloud specialist` · `cloud lead` · `cloud consultant` · `platform engineer` · `platform architect` · `platform developer` · `platform administrator` · `platform ops` · `platform specialist` · `platform lead` · `platform consultant` · `infrastructure engineer` · `infrastructure architect` · `infrastructure developer` · `infrastructure administrator` · `infrastructure ops` · `infrastructure specialist` · `infrastructure lead` · `infrastructure consultant` · `infra engineer` · `infra architect` · `infra developer` · `infra administrator` · `infra ops` · `infra specialist` · `infra lead` · `infra consultant`
 
-**79 terms.**
+*DevOps and cloud, from version 5 (2026-12-26), sit last in software engineering: ADR-0038 records four families as enough, so a fifth would be the architecture chat's to record. Being last, a title matching an earlier term keeps that term's credit.*
+
+**116 terms.**
 
 ## Known behaviour, accepted deliberately
 
@@ -109,3 +111,4 @@ Recorded so that the choice to keep these terms is revisited with evidence rathe
 | 2026-09-17 | Corrected the note claiming `software engineer i` matches "Software Engineer II" and "III" | It never did; checked against the compiled pattern |
 | 2026-09-18 | Version 4. Added eighteen AI terms: `agent developer`, `autonomous agent`, `gen ai`, `ai engineering`, `prompt engineering`, `context engineering`, `ai research`, `ai researcher`, `applied scientist`, `ai specialist`, `ai architect`, `ai integration`, `ai consultant`, `ai infrastructure`, `ml engineer`, `ml ops`, `computer vision`, `data science`. 61 terms to 79 | Decided by the operator, who is moving toward AI roles first and wants the terms in place before the boards that carry them are added. Every one was previewed against the 796 production postings; none matches anything there yet, which is the point. Bare `research engineer` was rejected under ADR-0021's `ai red team` precedent |
 | 2026-09-24 | Normalisation step 1 added: Latin accents removed before matching. No term changed | A Himalayas title reading "Sênior" reached Jobs because "sênior" is not "senior". The operator decided accents are stripped, with care. Over 1,458 distinct stored titles the change altered one verdict, that title, merged no two dedupe keys, and left every employer name as it was; logs/2026-09-24-operator-decisions-and-the-next-builds.md |
+| 2026-12-26 | Version 5. DevOps and cloud titles admitted: `devops`, `devsecops` and `sre` as exempt single tokens, `dev ops` and `site reliability`, and each of `cloud`, `platform`, `infrastructure` and `infra` followed by `engineer`, `architect`, `developer`, `administrator`, `ops`, `specialist`, `lead` or `consultant`, last in software engineering. 79 terms to 116. `mlops` was already a term | His words, 2026-12-26 (Karachi; 2026-12-25 UTC), on the implementing seat's count of 24 such postings in 30 days passing every other rule, about 10 Airtable calls a month: "show as cost is small." ADR-0003's and the title pool's Changes in the architecture chat's records of that day; Brief 25 item 1. `platform` kept though it reaches IT support roles, his principle: "having 100 jobs with 30 wrong is better than having 50 jobs with 10 wrong". **The pairs are adjacent words**, as every term here is (ADR-0021): "Security Engineer, Infrastructure" and "Cloud Infrastructure Security Engineer" are not admitted, though the seat's count matched the words anywhere in a title; that difference is measured in the seat's report |

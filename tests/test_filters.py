@@ -46,13 +46,32 @@ def keep(**kw):
 
 
 class TestTitlePool(unittest.TestCase):
-    def test_pool_has_seventy_nine_terms(self):
-        """Version 4, 2026-09-18: the 61 of version 3 plus eighteen AI terms.
-        The measurement section after Known behaviour quotes 39 terms in
-        backticks, and none may be read as pool terms."""
+    def test_pool_has_a_hundred_and_sixteen_terms(self):
+        """Version 5, 2026-12-26: the 79 of version 4 plus 37 DevOps and
+        cloud terms. The measurement section after Known behaviour quotes 39
+        terms in backticks, and none may be read as pool terms."""
         terms, exempt = load_title_pool()
-        self.assertEqual(len(terms), 79, "the pool file says 79 terms")
-        self.assertEqual(len(set(terms)), 79, "a term is listed twice")
+        self.assertEqual(len(terms), 116, "the pool file says 116 terms")
+        self.assertEqual(len(set(terms)), 116, "a term is listed twice")
+
+    def test_devops_and_cloud_titles_are_admitted_as_software_engineering(self):
+        """His "show as cost is small", 2026-12-26. Each family's word admits
+        on its own or beside a role word; the pair must be adjacent, as every
+        term is (ADR-0021), and an earlier term keeps its credit. Mutation:
+        "DevOps titles are not admitted"."""
+        for title, term in (("DevOps Engineer", "devops"), ("DevSecOps Engineer", "devsecops"),
+                            ("Site Reliability Engineer", "site reliability"),
+                            ("Sr. and Mid SRE", "sre"), ("Junior Platform Engineer", "platform engineer"),
+                            ("Azure Cloud Architect", "cloud architect"),
+                            ("Infrastructure Engineer", "infrastructure engineer"),
+                            ("Python/DevOps Engineer", "devops")):
+            with self.subTest(title=title):
+                self.assertEqual(MATCHER.match(title), term)
+                self.assertEqual(MATCHER.term_families.get(term), "Software engineering")
+        for title in ("Security Engineer, Infrastructure", "Platform Marketing Manager",
+                      "Cloud Sales Executive"):
+            with self.subTest(title=title):
+                self.assertIsNone(MATCHER.match(title))
 
     def test_forward_deployment_closes_the_gap_the_plural_rule_leaves(self):
         """On 2026-09-16 "Forward Deployment Engineer" was dropped while
