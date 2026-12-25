@@ -16,8 +16,8 @@ ADR-0014's sweep reads a row's status, writes it to an outcomes log, and deletes
 
 That was right for its purpose, which was to capture an outcome and free the display. It is wrong for the purpose the operator now has, which is different: the outcomes are **corpora that feed back into filtering**, and the three that do so are read by different consumers for different reasons.
 
-- **`rejected_not_a_fit`**: the role was correctly surfaced and he chose not to apply. This teaches what to stop admitting, which is a question about the title pool.
-- **`rejected_poor_filtering`**: the pipeline should not have surfaced it at all. This is the filter's own defect log and the strongest feedback signal in the system.
+- **`rejected_not_a_fit`**: the role was correctly surfaced and he chose not to apply. This teaches what to stop admitting, which is a question about the title pool. *(Read through ADR-0065 since 2026-12-25: not a fit is the finer miss, inside his broad field and every rule of the day; a title-pool miss outside his field is poor filtering.)*
+- **`rejected_poor_filtering`**: the pipeline should not have surfaced it at all. This is the filter's own defect log and the strongest feedback signal in the system. *(ADR-0065 says when a miss is the pipeline's: outside his broad field, or a rule of the day missed.)*
 - **`accepted`**: shortlisted or applied to. This is what ADR-0044's priority star compares against.
 
 Reading any of those out of a mixed file means filtering it first. "Every role he turned down" should be a file, not a query, because it is going to be read by a person deciding what to change about the pool.

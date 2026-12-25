@@ -16,7 +16,7 @@ Records are written at the moment a decision concludes. A record's factual error
 |----|-------|--------|
 | 0001 | Two-layer store, raw and filtered | Accepted, extended by 0027 |
 | 0002 | Raw layer on a git data branch, not a hosted database | Accepted |
-| 0003 | Append deltas, not snapshots | Accepted |
+| 0003 | Append deltas, not snapshots | Accepted; absence read within a run's batch too, one posting one record |
 | 0004 | Airtable as the filtered display layer | Accepted, clauses reversed by 0014, 0034, 0035 and 0060 |
 | 0005 | Fetch complete board output, filter locally | Accepted, narrowed for aggregators by 0053 |
 | 0006 | Twice-daily fetch cadence | Accepted, extended by 0048 |
@@ -45,7 +45,7 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0029 | Adapter order after the slice, and Dover dropped | Accepted, adapter order replaced by 0059, now 0063; Manatal and Workable built |
 | 0030 | A rule change backfills the filtered layer | Accepted |
 | 0031 | Personal preferences are configuration, not code | Accepted |
-| 0032 | The seniority rule | Accepted, extended to a source's stated level; Senior no longer drops, by title or level |
+| 0032 | The seniority rule | Accepted, extended to a source's stated level; Senior dropped by title again since 2026-12-23, a title naming a junior-to-mid level keeping it, a stated Senior dropping nothing |
 | 0033 | The data branch is the store, local files are working copies | Accepted |
 | 0034 | Airtable gets its own client | Accepted; a job board's own key allowed in the fetch module; a spent month stops the run at once |
 | 0035 | The projection upserts on Identity | Accepted; derived values, a reason field, a fixed row number and who reads classified |
@@ -56,7 +56,7 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0040 | The current rules filter the projection, never the store | Accepted, extended by 0046, one clause narrowed by 0046, its convergence limited to rules a stored row can feed; since 2026-10-16 stored facts re-read from saved postings when a rule changes |
 | 0041 | Location admits unless a source excludes | Superseded by 0057 |
 | 0042 | *reserved for ADR-RULES, deliberately unused* | n/a |
-| 0043 | Three outcome stores, now six | Accepted, extended by 0050, 0051, 0055 and 0062 |
+| 0043 | Three outcome stores, now six | Accepted, extended by 0050, 0051, 0055 and 0062; what two of its stores mean, read through 0065 |
 | 0044 | The priority star, on named attributes only | Accepted, deferred to version 2 by 0059, now 0063 |
 | 0045 | The classification flow | Superseded by 0046 |
 | 0046 | Classification by status, and the fifteen-day retention | Superseded by 0050 |
@@ -67,7 +67,7 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0051 | Every field a board returns is saved, privately | Accepted; expired Himalayas postings kept, his decision |
 | 0052 | Age is judged once, at first sight | Accepted; Himalayas' date found to be its own listing date |
 | 0053 | Himalayas is polled through its search endpoint | Accepted, narrows one clause of 0005; one assumption failed; cap 130; polled on both runs; a capped walk reads on, and the morning walk reads to the feed's end |
-| 0054 | A scheduled run happens, or it is not silently gone | Accepted |
+| 0054 | A scheduled run happens, or it is not silently gone | Accepted; GitHub's unstarted slot recorded, the requirement reworded and its checks built |
 | 0055 | The display is cleared by a clock, and by hand | Accepted, built; the clock at 21 days, a backfilled row's counted from when it is first shown |
 | 0056 | The projection sends the whole layer, and the delta design that will replace it | Superseded by 0060 |
 | 0057 | A posting is shown only if he can take it, and none he can take is lost | Accepted, supersedes 0041; on Hacker News an on-site post in a place it cannot name is closed; five more places closed; a job story's title read for its place |
@@ -78,6 +78,8 @@ Records are written at the moment a decision concludes. A record's factual error
 | 0062 | The classification flow, with gone, applied and a reason in `Jobs` | Accepted, supersedes 0050; the rejection tables read only when needed; records counted; a cleared rejection stays his; the copy step on mornings; a language reason; a Startup.jobs posting closed by its own answer |
 | 0063 | Version 1, its test for done set, and the second wave by who reads the application | Accepted, supersedes 0059; the second wave built, Breezy out on a conclusive read; Python.org and Startup.jobs built, Startup.jobs' seven-day clause set aside by his decision, Hasjob out; CryptoJobsList out; version 1.0.0 done, its test a standing check; Cursor out; semantic versioning after 1.0.0 |
 | 0064 | The description's reading, consolidated, with an agency first and two more authorisation wordings | Accepted, supersedes 0058 |
+| 0065 | What poor filtering and not a fit mean | Accepted |
+| 0066 | An employer drops whole only where none of its postings is good for him | Accepted |
 | RULES | How records are resolved, amended and retired | Accepted |
 
 ## Pending
