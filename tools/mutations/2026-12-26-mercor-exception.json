@@ -1,0 +1,14 @@
+[
+ {
+  "label": "an exception passes every posting of its employer",
+  "path": "src/filters.py",
+  "find": "            if fold(h[\"title\"] or \"\") not in exceptions.get((h[\"list\"], h[\"match\"]), ())]",
+  "replace": "            if (h[\"list\"], h[\"match\"]) not in exceptions]"
+ },
+ {
+  "label": "an exception without its evidence is read",
+  "path": "src/filters.py",
+  "find": "        if not (entry.get(\"employer\") and entry.get(\"titles\") and entry.get(\"words\")\n                and entry.get(\"decided\")):",
+  "replace": "        if not entry.get(\"employer\"):"
+ }
+]

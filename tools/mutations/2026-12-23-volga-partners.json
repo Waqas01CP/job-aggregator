@@ -2,7 +2,7 @@
  {
   "label": "Volga Partners is dropped by employer",
   "path": "docs/reference/annotation-vendors.md",
-  "find": " · `imerit`\n",
-  "replace": " · `imerit` · `volga partners`\n"
+  "find": " · `mercor`\n",
+  "replace": " · `mercor` · `volga partners`\n"
  }
 ]

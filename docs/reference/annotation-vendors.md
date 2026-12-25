@@ -22,7 +22,9 @@ normalised employer string.
 
 ## Vendors
 
-`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit`
+`welo data` · `welocalize` · `innodata` · `aptura` · `welo global` · `imerit` · `mercor`
+
+*Mercor is listed as his exception (ADR-0066, 2026-12-26): two of its postings are among his accepted rows, and he listed it with them before him. The exception and its evidence are in the config folder's listed-employer exceptions file, which ADR-0066's check reads; any other Mercor posting he takes is a hit again. No name in backticks goes in this note: the loader reads every one in this section as a vendor.*
 
 ## The evidence, and how thin it is
 
@@ -58,6 +60,7 @@ show up there first.
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-26 | `mercor` back, as his exception | His words, 2026-12-26 (Karachi; 2026-12-25 UTC), told that the check had taken it off for his two accepted postings, "AI Safety Expert - Red Team - AI Trainer" and "Adversarial AI Specialist - Fully Remote | Upto $22/hr" (the row of 2026-12-25 below, and ADR-0066's Changes from it, quote the second without its pay, the seat's shortening): "leave as i remember correctly that mercor is off limits for pakistan and if in 4 months or 3 months i got 2 jobs then it is not worth it", and to the architecture chat's question whether "leave" meant dropping it, "Yes, drop Mercor". ADR-0066's Changes of 2026-12-26. **What the stores show about Pakistan** (the implementing seat, 2026-12-25 UTC): 19 stored Mercor postings, all from one aggregator; the location rule finds 16 open to him by place, 13 naming Pakistan, and 3 closed; none requires a right to work elsewhere. So its postings do not shut him out by place, and the decision rests on the yield. The exception is recorded in `config/listed_employer_exceptions.json` with those two titles |
 | 2026-12-25 | `mercor` removed | ADR-0066's Confirmation, run over the real stores before the employer lists were switched on: two of his accepted rows are Mercor's, "AI Safety Expert - Red Team - AI Trainer" and "Adversarial AI Specialist - Fully Remote", and an employer on this list must have none. Mercor's stored postings the title pool admits are those two alone, so no title pattern is added for it |
 | 2026-12-25 | `invisible technologies` removed | ADR-0066, his "3. yes." of 2026-12-25 UTC: it posts Python, Kotlin and software-infrastructure AI-trainer roles beside its language ones, so not every posting of its is outside what he would take. Checked first: none of its 205 stored postings is among his accepted or applied rows, by identity or by employer and title. Its language and subject trainer roles drop by title, in `config/employer_title_drops.json` |
 | 2026-12-24 | `volga partners` removed | His principle of 2026-12-24, given through the resume chat's audit and confirmed to the seat: an employer drops only where none of its postings would be good for his career; otherwise by title or kind. He accepted Volga's "Professional & Technical SME \| AI Evaluator \| T2" on 2026-12-05, and the filter measure found today's rules dropping it by this entry. Its domain-expert evaluator titles are to drop by title instead, once the architecture chat has recorded that new rule kind; until then they show |

@@ -1,0 +1,12 @@
+{
+  "source": "ADR-0066's first Confirmation, reworded 2026-12-26: an employer on the vendor list or the excluded-employer list must have no posting among his accepted or applied rows, unless his decision to list it with that evidence before him is recorded. Each entry is that decision: the list, the employer as it is listed there, the accepted or applied titles that were before him, his words and the date. The check passes only those titles; any other posting of the employer among his accepted or applied rows is still a hit, put to him and never added.",
+  "exceptions": [
+    {"list": "annotation_vendor", "employer": "mercor", "decided": "2026-12-26",
+     "titles": ["AI Safety Expert - Red Team - AI Trainer", "Adversarial AI Specialist - Fully Remote | Upto $22/hr"],
+     "words": "leave as i remember correctly that mercor is off limits for pakistan and if in 4 months or 3 months i got 2 jobs then it is not worth it. Asked by the architecture chat whether 'leave' meant dropping it: 'Yes, drop Mercor'.",
+     "stores_show": "19 stored postings, all from one aggregator: 16 open to Pakistan by place (13 name it), 3 closed, none requiring a right to work elsewhere (the implementing seat, 2026-12-25 UTC). So the place does not shut him out; his decision rests on the yield, two accepted in about three months."}
+  ],
+  "changes": [
+    {"date": "2026-12-26", "change": "Created with Mercor", "reason": "His exception, ADR-0066's Changes of 2026-12-26; Brief 25 item 4."}
+  ]
+}

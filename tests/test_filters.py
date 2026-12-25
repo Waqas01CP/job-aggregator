@@ -1181,7 +1181,7 @@ class TestAnnotationVendorFile(unittest.TestCase):
         document would turn each of those into a vendor name."""
         names = load_annotation_vendors()
         self.assertEqual(names, ["welo data", "welocalize", "innodata", "aptura",
-                                 "welo global", "imerit"])
+                                 "welo global", "imerit", "mercor"])
         for not_a_vendor in ("src filters py", "annotation vendors",
                              "tools title pool report py dropped"):
             self.assertNotIn(not_a_vendor, names)
@@ -1219,12 +1219,10 @@ class TestAnnotationVendorFile(unittest.TestCase):
     def test_the_three_of_his_standing_rule_are_dropped_and_their_neighbours_kept(self):
         """His standing rule of 2026-11-09: any employer of AI-training or
         annotation gig work. A talent pool posting engineering roles is not one.
-        Mutations: "Welo Global is kept"; "iMerit is kept"; "Mercor is dropped by
-        employer" (off the list on 2026-12-25: he accepted two of its postings,
-        ADR-0066)."""
-        self.assertTrue(rule_annotation_vendor(row(employer="mercor", title="AI Trainer"),
-                                               ANNOTATION_VENDORS).keep)
-        for employer in ("Welo Global", "iMerit Technology"):
+        Mutations: "Welo Global is kept"; "iMerit is kept"; "Mercor is kept"
+        (off the list on 2026-12-25 for his two accepted postings, back on
+        2026-12-26 as his exception, ADR-0066)."""
+        for employer in ("Welo Global", "iMerit Technology", "Mercor"):
             with self.subTest(employer=employer):
                 self.assertFalse(rule_annotation_vendor(row(employer=employer, title="AI Trainer"),
                                                         ANNOTATION_VENDORS).keep)
@@ -1274,6 +1272,42 @@ class TestTheEmployerLists(unittest.TestCase):
         self.assertEqual(sorted((h["list"], h["identity"]) for h in hits),
                          [("annotation_vendor", "a"), ("excluded_employer", "b")])
         self.assertEqual(listed_employers_taken(taken[2:]), [])
+
+    def test_a_recorded_exception_passes_only_the_postings_before_him(self):
+        """ADR-0066's first Confirmation, reworded 2026-12-26: Mercor is listed
+        with two of its postings among his accepted rows, his decision with
+        them before him. Those two pass; a third Mercor posting he takes is a
+        hit, and so is a hit no exception names. Mutation: "an exception
+        passes every posting of its employer"."""
+        from src.filters import listed_employers_taken
+        before = [{"identity": "a", "employer": "Mercor", "title": "AI Safety Expert - Red Team - AI Trainer"},
+                  {"identity": "b", "employer": "Mercor",
+                   "title": "Adversarial AI Specialist - Fully Remote | Upto $22/hr"}]
+        self.assertEqual(listed_employers_taken(before), [])
+        third = {"identity": "c", "employer": "Mercor", "title": "Machine Learning Engineer"}
+        other = {"identity": "d", "employer": "Welo Global", "title": "AI Safety Expert - Red Team - AI Trainer"}
+        self.assertEqual(sorted(h["identity"] for h in listed_employers_taken(before + [third, other])),
+                         ["c", "d"])
+
+    def test_an_exception_needs_its_titles_words_and_date(self):
+        """Mutation: "an exception without its evidence is read"."""
+        import json
+        import tempfile
+        from src.filters import EXCEPTIONS_PATH, load_listed_exceptions
+        with open(EXCEPTIONS_PATH, encoding="utf-8") as f:
+            doc = json.load(f)
+        self.assertIn(("annotation_vendor", "mercor"), load_listed_exceptions())
+        for field in ("titles", "words", "decided"):
+            bad_doc = json.loads(json.dumps(doc))
+            bad_doc["exceptions"][0].pop(field)
+            fd, bad = tempfile.mkstemp(suffix=".json")
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(bad_doc, f)
+            try:
+                with self.subTest(field=field), self.assertRaises(FilterError):
+                    load_listed_exceptions(bad)
+            finally:
+                os.unlink(bad)
 
     def test_a_title_level_drop_matches_only_its_own_employer(self):
         """ADR-0066's second Confirmation: the same title from another

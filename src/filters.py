@@ -245,6 +245,7 @@ ANNOTATION_VENDORS = tuple(load_annotation_vendors())
 
 TITLE_DROPS_PATH = os.path.join(REPO_ROOT, "config", "employer_title_drops.json")
 EXCLUDED_EMPLOYERS_PATH = os.path.join(REPO_ROOT, "config", "excluded_employers.json")
+EXCEPTIONS_PATH = os.path.join(REPO_ROOT, "config", "listed_employer_exceptions.json")
 
 
 @dataclass(frozen=True)
@@ -283,6 +284,31 @@ def load_excluded_employers(path=None):
         name = fold(entry["employer"])
         out.append((name, compile_terms([name])[0][1]))
     return tuple(out)
+
+
+LISTS = ("annotation_vendor", "excluded_employer")
+
+
+def load_listed_exceptions(path=None):
+    """ADR-0066's recorded exceptions, reworded 2026-12-26: {(list, employer):
+    the folded titles of his accepted or applied postings that were before
+    him when he decided to list it anyway}. An entry without its titles, his
+    words or its date stops the run, since an exception is only as good as
+    the evidence it was decided on."""
+    with open(path or EXCEPTIONS_PATH, encoding="utf-8") as f:
+        raw = json.load(f)
+    if not raw.get("changes"):
+        raise FilterError("listed-employer exceptions: no change log")
+    out = {}
+    for entry in raw.get("exceptions") or []:
+        if entry.get("list") not in LISTS:
+            raise FilterError("listed-employer exceptions: unknown list %r" % entry.get("list"))
+        if not (entry.get("employer") and entry.get("titles") and entry.get("words")
+                and entry.get("decided")):
+            raise FilterError("listed-employer exceptions: each needs its employer, titles, "
+                              "his words and the date")
+        out[(entry["list"], fold(entry["employer"]))] = frozenset(fold(t) for t in entry["titles"])
+    return out
 
 ELIGIBILITY_PATH = os.path.join(REPO_ROOT, "config", "eligibility.json")
 # A part saying any of these is read as unclear, never as closed: "anywhere
@@ -492,6 +518,7 @@ def compile_terms(terms):
 
 TITLE_DROPS = load_title_drops()
 EXCLUDED_EMPLOYERS = load_excluded_employers()
+LISTED_EXCEPTIONS = load_listed_exceptions()
 
 
 class TitleMatcher:
@@ -651,14 +678,20 @@ def rule_employer_title(row, title_drops=None, **kw):
                    % (row.employer, word))
 
 
-def listed_employers_taken(taken, vendors=None, excluded=None):
+def listed_employers_taken(taken, vendors=None, excluded=None, exceptions=None):
     """ADR-0066's Confirmation: every row of his accepted and applied rows
     (`taken`, records with an employer) whose employer is on the vendor list
     or the excluded-employer list. It must be empty; a hit means a list drops
     an employer he has taken a posting from. Run over the real stores before
-    each addition, and by the suite over made-up ones."""
+    each addition, and by the suite over made-up ones.
+
+    **A recorded exception passes only the titles that were before him**
+    (`config/listed_employer_exceptions.json`, reworded 2026-12-26): Mercor
+    is listed though two of its postings are among his accepted rows, his
+    decision; a third of its postings he takes is a hit again."""
     vendors = ANNOTATION_VENDORS if vendors is None else vendors
     excluded = EXCLUDED_EMPLOYERS if excluded is None else excluded
+    exceptions = LISTED_EXCEPTIONS if exceptions is None else exceptions
     hits = []
     for r in taken:
         employer = fold(r.get("employer") or "")
@@ -672,7 +705,8 @@ def listed_employers_taken(taken, vendors=None, excluded=None):
         if name:
             hits.append({"list": "excluded_employer", "match": name, "identity": r.get("identity"),
                          "employer": r.get("employer"), "title": r.get("title")})
-    return hits
+    return [h for h in hits
+            if fold(h["title"] or "") not in exceptions.get((h["list"], h["match"]), ())]
 
 
 def rule_title(row, matcher=None, **kw):

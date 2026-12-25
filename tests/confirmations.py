@@ -373,17 +373,18 @@ CONFIRMATIONS["0064"] = {
 # ADR-0065 (2026-12-25), held since Brief 24's item 1 by `src/measure.py`,
 # the part of the filter measure the suite holds.
 CONFIRMATIONS["0065"] = {
-    "A posting the rules of its day should have dropped must count as poor filtering in the "
-    "measure, and one within every rule must not.": {"tests": [
+    # Reworded 2026-12-26 (ADR-0065's Changes) from "A posting the rules of its
+    # day should have dropped must count as poor filtering in the measure, and
+    # one within every rule must not.", which the field-mark test contradicted.
+    "A posting the rules of its day drop must count as poor filtering in the measure; one "
+    "within every rule keeps his mark, unless that mark names a rule the posting "
+    "passes.": {"tests": [
         "test_measure.TestAMarkUnderTheRules."
         "test_a_posting_past_its_readers_limit_is_poor_filtering_one_within_it_is_not",
         "test_measure.TestAMarkUnderTheRules."
         "test_an_experience_mark_within_the_line_of_the_day_leaves_the_measure",
         "test_measure.TestAMarkUnderTheRules.test_outside_his_field_and_a_sub_domain_keep_his_marks",
-        "test_measure.TestAMarkUnderTheRules.test_a_duplicate_is_a_line_of_its_own"],
-        "gap": "a posting outside his broad field passes every rule and still counts as poor "
-               "filtering, by his mark, so 'one within every rule must not' holds for rule "
-               "grounds only; reported to the architecture chat, Brief 24's report"},
+        "test_measure.TestAMarkUnderTheRules.test_a_duplicate_is_a_line_of_its_own"]},
     "A measure must never rewrite a mark.": {"tests": [
         "test_measure.TestTheMeasureOnlyReads.test_it_reads_the_stores_and_rewrites_no_mark"]},
 }
@@ -392,10 +393,16 @@ CONFIRMATIONS["0065"] = {
 # over the real stores is its "Live only:" paragraph's, reported before each
 # addition is switched on.
 CONFIRMATIONS["0066"] = {
+    # Reworded 2026-12-26 (ADR-0066's Changes, Mercor's exception) from "An
+    # employer on the vendor list or the excluded-employer list must have no
+    # posting among his accepted or applied rows."
     "An employer on the vendor list or the excluded-employer list must have no posting among "
-    "his accepted or applied rows.": {"tests": [
+    "his accepted or applied rows, unless his decision to list it with that evidence before "
+    "him is recorded.": {"tests": [
         "test_filters.TestTheEmployerLists."
         "test_a_listed_employer_has_no_posting_among_his_accepted_or_applied_rows",
+        "test_filters.TestTheEmployerLists.test_a_recorded_exception_passes_only_the_postings_before_him",
+        "test_filters.TestTheEmployerLists.test_an_exception_needs_its_titles_words_and_date",
         "test_filters.TestTheEmployerLists.test_ewor_is_excluded_by_its_own_list_and_nodeworthy_is_not",
         "test_filters.TestAnnotationVendorFile."
         "test_invisible_technologies_drops_by_title_not_by_employer"]},
