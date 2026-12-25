@@ -215,16 +215,22 @@ def read_records(path):
 # that lists one posting under several places (Workable lists a posting once
 # per city, under one shortcode) yields one record with its places merged.
 PLACE_FIELDS = ("location", "places")
+# ADR-0003's Changes of 2026-12-26, his "yes merge but have to make sure to
+# not merge distinct ones": a posting two of a source's boards serve under its
+# one id (the identity is source and id) is one record, every board listed.
+BOARD_FIELDS = ("board_id", "boards")
 
 
 def merge_repeats(records, key="identity"):
     """(records, other fields that differ). A key's repeats that differ in
-    nothing but their place become one record: the first, its `location` the
-    distinct lines of every repeat's, one a line, and its `places` every
-    repeat's, in order. **Repeats that differ in anything else are kept
-    apart, as before,** and each such field is counted: what should win there
-    is his to decide, not this code's (the brief of 2026-12-25 asked that
-    nothing differ silently). Order is the first appearance of each key."""
+    nothing but their place and their board become one record: the first,
+    its `location` the distinct lines of every repeat's, one a line, its
+    `places` every repeat's, in order, and, where the boards differ, its
+    `boards` every board that served it, `board_id` staying the first's.
+    **Repeats that differ in anything else are kept apart, as before,** and
+    each such field is counted: what should win there is his to decide, not
+    this code's (the brief of 2026-12-25 asked that nothing differ silently).
+    Order is the first appearance of each key."""
     groups, order = {}, []
     for r in records:
         k = r.get(key)
@@ -238,7 +244,7 @@ def merge_repeats(records, key="identity"):
         if len(group) == 1:
             out.append(group[0])
             continue
-        fields = set().union(*group) - set(PLACE_FIELDS)
+        fields = set().union(*group) - set(PLACE_FIELDS) - set(BOARD_FIELDS)
         others = sorted(f for f in fields
                         if len({json.dumps(r.get(f), sort_keys=True) for r in group}) > 1)
         if others:
@@ -258,6 +264,13 @@ def merge_repeats(records, key="identity"):
                         places.append(p)
             merged["location"] = "\n".join(lines) or None
             merged["places"] = places or None
+        boards = []
+        for r in group:
+            for b in r.get("boards") or [r.get("board_id")]:
+                if b and b not in boards:
+                    boards.append(b)
+        if len(boards) > 1:
+            merged["boards"] = boards
         out.append(merged)
     return out, differ
 

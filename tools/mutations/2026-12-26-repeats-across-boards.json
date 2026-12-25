@@ -1,0 +1,8 @@
+[
+ {
+  "label": "a posting two boards serve stays two records",
+  "path": "src/storage.py",
+  "find": "        fields = set().union(*group) - set(PLACE_FIELDS) - set(BOARD_FIELDS)",
+  "replace": "        fields = set().union(*group) - set(PLACE_FIELDS)"
+ }
+]

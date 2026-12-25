@@ -124,15 +124,58 @@ class TestAppendDelta(unittest.TestCase):
 
     def test_repeats_that_differ_in_more_than_their_place_stay_apart(self):
         """What wins there is his to decide, so nothing is chosen silently:
-        both are kept and the field is counted. Mutation: "repeats are merged
+        both are kept and the field is counted (We Work Remotely's, his
+        "approved" of 2026-12-26). Mutation: "repeats are merged whatever
+        differs"."""
+        from src.storage import merge_repeats
+        base = rows(1)[0].as_record()
+        two = [dict(base, stated_experience=[2]), dict(base, stated_experience=[3])]
+        merged, differ = merge_repeats(two)
+        self.assertEqual((len(merged), differ), (2, {"stated_experience": 1}))
+        same = [dict(base), dict(base)]
+        self.assertEqual(merge_repeats(same), ([base], {}))
+
+    def test_a_posting_two_boards_serve_under_one_id_is_one_record_both_listed(self):
+        """ADR-0003's Changes of 2026-12-26: Startup.jobs' remote and
+        Pakistan boards serve one posting under its one id. One record, its
+        first board kept as `board_id`, both in `boards`; and it reads back as
+        a row. Mutation: "a posting two boards serve stays two records"."""
+        from src.normalise import Row
+        from src.storage import merge_repeats
+        base = rows(1)[0].as_record()
+        two = [dict(base, board_id="startupjobs:sj-workplace-remote"),
+               dict(base, board_id="startupjobs:sj-country-pk", location="Karachi", places=["PK"])]
+        [merged], differ = merge_repeats(two)
+        self.assertEqual(differ, {})
+        self.assertEqual(merged["board_id"], "startupjobs:sj-workplace-remote")
+        self.assertEqual(merged["boards"], ["startupjobs:sj-workplace-remote", "startupjobs:sj-country-pk"])
+        self.assertEqual(Row(**merged).as_record(), merged)
+        self.assertEqual(append_delta(self.path, two), 1)
+
+    def test_distinct_postings_are_never_merged(self):
+        """His condition: "have to make sure to not merge distinct ones".
+        Two postings sharing an employer and title under different ids stay
+        two, on one board or on both; one id whose title differs between the
+        boards stays apart and is counted. Mutation: "repeats are merged
         whatever differs"."""
         from src.storage import merge_repeats
         base = rows(1)[0].as_record()
-        two = [dict(base, board_id="startupjobs:a"), dict(base, board_id="startupjobs:b")]
-        merged, differ = merge_repeats(two)
-        self.assertEqual((len(merged), differ), (2, {"board_id": 1}))
-        same = [dict(base), dict(base)]
-        self.assertEqual(merge_repeats(same), ([base], {}))
+        twins = [dict(base, identity="startupjobs:1", external_id="1", board_id="startupjobs:a"),
+                 dict(base, identity="startupjobs:2", external_id="2", board_id="startupjobs:b"),
+                 dict(base, identity="startupjobs:3", external_id="3", board_id="startupjobs:a")]
+        merged, differ = merge_repeats(twins)
+        self.assertEqual((len(merged), differ), (3, {}))
+        self.assertTrue(all("boards" not in r for r in merged))
+        renamed = [dict(base, board_id="startupjobs:a"),
+                   dict(base, board_id="startupjobs:b", title="Another Role")]
+        merged, differ = merge_repeats(renamed)
+        self.assertEqual((len(merged), differ), (2, {"title": 1}))
+
+    def test_a_posting_one_board_serves_keeps_its_record_shape(self):
+        """No stored record changes shape: `boards` appears only where a
+        posting has more than one."""
+        record = rows(1)[0].as_record()
+        self.assertNotIn("boards", record)
 
     def test_a_corrupt_file_is_refused_rather_than_overwritten(self):
         write_atomic(self.path, '{"not": "a list"}\n')

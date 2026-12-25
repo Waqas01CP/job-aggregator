@@ -119,12 +119,24 @@ class Row:
     # days. None on every row a run wrote itself, and on rows backfilled
     # before 2026-11-23.
     backfilled_at: str = None
+    # Every board of its source that served this posting, in order, where
+    # more than one did: ADR-0003's Changes of 2026-12-26, his "yes merge but
+    # have to make sure to not merge distinct ones". Startup.jobs' remote and
+    # Pakistan boards serve one posting under one id. `board_id` stays the
+    # first, which the closure test, the re-read and the gone check use.
+    # None on every posting one board served, and then left out of the
+    # record, so no stored record changes shape.
+    boards: list = None
 
     def as_record(self):
         """The canonical dict. Key order is fixed by FIELDS so two runs that
-        change nothing produce a diff containing nothing."""
+        change nothing produce a diff containing nothing; `boards` follows
+        only where a posting has more than one."""
         d = asdict(self)
-        return {k: d[k] for k in FIELDS}
+        record = {k: d[k] for k in FIELDS}
+        if self.boards:
+            record["boards"] = list(self.boards)
+        return record
 
 
 def iso(dt):
