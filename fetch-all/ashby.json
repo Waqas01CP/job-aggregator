@@ -36751,5 +36751,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:bce68475-1f05-4e12-93b9-913bc16fc74d",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "bce68475-1f05-4e12-93b9-913bc16fc74d",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Senior Cloud Platform Engineer - Control Plane",
+  "title_normalised": "Senior Cloud Platform Engineer - Control Plane",
+  "location": "United States",
+  "published_at": "2026-12-27T16:36:01.862000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-27T18:23:19.548121Z",
+  "ordering_date": "2026-12-27T16:36:01.862000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
