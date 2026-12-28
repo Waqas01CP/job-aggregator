@@ -9162,5 +9162,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:33ccfc67-556b-49c4-9b49-457f3edd53a6",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "33ccfc67-556b-49c4-9b49-457f3edd53a6",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "TikTok Shop Operations Specialist",
+  "title_normalised": "TikTok Shop Operations Specialist",
+  "location": "Nebraska",
+  "published_at": "2026-12-28T19:04:25.707000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-28T23:14:14.285428Z",
+  "ordering_date": "2026-12-28T19:04:25.707000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/33ccfc67-556b-49c4-9b49-457f3edd53a6",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
