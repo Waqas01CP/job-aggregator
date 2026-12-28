@@ -9129,5 +9129,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:59af6578-8c47-4d36-9515-bfb52119c3bc",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "59af6578-8c47-4d36-9515-bfb52119c3bc",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Senior Product Designer- Brand Experience",
+  "title_normalised": "Senior Product Designer- Brand Experience",
+  "location": "India",
+  "published_at": "2026-12-28T04:01:21.851000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-28T04:59:57.493859Z",
+  "ordering_date": "2026-12-28T04:01:21.851000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/59af6578-8c47-4d36-9515-bfb52119c3bc",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "IN"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
