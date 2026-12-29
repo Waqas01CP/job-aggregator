@@ -29489,5 +29489,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4686407",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "4686407",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "International Sales Representative - Remote from Pakistan | Salary in PKR",
+  "title_normalised": "International Sales Representative - Remote from Pakistan | Salary in PKR",
+  "location": null,
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-29T20:40:12.217554Z",
+  "ordering_date": "2026-12-29T20:40:12.217554Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/5W76VV85",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

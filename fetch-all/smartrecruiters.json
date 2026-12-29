@@ -764,5 +764,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "smartrecruiters:744000169270800",
+  "source": "smartrecruiters",
+  "board_id": "smartrecruiters:OneScreen",
+  "external_id": "744000169270800",
+  "employer": "OneScreen",
+  "employer_provenance": "payload",
+  "title": "Video Editor and Content Creator",
+  "title_normalised": "Video Editor and Content Creator",
+  "location": "Islamabad, Pakistan",
+  "published_at": "2026-12-29T18:29:26.034000Z",
+  "published_field": "releasedDate",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-29T20:40:12.217554Z",
+  "ordering_date": "2026-12-29T18:29:26.034000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.smartrecruiters.com/OneScreen/744000169270800-video-editor-and-content-creator",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": [
+   "Entry Level"
+  ],
+  "places": [
+   "PK"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
