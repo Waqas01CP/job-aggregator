@@ -1,0 +1,14 @@
+[
+ {
+  "label": "his other languages keep a title",
+  "path": "config/employer_title_drops.json",
+  "find": "\"computer science\", \"agent\", \"urdu\"],",
+  "replace": "\"computer science\", \"agent\", \"urdu\", \"punjabi\", \"sindhi\", \"pashto\", \"saraiki\"],"
+ },
+ {
+  "label": "an employer's other name is not read",
+  "path": "src/filters.py",
+  "find": "        names = [name] + [fold(a) for a in entry.get(\"also\") or [] if fold(a)]",
+  "replace": "        names = [name]"
+ }
+]

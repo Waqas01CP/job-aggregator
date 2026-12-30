@@ -1388,6 +1388,30 @@ class TestTheEmployerLists(unittest.TestCase):
                 self.assertTrue(apply_chain([row(employer=employer, title=title)], NOW_ISO,
                                             matcher=MATCHER)[0])
 
+    def test_his_working_languages_are_urdu_and_english(self):
+        """His answer of 2026-12-29: "only urdu and english." A Pashto or
+        Sindhi trainer role at a listed employer drops by the language set; an
+        Urdu one keeps showing. Mutation: "his other languages keep a title"."""
+        for title in ("Pashto Language Expert - AI Trainer", "Sindhi Language Specialist - AI Trainer"):
+            with self.subTest(title=title):
+                _, drops = apply_chain([row(employer="Invisible Technologies", title=title)], NOW_ISO,
+                                       matcher=MATCHER)
+                self.assertEqual(drops[0]["rule"], "employer_title")
+        self.assertTrue(apply_chain([row(employer="Invisible Technologies",
+                                         title="Urdu Language Specialist - AI Trainer")],
+                                    NOW_ISO, matcher=MATCHER)[0])
+
+    def test_an_employers_other_name_is_matched_as_the_employer(self):
+        """ADR-0066's Changes of 2026-12-29: Jobs No. 1007, at "Meridial
+        Marketplace, by Invisible". Another employer with the same title is
+        kept. Mutation: "an employer's other name is not read"."""
+        title = "Mathematics Specialist (Fluent in Spanish - Latin America) - Freelance AI Trainer Project"
+        _, drops = apply_chain([row(employer="Meridial Marketplace, by Invisible", title=title)],
+                               NOW_ISO, matcher=MATCHER)
+        self.assertEqual(drops[0]["rule"], "employer_title")
+        self.assertTrue(apply_chain([row(employer="Meridial Labs", title=title)], NOW_ISO,
+                                    matcher=MATCHER)[0])
+
     def test_ewor_is_excluded_by_its_own_list_and_nodeworthy_is_not(self):
         """Mutation: "EWOR is not on the excluded-employer list"."""
         _, drops = apply_chain([row(employer="EWOR GmbH", title="Founding AI Engineer")], NOW_ISO,

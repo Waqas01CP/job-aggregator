@@ -266,7 +266,12 @@ def load_title_drops(path=None):
         words = [w for s in entry.get("drop") or [] for w in sets.get(s, ())]
         if not name or not words:
             raise FilterError("employer title drops: each entry needs an employer and a known word set")
-        employers.append((name, compile_terms([name])[0][1], tuple(compile_terms(words))))
+        # Its other names (ADR-0066's Changes of 2026-12-29): the employer as
+        # another source spells it, "Meridial Marketplace, by Invisible" on
+        # Jobgether for Invisible Technologies. Each matched whole, as the name.
+        names = [name] + [fold(a) for a in entry.get("also") or [] if fold(a)]
+        either = re.compile("|".join(p.pattern for _, p in compile_terms(names)))
+        employers.append((name, either, tuple(compile_terms(words))))
     if not raw.get("changes"):
         raise FilterError("employer title drops: the file keeps a change log (ADR-0031)")
     return TitleDrops(keep=tuple(compile_terms(raw.get("keep_words") or [])), employers=tuple(employers))
