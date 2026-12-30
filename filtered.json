@@ -8565,5 +8565,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": "2026-12-26T04:59:36.854245Z"
+ },
+ {
+  "identity": "workable:16166B12CF",
+  "source": "workable",
+  "board_id": "workable:pavago",
+  "external_id": "16166B12CF",
+  "employer": "Pavago",
+  "employer_provenance": "envelope",
+  "title": "Data Engineer",
+  "title_normalised": "Data Engineer",
+  "location": "Pakistan",
+  "published_at": "2026-12-30T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-30T20:13:42.229972Z",
+  "ordering_date": "2026-12-30T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/16166B12CF",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": "remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

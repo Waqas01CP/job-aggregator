@@ -1,5 +1,5 @@
 {
- "fingerprint": "a194b1bbc66ba135",
+ "fingerprint": "935608140ec0809b",
  "records": [
   {
    "identity": "ashby:00070f85-07f9-49a3-aaf1-597c153b807b",
@@ -10303,6 +10303,22 @@
    "who_reads": null
   },
   {
+   "identity": "ashby:bce68475-1f05-4e12-93b9-913bc16fc74d",
+   "source": "ashby",
+   "stated_experience": [
+    6
+   ],
+   "stated_levels": null,
+   "places": [
+    "United States"
+   ],
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "ashby:bd230a18-2ff4-493c-8555-8476bf7de0e4",
    "source": "ashby",
    "stated_experience": null,
@@ -10596,6 +10612,29 @@
    "places": [
     "United States",
     "Canada"
+   ],
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "ashby:c324f19f-67d6-43ca-97ba-4a76a98a809a",
+   "source": "ashby",
+   "stated_experience": [
+    6
+   ],
+   "stated_levels": null,
+   "places": [
+    "United States",
+    "Portugal",
+    "France",
+    "United Kingdom",
+    "Spain",
+    "Germany",
+    "Italy",
+    "Sweden"
    ],
    "workplace": "Remote",
    "required_places": null,
@@ -11194,6 +11233,20 @@
    "workplace": null,
    "required_places": null,
    "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "ashby:cb3c92c6-0a0b-4595-a8fb-8ea6aa92f924",
+   "source": "ashby",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "OnSite",
+   "required_places": null,
+   "described_workplace": "on site",
    "described": true,
    "who_reads": null
   },
@@ -12967,6 +13020,21 @@
    "workplace": "Remote",
    "required_places": null,
    "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "ashby:ebf85699-3bfe-4272-830f-3d737c631ee8",
+   "source": "ashby",
+   "stated_experience": [
+    5,
+    2
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "OnSite",
+   "required_places": null,
+   "described_workplace": "on site",
    "described": true,
    "who_reads": null
   },
@@ -15123,6 +15191,20 @@
    "source": "greenhouse",
    "stated_experience": [
     2
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:4569768009",
+   "source": "greenhouse",
+   "stated_experience": [
+    4
    ],
    "stated_levels": null,
    "places": null,
@@ -20831,6 +20913,18 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:4997417101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:4997558101",
    "source": "greenhouse",
    "stated_experience": [
@@ -21652,6 +21746,20 @@
    "stated_levels": null,
    "places": null,
    "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5007827101",
+   "source": "greenhouse",
+   "stated_experience": [
+    8
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Hybrid",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -24084,6 +24192,18 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:5077657101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Hybrid",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:5077735101",
    "source": "greenhouse",
    "stated_experience": [
@@ -24393,6 +24513,18 @@
    "stated_levels": null,
    "places": null,
    "workplace": "Hybrid",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5081381101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -24735,6 +24867,30 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:5085560101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Office Based",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5085588101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:5085660101",
    "source": "greenhouse",
    "stated_experience": null,
@@ -24773,6 +24929,32 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:5087462101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5087484101",
+   "source": "greenhouse",
+   "stated_experience": [
+    7
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:5087600101",
    "source": "greenhouse",
    "stated_experience": null,
@@ -24793,6 +24975,18 @@
    "stated_levels": null,
    "places": null,
    "workplace": "Hybrid",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5088110101",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Office Based",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -24846,6 +25040,33 @@
     10,
     8
    ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5089621101",
+   "source": "greenhouse",
+   "stated_experience": [
+    10,
+    5
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5090118101",
+   "source": "greenhouse",
+   "stated_experience": null,
    "stated_levels": null,
    "places": null,
    "workplace": "Remote",
@@ -25849,6 +26070,20 @@
    "places": [
     "Toronto, Ontario, Canada"
    ],
+   "workplace": "Remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:5339699007",
+   "source": "greenhouse",
+   "stated_experience": [
+    4
+   ],
+   "stated_levels": null,
+   "places": null,
    "workplace": "Remote",
    "required_places": null,
    "described_workplace": null,
@@ -45706,6 +45941,18 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:8858122002",
+   "source": "greenhouse",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:8859354002",
    "source": "greenhouse",
    "stated_experience": [
@@ -48016,6 +48263,21 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:8992802002",
+   "source": "greenhouse",
+   "stated_experience": [
+    3,
+    1
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:8992944002",
    "source": "greenhouse",
    "stated_experience": [
@@ -48031,10 +48293,39 @@
    "who_reads": null
   },
   {
+   "identity": "greenhouse:8995515002",
+   "source": "greenhouse",
+   "stated_experience": [
+    5,
+    2
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "greenhouse:8995727002",
    "source": "greenhouse",
    "stated_experience": [
     3
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "greenhouse:9002595002",
+   "source": "greenhouse",
+   "stated_experience": [
+    8
    ],
    "stated_levels": null,
    "places": null,
@@ -48519,6 +48810,90 @@
    "who_reads": null
   },
   {
+   "identity": "jazzhr:job_20261228053147_E4WQRUW12OPTECET",
+   "source": "jazzhr",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "jazzhr:job_20261228172112_FRALKJC9VKO1SRNT",
+   "source": "jazzhr",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "jazzhr:job_20261229074905_S7W7RRSAXQ3XNY8K",
+   "source": "jazzhr",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "jazzhr:job_20261229122842_1D5TUTG6EH6ELZBE",
+   "source": "jazzhr",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "jazzhr:job_20261229123343_ZBL2UEMCFFOVRQDV",
+   "source": "jazzhr",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "jazzhr:job_20261229142516_WJVLILRUTZHHWURO",
+   "source": "jazzhr",
+   "stated_experience": [
+    6,
+    4,
+    3
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "lever:004811ee-44b4-4036-a887-903d09272e6a",
    "source": "lever",
    "stated_experience": [
@@ -48840,6 +49215,20 @@
    "who_reads": null
   },
   {
+   "identity": "lever:17302e76-dc1d-492e-a0b6-4b97bb468820",
+   "source": "lever",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "onsite",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "lever:1750d39a-c8b3-44d2-992d-4f6cce88a517",
    "source": "lever",
    "stated_experience": [
@@ -49046,6 +49435,22 @@
    "required_places": [
     "us"
    ],
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "lever:1e3167e1-cdb6-4e8d-beea-6aa1e4e433e1",
+   "source": "lever",
+   "stated_experience": [
+    4
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "hybrid",
+   "required_places": null,
    "described_workplace": null,
    "described": true,
    "who_reads": null
@@ -49343,6 +49748,22 @@
    "stated_levels": null,
    "places": [
     "IN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "lever:33ccfc67-556b-49c4-9b49-457f3edd53a6",
+   "source": "lever",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -50296,11 +50717,41 @@
    "who_reads": null
   },
   {
+   "identity": "lever:59af6578-8c47-4d36-9515-bfb52119c3bc",
+   "source": "lever",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "IN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "lever:59e7257d-6fed-48d5-ba37-9a3f41de09f4",
    "source": "lever",
    "stated_experience": [
     3
    ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "onsite",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "lever:5a03510a-01db-4870-809e-078a69acfb76",
+   "source": "lever",
+   "stated_experience": null,
    "stated_levels": null,
    "places": [
     "US"
@@ -52614,6 +53065,22 @@
    "source": "lever",
    "stated_experience": [
     3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "onsite",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "lever:d107cf92-5b07-468a-a521-48cb7c6513ce",
+   "source": "lever",
+   "stated_experience": [
+    18
    ],
    "stated_levels": null,
    "places": [
@@ -67985,6 +68452,49 @@
    "who_reads": null
   },
   {
+   "identity": "manatal:4683993",
+   "source": "manatal",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "manatal:4684032",
+   "source": "manatal",
+   "stated_experience": [
+    2,
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "Pakistan"
+   ],
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "manatal:4686407",
+   "source": "manatal",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": null,
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "manatal:498960",
    "source": "manatal",
    "stated_experience": null,
@@ -68588,6 +69098,22 @@
    "who_reads": null
   },
   {
+   "identity": "smartrecruiters:744000169270800",
+   "source": "smartrecruiters",
+   "stated_experience": null,
+   "stated_levels": [
+    "Entry Level"
+   ],
+   "places": [
+    "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:000159DE16",
    "source": "workable",
    "stated_experience": [
@@ -68773,6 +69299,22 @@
    ],
    "places": [
     "PT"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:019950520D",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "KE"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -69620,6 +70162,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:08221A102A",
+   "source": "workable",
+   "stated_experience": [
+    4
+   ],
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:0829CB4777",
    "source": "workable",
    "stated_experience": [
@@ -69692,6 +70250,20 @@
    ],
    "places": [
     "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:08DB945465",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "CR"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -70017,6 +70589,22 @@
    "stated_levels": null,
    "places": [
     "BH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:0C5603E17D",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "PH"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -72843,6 +73431,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:24BC5F6BA4",
+   "source": "workable",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:24F7A004AF",
    "source": "workable",
    "stated_experience": [
@@ -72966,6 +73570,24 @@
     "CO",
     "AR",
     "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:258E96C537",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": [
+    "Mid-Senior level"
+   ],
+   "places": [
+    "ZA"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -73404,6 +74026,22 @@
    "who_reads": "agency"
   },
   {
+   "identity": "workable:292B48C6EC",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "CR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:292F979A85",
    "source": "workable",
    "stated_experience": null,
@@ -73490,6 +74128,22 @@
    "stated_levels": null,
    "places": [
     "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:2A429A5595",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -73609,6 +74263,20 @@
     "PK"
    ],
    "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:2B98FD6F77",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -74308,6 +74976,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:309EC9529D",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "PY"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:30F316A14F",
    "source": "workable",
    "stated_experience": [
@@ -74400,6 +75084,22 @@
     "PK"
    ],
    "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:317947971A",
+   "source": "workable",
+   "stated_experience": [
+    4
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -74938,6 +75638,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:3769FBABAA",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:376C3EFDC7",
    "source": "workable",
    "stated_experience": null,
@@ -75156,6 +75872,20 @@
    ],
    "places": [
     "HR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:3A38F1A4E7",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "HN"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -75507,6 +76237,22 @@
    ],
    "places": [
     "MX"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:3D57C7239C",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "GH"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -76167,6 +76913,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:42D4A3BD5C",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "JM"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:43A650B457",
    "source": "workable",
    "stated_experience": [
@@ -76321,6 +77083,20 @@
    ],
    "places": [
     "NL"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:4631DA6F34",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "PE"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -77130,6 +77906,22 @@
    "required_places": [
     "united states, canada"
    ],
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:4D4DA365E0",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "PE"
+   ],
+   "workplace": "remote",
+   "required_places": null,
    "described_workplace": null,
    "described": true,
    "who_reads": null
@@ -77998,6 +78790,22 @@
    "who_reads": "agency"
   },
   {
+   "identity": "workable:536063B4D6",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "HN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:5363A7EF20",
    "source": "workable",
    "stated_experience": [
@@ -78210,6 +79018,20 @@
    "who_reads": null
   },
   {
+   "identity": "workable:558CF10699",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "AR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:55AA6AF163",
    "source": "workable",
    "stated_experience": null,
@@ -78314,6 +79136,20 @@
    "stated_levels": null,
    "places": [
     "PE"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:5648EF532B",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "BR"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -78978,6 +79814,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:5CD405AC9C",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:5CDC8BCA86",
@@ -79709,6 +80561,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:62AF1C647C",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:62D18BF112",
    "source": "workable",
    "stated_experience": [
@@ -80057,6 +80925,22 @@
    "stated_levels": null,
    "places": [
     "BR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:6567B96FFF",
+   "source": "workable",
+   "stated_experience": [
+    10
+   ],
+   "stated_levels": null,
+   "places": [
+    "ZA"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -80518,6 +81402,22 @@
    ],
    "places": [
     "BR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:68C7B99A6E",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "UY"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -81050,6 +81950,22 @@
    "who_reads": "agency"
   },
   {
+   "identity": "workable:6EFB662728",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:6F560E963A",
    "source": "workable",
    "stated_experience": null,
@@ -81128,6 +82044,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "agency"
+  },
+  {
+   "identity": "workable:6FBDE878E3",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "BR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:6FD4119274",
@@ -81308,6 +82240,23 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:716211BDCF",
+   "source": "workable",
+   "stated_experience": [
+    1,
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:718BCB69C5",
@@ -81975,6 +82924,22 @@
     "JM"
    ],
    "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:77370A4079",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": [
+    "Entry level"
+   ],
+   "places": [
+    "PK"
+   ],
+   "workplace": null,
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -83268,6 +84233,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:8173ACE510",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:81829DC7E4",
    "source": "workable",
    "stated_experience": [
@@ -83372,6 +84353,20 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "agency"
+  },
+  {
+   "identity": "workable:8286238485",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:82B65F9CDF",
@@ -84247,6 +85242,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:8A23A35E98",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "CR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:8A5A3AF342",
    "source": "workable",
    "stated_experience": [
@@ -84311,6 +85322,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:8A80178D31",
+   "source": "workable",
+   "stated_experience": [
+    10
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:8A80395CA0",
@@ -84846,6 +85873,20 @@
    "who_reads": null
   },
   {
+   "identity": "workable:8ED55AC398",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "IN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:8EEC320C71",
    "source": "workable",
    "stated_experience": [
@@ -85076,6 +86117,20 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:90995D30E0",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:90AA5424D5",
    "source": "workable",
    "stated_experience": null,
@@ -85212,6 +86267,22 @@
    ],
    "places": [
     "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:928146D4B7",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "AR"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -85741,6 +86812,20 @@
    ],
    "places": [
     "PT"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:964E1126E4",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "ZA"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -86428,6 +87513,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:9C9715C400",
+   "source": "workable",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:9C98421F17",
    "source": "workable",
    "stated_experience": null,
@@ -86550,6 +87651,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:9E417269C7",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": [
+    "Mid-Senior level"
+   ],
+   "places": [
+    "US"
+   ],
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": "agency"
   },
   {
    "identity": "workable:9E74CA475C",
@@ -87533,6 +88650,20 @@
     "PK"
    ],
    "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:A67F6078A7",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "IE"
+   ],
+   "workplace": "remote",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -88548,6 +89679,22 @@
    "who_reads": "agency"
   },
   {
+   "identity": "workable:ADF84822A6",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "PE"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:AE1FB73D3D",
    "source": "workable",
    "stated_experience": [
@@ -88790,6 +89937,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:AFF96497B5",
+   "source": "workable",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "BR"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:B00C3E8C30",
    "source": "workable",
    "stated_experience": [
@@ -88822,6 +89985,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:B09A7E8DE5",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": [
+    "Mid-Senior level"
+   ],
+   "places": [
+    "ZA"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:B0C9800755",
@@ -89155,6 +90334,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:B452BFDE23",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "KE"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:B4733299F0",
    "source": "workable",
    "stated_experience": [
@@ -89217,6 +90412,20 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:B4DF05139A",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:B4E8F747E9",
@@ -89369,6 +90578,22 @@
     "US"
    ],
    "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:B5A9D684D5",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
    "required_places": null,
    "described_workplace": null,
    "described": true,
@@ -89758,6 +90983,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:B99EE091E2",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:B9AADB3A52",
    "source": "workable",
    "stated_experience": null,
@@ -89994,6 +91235,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:BB148D529C",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "HN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:BB16D75A89",
    "source": "workable",
    "stated_experience": [
@@ -90077,6 +91334,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:BB61DE9B27",
+   "source": "workable",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "PK"
+   ],
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:BB8DEB86F5",
@@ -90650,6 +91923,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": null
+  },
+  {
+   "identity": "workable:C009E2D685",
+   "source": "workable",
+   "stated_experience": [
+    10
+   ],
+   "stated_levels": null,
+   "places": [
+    "AE"
+   ],
+   "workplace": null,
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": "agency"
   },
   {
    "identity": "workable:C0465E1B7E",
@@ -91472,6 +92761,20 @@
    "who_reads": null
   },
   {
+   "identity": "workable:C5614D0594",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:C56B3F22F5",
    "source": "workable",
    "stated_experience": [
@@ -91789,6 +93092,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:C8B17C58D6",
+   "source": "workable",
+   "stated_experience": [
+    5
+   ],
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:C8C9CAB949",
    "source": "workable",
    "stated_experience": [
@@ -91998,6 +93317,22 @@
    "described_workplace": null,
    "described": true,
    "who_reads": "recruiter"
+  },
+  {
+   "identity": "workable:CB4A43C4F5",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "JM"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
   },
   {
    "identity": "workable:CB51D6601D",
@@ -92856,6 +94191,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:D3E07F5286",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "ZA"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:D3E38AE511",
    "source": "workable",
    "stated_experience": [
@@ -93386,6 +94737,23 @@
    "who_reads": "agency"
   },
   {
+   "identity": "workable:DA5AD8CE37",
+   "source": "workable",
+   "stated_experience": [
+    6,
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:DA717EA7F9",
    "source": "workable",
    "stated_experience": null,
@@ -93626,6 +94994,22 @@
    "who_reads": null
   },
   {
+   "identity": "workable:DC7C8ECB47",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "KE"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:DC95F78CBE",
    "source": "workable",
    "stated_experience": null,
@@ -93696,6 +95080,22 @@
    "stated_levels": null,
    "places": [
     "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:DDB76D2D49",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "ZA"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -94085,6 +95485,20 @@
    ],
    "places": [
     "ZA"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:E0FA731534",
+   "source": "workable",
+   "stated_experience": null,
+   "stated_levels": null,
+   "places": [
+    "IN"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -94876,6 +96290,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:E88680DACD",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "PA"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:E8B4948BB1",
    "source": "workable",
    "stated_experience": null,
@@ -95524,6 +96954,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:EEF1D414C7",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "IN"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:EF1748EA95",
    "source": "workable",
    "stated_experience": [
@@ -95674,6 +97120,22 @@
    "stated_levels": null,
    "places": [
     "TT"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:F0D7527E4F",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -96027,6 +97489,22 @@
    "stated_levels": null,
    "places": [
     "PH"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:F35F52DE04",
+   "source": "workable",
+   "stated_experience": [
+    2
+   ],
+   "stated_levels": null,
+   "places": [
+    "EC"
    ],
    "workplace": "remote",
    "required_places": null,
@@ -96896,6 +98374,22 @@
    "who_reads": "recruiter"
   },
   {
+   "identity": "workable:F9D53527DE",
+   "source": "workable",
+   "stated_experience": [
+    1
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
+   "described": true,
+   "who_reads": null
+  },
+  {
    "identity": "workable:FA19E64164",
    "source": "workable",
    "stated_experience": null,
@@ -97356,6 +98850,22 @@
     "pakistan"
    ],
    "described_workplace": "on site",
+   "described": true,
+   "who_reads": null
+  },
+  {
+   "identity": "workable:FD7918512A",
+   "source": "workable",
+   "stated_experience": [
+    3
+   ],
+   "stated_levels": null,
+   "places": [
+    "US"
+   ],
+   "workplace": "remote",
+   "required_places": null,
+   "described_workplace": null,
    "described": true,
    "who_reads": null
   },

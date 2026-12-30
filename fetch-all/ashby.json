@@ -36887,5 +36887,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:34f9f534-67af-46ff-89a9-b3e0dece6a85",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "34f9f534-67af-46ff-89a9-b3e0dece6a85",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Senior Forward-Deployed Engineer - EMEA (France)",
+  "title_normalised": "Senior Forward-Deployed Engineer - EMEA (France)",
+  "location": "France",
+  "published_at": "2026-12-30T09:23:06.571000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-30T20:13:42.229972Z",
+  "ordering_date": "2026-12-30T09:23:06.571000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85",
+  "url_provenance": "payload",
+  "stated_experience": [
+   5
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "France"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": "recruiter",
+  "backfilled_at": null
+ },
+ {
+  "identity": "ashby:870ebbcf-dcba-460d-b7e0-77aaaf1ddcc5",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "870ebbcf-dcba-460d-b7e0-77aaaf1ddcc5",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Global Employee Relations Partner Lead",
+  "title_normalised": "Global Employee Relations Partner Lead",
+  "location": "United States",
+  "published_at": "2026-12-30T13:17:31.256000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-30T20:13:42.229972Z",
+  "ordering_date": "2026-12-30T13:17:31.256000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/870ebbcf-dcba-460d-b7e0-77aaaf1ddcc5",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

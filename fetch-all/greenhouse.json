@@ -65375,5 +65375,37 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "greenhouse:5090298101",
+  "source": "greenhouse",
+  "board_id": "greenhouse:veeamsoftware",
+  "external_id": "5090298101",
+  "employer": "Veeam Software",
+  "employer_provenance": "payload",
+  "title": "Senior Monetization Strategy Manager",
+  "title_normalised": "Senior Monetization Strategy Manager",
+  "location": "Remote, United States",
+  "published_at": "2026-12-30T17:24:21Z",
+  "published_field": "first_published",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-30T20:13:42.229972Z",
+  "ordering_date": "2026-12-30T17:24:21Z",
+  "ordering_date_source": "publication",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5090298101",
+  "url_provenance": "payload",
+  "stated_experience": [
+   4,
+   6
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

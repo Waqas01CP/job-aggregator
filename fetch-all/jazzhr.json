@@ -1236,5 +1236,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "jazzhr:job_20261230100756_DL3R9DGCIJTWFQ9S",
+  "source": "jazzhr",
+  "board_id": "jazzhr:10pearls",
+  "external_id": "job_20261230100756_DL3R9DGCIJTWFQ9S",
+  "employer": "10Pearls",
+  "employer_provenance": "payload",
+  "title": "Software Consultant - Fullstack (Java + React) - Morning Shift",
+  "title_normalised": "Software Consultant - Fullstack (Java + React) - Morning Shift",
+  "location": "Karachi, Pakistan",
+  "published_at": "2026-12-30T10:07:56Z",
+  "published_field": "id",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-30T20:13:42.229972Z",
+  "ordering_date": "2026-12-30T10:07:56Z",
+  "ordering_date_source": "publication",
+  "url": "https://10pearls.applytojob.com/apply/iqdND0myFt/Software-Consultant-Fullstack-Java-React-Morning-Shift",
+  "url_provenance": "payload",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
