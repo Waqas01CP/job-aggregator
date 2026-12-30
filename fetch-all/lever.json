@@ -9259,5 +9259,69 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "lever:17302e76-dc1d-492e-a0b6-4b97bb468820",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "17302e76-dc1d-492e-a0b6-4b97bb468820",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Reverse Logistics Team Lead, ICQA",
+  "title_normalised": "Reverse Logistics Team Lead, ICQA",
+  "location": "Lincoln, NE",
+  "published_at": "2026-12-22T18:49:30.290000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-30T05:12:48.041642Z",
+  "ordering_date": "2026-12-22T18:49:30.290000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/17302e76-dc1d-492e-a0b6-4b97bb468820",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "lever:d107cf92-5b07-468a-a521-48cb7c6513ce",
+  "source": "lever",
+  "board_id": "lever:spreetail",
+  "external_id": "d107cf92-5b07-468a-a521-48cb7c6513ce",
+  "employer": "Spreetail",
+  "employer_provenance": "slug",
+  "title": "Warehouse Team Member, $22/hr",
+  "title_normalised": "Warehouse Team Member, $22/hr",
+  "location": "Savannah, GA",
+  "published_at": "2026-12-28T20:33:55.328000Z",
+  "published_field": "createdAt",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-30T05:12:48.041642Z",
+  "ordering_date": "2026-12-28T20:33:55.328000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.lever.co/spreetail/d107cf92-5b07-468a-a521-48cb7c6513ce",
+  "url_provenance": "payload",
+  "stated_experience": [
+   18
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "US"
+  ],
+  "workplace": "onsite",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
