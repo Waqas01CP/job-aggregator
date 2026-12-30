@@ -149,6 +149,57 @@ class TestGrouping(unittest.TestCase):
         self.assertEqual(len(group(rows)), 1)
 
 
+class TestTheSameRoleOnTwoSources(unittest.TestCase):
+    """His "yes measure" of 2026-12-29: one role served by two sources a day
+    or two apart is one display row; a re-post on one source is not."""
+
+    def row(self, ident, source, published, employer="G2i Inc.",
+            title="Software Engineer, Physics (AI Task Creation)"):
+        import dataclasses
+        r = rows_from([(title, "Remote")], published=published)[0]
+        return dataclasses.replace(r, identity="%s:%s" % (source, ident), source=source,
+                                   board_id="%s:feed" % source, employer=employer)
+
+    def test_twins_on_two_sources_within_the_window_are_one_group(self):
+        """Mutation: "twins on two sources stay two rows"."""
+        a = self.row("1", "startupjobs", "2026-12-23T10:00:00Z")
+        b = self.row("2", "himalayas", "2026-12-25T09:00:00Z")
+        [g] = group([b, a])
+        self.assertEqual(g.representative.identity, "startupjobs:1")
+        self.assertEqual({m.identity for m in g.members}, {"startupjobs:1", "himalayas:2"})
+
+    def test_outside_the_window_or_another_role_they_stay_apart(self):
+        from src.dedupe import TWIN_DAYS
+        a = self.row("1", "startupjobs", "2026-12-20T10:00:00Z")
+        late = self.row("2", "himalayas", "2026-12-%02dT10:00:00Z" % (20 + TWIN_DAYS + 1))
+        other_title = self.row("3", "himalayas", "2026-12-21T10:00:00Z", title="Physics Expert")
+        other_employer = self.row("4", "himalayas", "2026-12-21T10:00:00Z", employer="Acme")
+        self.assertEqual(len(group([a, late, other_title, other_employer])), 4)
+
+    def test_a_repost_on_one_source_is_never_joined(self):
+        """Not directly, nor through the other source's copy: a joined group
+        holds one group a source. Mutation: "a re-post on one source joins its
+        first"."""
+        first = self.row("1", "startupjobs", "2026-12-20T10:00:00Z")
+        again = self.row("2", "startupjobs", "2026-12-22T10:00:00Z")
+        self.assertEqual(len(group([first, again])), 2)
+        twin = self.row("3", "himalayas", "2026-12-21T10:00:00Z")
+        groups = group([first, again, twin])
+        self.assertEqual(sorted(len(g.members) for g in groups), [1, 2])
+
+    def test_a_row_with_no_employer_or_no_date_is_never_joined_across_days(self):
+        """A row with no employer keys on its own board; a dated row never
+        joins an undated one. (Two undated rows sharing employer and title
+        already share ADR-0001's key, as before.)"""
+        import dataclasses
+        a = dataclasses.replace(self.row("1", "startupjobs", "2026-12-20T10:00:00Z"), employer=None)
+        b = dataclasses.replace(self.row("2", "himalayas", "2026-12-21T10:00:00Z"), employer=None)
+        self.assertEqual(len(group([a, b])), 2)
+        dated = self.row("3", "startupjobs", "2026-12-20T10:00:00Z")
+        undated = dataclasses.replace(self.row("4", "himalayas", "2026-12-20T10:00:00Z"), published_at=None)
+        self.assertEqual(len(group([dated, undated])), 2)
+
+
 class TestDelta(unittest.TestCase):
     def test_only_unseen_rows_are_new(self):
         rows = rows_from([("AI Engineer", "Karachi"), ("Data Engineer", "Lahore")])

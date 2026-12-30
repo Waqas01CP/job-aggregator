@@ -358,7 +358,10 @@ class TestOnePostingOneRecord(RunHarness):
 
     def test_one_posting_listed_for_three_cities_is_one_record_and_kept(self):
         import json as _json
-        with open(os.path.join(self.cwd, "tests", "cassettes", "workable-igate-technologies.json"),
+        # From this file, not the working directory: run after a module that
+        # leaves the working directory in a temporary folder, the path failed.
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, "cassettes", "workable-igate-technologies.json"),
                   encoding="utf-8") as f:
             payload = _json.load(f)
         job = dict(payload["jobs"][0], title="AI Engineer",

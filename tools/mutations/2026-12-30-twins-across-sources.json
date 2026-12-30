@@ -1,0 +1,14 @@
+[
+ {
+  "label": "twins on two sources stay two rows",
+  "path": "src/dedupe.py",
+  "find": "    return sorted(join_twins(groups), key=lambda g: g.key)",
+  "replace": "    return groups"
+ },
+ {
+  "label": "a re-post on one source joins its first",
+  "path": "src/dedupe.py",
+  "find": "                         if not (_sources(c) & _sources([g]))\n                         and any(",
+  "replace": "                         if any("
+ }
+]
