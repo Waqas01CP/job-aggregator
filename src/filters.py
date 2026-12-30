@@ -266,7 +266,7 @@ def load_title_drops(path=None):
     for entry in raw.get("employers") or []:
         name = fold(entry.get("employer") or "")
         words = [w for s in entry.get("drop") or [] for w in sets.get(s, ())]
-        # Gig markers, his decision of 2026-12-31: G2i's "Software Engineer,
+        # Gig markers, his decision of 2026-12-30: G2i's "Software Engineer,
         # Physics (AI Task Creation)" names a keep word, yet is the gig, not
         # the engineering role. These drop a title whatever keep word it names.
         gigs = [w for s in entry.get("gigs") or [] for w in sets.get(s, ())]

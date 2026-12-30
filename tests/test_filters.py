@@ -426,7 +426,7 @@ class TestTheAgeRule(unittest.TestCase):
         or months, later. Every later projection and sweep re-judges it, and
         each must keep it."""
         r = self.row_dated("2026-09-10T00:00:00Z", "2026-09-11T00:00:00Z")
-        for now in ("2026-09-16T12:00:00Z", "2026-09-30T00:00:00Z", "2026-12-31T00:00:00Z"):
+        for now in ("2026-09-16T12:00:00Z", "2026-09-30T00:00:00Z", "2026-12-30T00:00:00Z"):
             with self.subTest(now=now):
                 self.assertEqual(self.judged(r, now), (True, None))
 
@@ -1389,7 +1389,7 @@ class TestTheEmployerLists(unittest.TestCase):
                                             matcher=MATCHER)[0])
 
     def test_g2i_keeps_its_engineering_roles_and_talent_pools_and_drops_its_gigs(self):
-        """His decision of 2026-12-31: no employer dropped whole where it posts
+        """His decision of 2026-12-30: no employer dropped whole where it posts
         engineering roles or talent pools. G2i's gig names an engineering title
         too, so its marker wins over the keep word; both its names match.
         Mutations: "a gig marker yields to a keep word"; "G2i is not on the
