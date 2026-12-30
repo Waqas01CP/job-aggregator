@@ -52,9 +52,20 @@ Brief 26, pasted with no words of his own, so his go: the lead moved and the pus
 - **Mutations:** 6 applied, 6 caught, none survived.
 - **Privacy scan** before the push: clean.
 
+## After the report: his decisions of 2026-12-31 [VERIFIED]
+
+- **His principle:** no vendor or employer dropped whole where it posts engineering roles or talent pools; keep those, the rest out, starting with G2i as option B.
+- **`04ebdff`:** gig markers on the employer-title list, which drop a title whatever keep word it names. G2i's entry drops its AI task-creation, research-project and training gigs: 46 more postings, none he took; its engineering roles and talent pools show. Both suites pass, 1,213 tests on 3.12 and 3.11; 2 mutations, both caught.
+- **Over every employer dropped whole:** the seven vendors post gigs alone and stand. EWOR posts founding-team roles, 29 of which would pass if unlisted; put to him.
+- **His comparison, this month against last,** by his marks as made:
+  - November: shown 381, marked 182, accepted 13, not a fit 147, poor filtering 22 (12.1%).
+  - December to the 30th: shown 315, marked 180, accepted 12, not a fit 97, poor filtering 71 (39.4%).
+  - Most of the rise is remote postings naming no place, shown before 12-24, and G2i.
+  - In November he let 137 rows age out unmarked, so the shares aren't counted alike.
+
 ## What is next
 
-- **His decision on G2i:** the vendor list, title drops, or as it is.
+- **His decision on EWOR,** under his principle of 2026-12-31.
 - **The architecture chat's records** for this round.
 - **2027-01-24 at the earliest:** the filter's after-measure, under ADR-0065.
 - **2027-12-22:** the store token expires.
