@@ -1272,6 +1272,41 @@ class TestAnnotationVendorFile(unittest.TestCase):
                 os.unlink(path)
 
 
+class TestATitlesWorkplace(unittest.TestCase):
+    """Brief 26, item 3: a title saying on site or hybrid is read as the
+    stated workplace on every source, only ever to close."""
+
+    def verdict(self, title, location, workplace=None):
+        import dataclasses
+        from src.filters import ELIGIBILITY, rule_location
+        r = dataclasses.replace(row(title=title, location=location), workplace=workplace)
+        return rule_location(r, eligibility=ELIGIBILITY)
+
+    def test_an_onsite_title_outside_karachi_is_closed_and_in_karachi_kept(self):
+        """HR Ways' No. 987. Mutation: "a title's on-site word is not read"."""
+        title = "Full stack developer (React + Django) - Onsite | l Lahore | PKR Salary"
+        v = self.verdict(title, "Lahore, Pakistan")
+        self.assertFalse(v.keep)
+        self.assertIn("title says", v.reason)
+        self.assertTrue(self.verdict(title.replace("Lahore", "Karachi"), "Karachi, Pakistan").keep)
+        self.assertFalse(self.verdict("Backend Engineer (Hybrid)", "Islamabad, Pakistan").keep)
+
+    def test_a_title_or_a_source_saying_remote_keeps_its_remote_option(self):
+        """Mutation: "a title saying remote is closed too"."""
+        self.assertTrue(self.verdict("Backend Engineer - Hybrid or Remote", "Lahore, Pakistan").keep)
+        self.assertTrue(self.verdict("Backend Engineer - Onsite", "Lahore, Pakistan", workplace="remote").keep)
+
+    def test_office_in_a_title_is_not_a_workplace(self):
+        self.assertTrue(self.verdict("Back Office Developer", "Lahore, Pakistan").keep)
+
+    def test_an_empty_list_switches_the_reading_off(self):
+        import dataclasses
+        from src.filters import ELIGIBILITY, rule_location
+        off = dataclasses.replace(ELIGIBILITY, title_onsite_markers=())
+        r = row(title="Full stack developer - Onsite", location="Lahore, Pakistan")
+        self.assertTrue(rule_location(r, eligibility=off).keep)
+
+
 class TestTheEmployerLists(unittest.TestCase):
     """ADR-0066: an employer drops whole only where none of its postings is
     good for him; otherwise by employer and title together. Three lists, each

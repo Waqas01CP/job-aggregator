@@ -366,6 +366,11 @@ class Eligibility:
     # Of those, the sources whose posts state no place at all, so their title
     # is the line the header rule reads (Brief 20, decision 6).
     title_place_sources: tuple = ()
+    # Words in a title, on any source, that state an on-site or hybrid
+    # workplace (Brief 26, item 3, his "yes. measure."): read only to close,
+    # never where the title or the source's own field says remote. Empty
+    # switches the reading off.
+    title_onsite_markers: tuple = ()
 
 
 def _words(terms):
@@ -416,8 +421,12 @@ def load_eligibility(path=None):
     titled = raw.get("title_place_sources", [])
     if not isinstance(titled, list) or not set(titled) <= set(header):
         raise FilterError("title_place_sources must be a list of header_place_sources")
+    title_onsite = raw.get("title_onsite_markers", [])
+    if not isinstance(title_onsite, list) or not all(isinstance(v, str) and v.strip()
+                                                     for v in title_onsite):
+        raise FilterError("title_onsite_markers must be a list of words")
     return Eligibility(max_age_days=days, header_place_sources=tuple(header),
-                       title_place_sources=tuple(titled),
+                       title_place_sources=tuple(titled), title_onsite_markers=_words(title_onsite),
                        home_cities=tuple(p for p in lists["home"] if p.pattern not in country),
                        home_country_names=names["home_country"],
                        levels_dropped=tuple(fold(v) for v in levels),
@@ -814,6 +823,20 @@ def rule_location(row, eligibility, **kw):
         return Verdict(False, "location", "the description says the role is worked on site, "
                        "and the location field names only places closed to the operator for "
                        "on-site work: %r" % str(text).replace("\n", "; ")[:120])
+    # A title saying the role is worked on site or hybrid, on any source,
+    # read as a stated workplace and only ever to close (Brief 26, item 3):
+    # HR Ways' "Full stack developer (React + Django) - Onsite | l Lahore",
+    # located "Lahore, Pakistan", was kept, its workplace read nowhere. The
+    # city that stays open on site is configuration (`onsite_home_city`),
+    # his words being that the rule "is conditional as in this can change
+    # later".
+    titled = _title_workplace(row, eligibility)
+    if titled and parts and all(
+            classify_place(_with_workplace(p, titled, eligibility), eligibility) == "closed"
+            for p in parts):
+        return Verdict(False, "location", "the title says the role is worked on site or hybrid, "
+                       "and the location field names only places closed to the operator for "
+                       "on-site work: %r" % str(text).replace("\n", "; ")[:120])
     # The text names nothing eligible, and something it cannot place: a city
     # such as "Dallas, TX" or "Manila". Where the source says where the
     # posting is, that decides, and only ever to close: a home place there
@@ -880,6 +903,22 @@ def _workplace_words(workplace, eligibility):
     if any(p.search(text) for p in eligibility.onsite_markers):
         return "on site"
     return ""
+
+
+def _title_workplace(row, eligibility):
+    """"on site" where the title names an on-site or hybrid workplace and
+    neither it nor the source's own workplace field says remote; else "". A
+    title saying both offers a remote option, so it is never closed by
+    this."""
+    if not eligibility.title_onsite_markers:
+        return ""
+    stated = fold(getattr(row, "workplace", None) or "")
+    if any(p.search(stated) for p in eligibility.remote):
+        return ""
+    title = fold(getattr(row, "title", None) or "")
+    if any(p.search(title) for p in eligibility.remote):
+        return ""
+    return "on site" if any(p.search(title) for p in eligibility.title_onsite_markers) else ""
 
 
 def _with_workplace(part, worked, eligibility):

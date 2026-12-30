@@ -1,0 +1,14 @@
+[
+ {
+  "label": "a title's on-site word is not read",
+  "path": "src/filters.py",
+  "find": "    return \"on site\" if any(p.search(title) for p in eligibility.title_onsite_markers) else \"\"",
+  "replace": "    return \"\""
+ },
+ {
+  "label": "a title saying remote is closed too",
+  "path": "src/filters.py",
+  "find": "    title = fold(getattr(row, \"title\", None) or \"\")\n    if any(p.search(title) for p in eligibility.remote):\n        return \"\"\n",
+  "replace": "    title = fold(getattr(row, \"title\", None) or \"\")\n"
+ }
+]
