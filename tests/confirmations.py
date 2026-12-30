@@ -375,10 +375,12 @@ CONFIRMATIONS["0064"] = {
 CONFIRMATIONS["0065"] = {
     # Reworded 2026-12-26 (ADR-0065's Changes) from "A posting the rules of its
     # day should have dropped must count as poor filtering in the measure, and
-    # one within every rule must not.", which the field-mark test contradicted.
+    # one within every rule must not.", which the field-mark test contradicted;
+    # and 2026-12-29 from "... unless that mark names a rule the posting
+    # passes.", which read literally took every rule miss out of the measure.
     "A posting the rules of its day drop must count as poor filtering in the measure; one "
-    "within every rule keeps his mark, unless that mark names a rule the posting "
-    "passes.": {"tests": [
+    "within every rule keeps his mark, unless that mark names a rule whose line the posting "
+    "is within by what that rule read.": {"tests": [
         "test_measure.TestAMarkUnderTheRules."
         "test_a_posting_past_its_readers_limit_is_poor_filtering_one_within_it_is_not",
         "test_measure.TestAMarkUnderTheRules."
