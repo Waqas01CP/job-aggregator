@@ -1,0 +1,14 @@
+[
+ {
+  "label": "a gig marker yields to a keep word",
+  "path": "src/filters.py",
+  "find": "    if gig is not None:\n        return Verdict(False, \"employer_title\"",
+  "replace": "    if False:\n        return Verdict(False, \"employer_title\""
+ },
+ {
+  "label": "G2i is not on the employer-title list",
+  "path": "config/employer_title_drops.json",
+  "find": "{\"employer\": \"g2i\", \"gigs\"",
+  "replace": "{\"employer\": \"g2i-off\", \"gigs\""
+ }
+]

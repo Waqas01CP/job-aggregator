@@ -253,7 +253,9 @@ class TitleDrops:
     """ADR-0066's title-level list: per employer, the words that drop one of
     its titles, and the words that keep any title whatever it also names."""
     keep: tuple = ()        # (word, pattern)
-    employers: tuple = ()   # (name, employer pattern, ((word, pattern), ...))
+    # (name, employer pattern, ((word, pattern), ...) dropped unless a keep
+    # word appears, ((word, pattern), ...) dropped whatever else appears)
+    employers: tuple = ()
 
 
 def load_title_drops(path=None):
@@ -264,14 +266,18 @@ def load_title_drops(path=None):
     for entry in raw.get("employers") or []:
         name = fold(entry.get("employer") or "")
         words = [w for s in entry.get("drop") or [] for w in sets.get(s, ())]
-        if not name or not words:
+        # Gig markers, his decision of 2026-12-31: G2i's "Software Engineer,
+        # Physics (AI Task Creation)" names a keep word, yet is the gig, not
+        # the engineering role. These drop a title whatever keep word it names.
+        gigs = [w for s in entry.get("gigs") or [] for w in sets.get(s, ())]
+        if not name or not (words or gigs):
             raise FilterError("employer title drops: each entry needs an employer and a known word set")
         # Its other names (ADR-0066's Changes of 2026-12-29): the employer as
         # another source spells it, "Meridial Marketplace, by Invisible" on
         # Jobgether for Invisible Technologies. Each matched whole, as the name.
         names = [name] + [fold(a) for a in entry.get("also") or [] if fold(a)]
         either = re.compile("|".join(p.pattern for _, p in compile_terms(names)))
-        employers.append((name, either, tuple(compile_terms(words))))
+        employers.append((name, either, tuple(compile_terms(words)), tuple(compile_terms(gigs))))
     if not raw.get("changes"):
         raise FilterError("employer title drops: the file keeps a change log (ADR-0031)")
     return TitleDrops(keep=tuple(compile_terms(raw.get("keep_words") or [])), employers=tuple(employers))
@@ -683,6 +689,10 @@ def rule_employer_title(row, title_drops=None, **kw):
     if entry is None:
         return Verdict(True)
     title = fold(row.title_normalised or row.title or "")
+    gig = next((w for w, p in entry[3] if p.search(title)), None)
+    if gig is not None:
+        return Verdict(False, "employer_title", "%s's title names %r, a gig (the employer-title list)"
+                       % (row.employer, gig))
     if any(p.search(title) for _, p in drops.keep):
         return Verdict(True)
     word = next((w for w, p in entry[2] if p.search(title)), None)

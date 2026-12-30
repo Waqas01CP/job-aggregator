@@ -1388,6 +1388,27 @@ class TestTheEmployerLists(unittest.TestCase):
                 self.assertTrue(apply_chain([row(employer=employer, title=title)], NOW_ISO,
                                             matcher=MATCHER)[0])
 
+    def test_g2i_keeps_its_engineering_roles_and_talent_pools_and_drops_its_gigs(self):
+        """His decision of 2026-12-31: no employer dropped whole where it posts
+        engineering roles or talent pools. G2i's gig names an engineering title
+        too, so its marker wins over the keep word; both its names match.
+        Mutations: "a gig marker yields to a keep word"; "G2i is not on the
+        employer-title list"."""
+        for employer, title in (("G2i Inc.", "Software Engineer, Physics (AI Task Creation)"),
+                                ("G2i", "Physics Expert - AI Research Project"),
+                                ("G2i Inc.", "Software Engineer, AI Training")):
+            with self.subTest(title=title):
+                _, drops = apply_chain([row(employer=employer, title=title)], NOW_ISO, matcher=MATCHER)
+                self.assertEqual(drops[0]["rule"], "employer_title")
+                self.assertIn("a gig", drops[0]["reason"])
+        for title in ("DevOps Engineer", "Backend Developer - G2i Talent Pool"):
+            with self.subTest(title=title):
+                self.assertTrue(apply_chain([row(employer="G2i Inc.", title=title)], NOW_ISO,
+                                            matcher=MATCHER)[0])
+        self.assertTrue(apply_chain([row(employer="Acme Labs",
+                                         title="Software Engineer, Physics (AI Task Creation)")],
+                                    NOW_ISO, matcher=MATCHER)[0])
+
     def test_his_working_languages_are_urdu_and_english(self):
         """His answer of 2026-12-29: "only urdu and english." A Pashto or
         Sindhi trainer role at a listed employer drops by the language set; an
