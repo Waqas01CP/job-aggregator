@@ -29619,5 +29619,72 @@
   "described": true,
   "who_reads": "agency",
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4688204",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "4688204",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "Marketing Specialist | Karachi | Onsite | PKR Salary",
+  "title_normalised": "Marketing Specialist | Karachi | Onsite | PKR Salary",
+  "location": "Karachi, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-31T20:26:54.614271Z",
+  "ordering_date": "2026-12-31T20:26:54.614271Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/Y67Y6VW9",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4689994",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "4689994",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "Sales & Marketing Executive | Morning Shift | Onsite  karachi | PKR Pay",
+  "title_normalised": "Sales & Marketing Executive | Morning Shift | Onsite  karachi | PKR Pay",
+  "location": "Karachi, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2026-12-31T20:26:54.614271Z",
+  "ordering_date": "2026-12-31T20:26:54.614271Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/8XRV3X9V",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   2,
+   1
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": "on site",
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

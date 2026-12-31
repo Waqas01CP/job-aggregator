@@ -1267,5 +1267,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "jazzhr:job_20261231091923_KYWIAVQEEYTALR9F",
+  "source": "jazzhr",
+  "board_id": "jazzhr:10pearls",
+  "external_id": "job_20261231091923_KYWIAVQEEYTALR9F",
+  "employer": "10Pearls",
+  "employer_provenance": "payload",
+  "title": "Senior Data Consultant - Apache Spark/ ETL/ Microsoft Fabric - Evening Shift",
+  "title_normalised": "Senior Data Consultant - Apache Spark/ ETL/ Microsoft Fabric - Evening Shift",
+  "location": "Karachi, Lahore, Islamabad, Karachi, Lahore, Islamabad, Pakistan",
+  "published_at": "2026-12-31T09:19:23Z",
+  "published_field": "id",
+  "published_meaning_unconfirmed": true,
+  "first_seen": "2026-12-31T20:26:54.614271Z",
+  "ordering_date": "2026-12-31T09:19:23Z",
+  "ordering_date_source": "publication",
+  "url": "https://10pearls.applytojob.com/apply/xv0nvrPI0n/Senior-Data-Consultant-Apache-Spark-ETL-Microsoft-Fabric-Evening-Shift",
+  "url_provenance": "payload",
+  "stated_experience": [
+   6
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": null,
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
