@@ -29686,5 +29686,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4690124",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "4690124",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "Brand Partnerships & Business Development Manager (Onsite | Lahore | PKR)",
+  "title_normalised": "Brand Partnerships & Business Development Manager (Onsite | Lahore | PKR)",
+  "location": "Lahore, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2027-01-01T05:39:39.726713Z",
+  "ordering_date": "2027-01-01T05:39:39.726713Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/RYW5VV7X",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   4
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": "on site",
+  "described": true,
+  "who_reads": "agency",
+  "backfilled_at": null
  }
 ]
