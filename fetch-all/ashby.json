@@ -36951,5 +36951,36 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "ashby:a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+  "source": "ashby",
+  "board_id": "ashby:clickhouse",
+  "external_id": "a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+  "employer": "ClickHouse",
+  "employer_provenance": "slug",
+  "title": "Staff Product Manager, Connectors",
+  "title_normalised": "Staff Product Manager, Connectors",
+  "location": "United States; Denver; Chicago; Seattle; New York; Los Angeles; Boston; San Francisco",
+  "published_at": "2027-01-01T20:17:29.112000Z",
+  "published_field": "publishedAt",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2027-01-01T20:43:09.371277Z",
+  "ordering_date": "2027-01-01T20:17:29.112000Z",
+  "ordering_date_source": "publication",
+  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+  "url_provenance": "payload",
+  "stated_experience": null,
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "United States"
+  ],
+  "workplace": "Remote",
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

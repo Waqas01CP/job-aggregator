@@ -8598,5 +8598,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "manatal:4692663",
+  "source": "manatal",
+  "board_id": "manatal:hr-ways-3",
+  "external_id": "4692663",
+  "employer": "HR Ways",
+  "employer_provenance": "slug",
+  "title": "Sales Specialist – IoT & AI Solutions (Karachi | Onsite | PKR Salary)",
+  "title_normalised": "Sales Specialist – IoT & AI Solutions (Karachi | Onsite | PKR Salary)",
+  "location": "Karachi, Pakistan",
+  "published_at": null,
+  "published_field": null,
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2027-01-01T20:43:09.371277Z",
+  "ordering_date": "2027-01-01T20:43:09.371277Z",
+  "ordering_date_source": "first_seen",
+  "url": "https://www.careers-page.com/hr-ways-3/job/X97XY3RY",
+  "url_provenance": "constructed",
+  "stated_experience": [
+   3
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "Pakistan"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]

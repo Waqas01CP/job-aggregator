@@ -180715,5 +180715,38 @@
   "described": true,
   "who_reads": null,
   "backfilled_at": null
+ },
+ {
+  "identity": "workable:847950A8F2",
+  "source": "workable",
+  "board_id": "workable:devsinc-17",
+  "external_id": "847950A8F2",
+  "employer": "Devsinc",
+  "employer_provenance": "envelope",
+  "title": "Business Developer",
+  "title_normalised": "Business Developer",
+  "location": "Lahore, Punjab, Pakistan",
+  "published_at": "2027-01-01T00:00:00Z",
+  "published_field": "published_on",
+  "published_meaning_unconfirmed": false,
+  "first_seen": "2027-01-01T20:43:09.371277Z",
+  "ordering_date": "2027-01-01T00:00:00Z",
+  "ordering_date_source": "publication",
+  "url": "https://apply.workable.com/j/847950A8F2",
+  "url_provenance": "payload",
+  "stated_experience": [
+   2
+  ],
+  "expires_at": null,
+  "stated_levels": null,
+  "places": [
+   "PK"
+  ],
+  "workplace": null,
+  "required_places": null,
+  "described_workplace": null,
+  "described": true,
+  "who_reads": null,
+  "backfilled_at": null
  }
 ]
